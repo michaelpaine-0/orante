@@ -7,7 +7,8 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>[hidden]{display:none!important}</style>
+<style>[hidden]{display:none!important}.alerts{margin:10px 0 0;font-size:13px}.alerts summary{cursor:pointer;text-decoration:underline}.alerts p{margin:6px 0}
+</style>
 </head>
 <body>
 <title>Orante</title>
@@ -144,6 +145,7 @@ html,body{overflow:hidden;overscroll-behavior:none}
   </div>
   <div class="acts"><a id="ctaBtn" href="#">Add to Apple Calendar</a><a id="btnGoogle" class="alt" href="#" target="_blank" rel="noopener">Add to Google Calendar</a><a id="btnOutlook" class="alt" href="#" target="_blank" rel="noopener">Add to Outlook</a></div>
   <ul class="expect" id="expect"><li><b>Apple:</b> events appear in about a minute.</li><li><b>Google:</b> events appear in 12 hours and refresh once a day.</li><li><b>Outlook:</b> press "Import" and events appear in 12 hours.</li></ul>
+  <details class="alerts"><summary>Turn on alerts</summary><p>Each day alerts at 6 am. Holy days, fasts and I class feasts also alert at 6 pm the night before.</p><ul class="expect"><li><b>iPhone:</b> Settings › Apps › Calendar › Calendar Accounts › Subscribed Calendars › Orante › turn off <i>Remove Alerts</i>. Then allow Calendar notifications.</li><li><b>Mac:</b> Calendar › right-click Orante › Get Info › untick <i>Remove: Alerts</i>.</li><li><b>Google:</b> Google skips alerts in added calendars. On a computer, open Settings › Orante › <i>All-day event notifications</i> › add "0 days before at 6 am" and "1 day before at 6 pm". That alerts every day, not just the big ones.</li><li><b>Outlook:</b> added calendars may not alert. Use Apple or Google for alerts.</li></ul></details>
   <div class="other"><button type="button" id="showLinks">Other app? Copy the address</button></div>
   <div class="links" id="links" hidden></div>
 </div></div></div>
