@@ -24,7 +24,8 @@ function cal(name,desc,color,events){
     L.push("BEGIN:VEVENT","UID:"+e.uid,"DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+ymd(e.dt),"DTEND;VALUE=DATE:"+ymd(next(e.dt)),
       "SUMMARY:"+esc(e.summary),"DESCRIPTION:"+esc(e.desc),"TRANSP:TRANSPARENT","CLASS:PUBLIC");
     if(e.cat)L.push("CATEGORIES:"+esc(e.cat));
-    if(e.alarm)L.push("BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+esc(e.alarm),"TRIGGER:-PT6H","END:VALARM");
+    /* alarms: [text, trigger] pairs, relative to local midnight of the day. PT6H = 6 am that day, -PT6H = 6 pm the evening before */
+    (e.alarms||[]).forEach(a=>L.push("BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+esc(a[0]),"TRIGGER:"+a[1],"END:VALARM"));
     L.push("END:VEVENT");
   });
   L.push("END:VCALENDAR");
@@ -68,13 +69,14 @@ years.forEach(y=>{
       ...prayLines(dt),
       ...novusLines(r.iso)
     ].filter(Boolean).join("\n");
-    const fe={uid:"feast-"+r.iso+"@orante",dt,summary:sw+" "+r.cel.name+(r.cel.cls<=2&&!r.isSunday?" ("+cls(r.cel.cls).replace(" class","")+")":""),desc,cat:"Orante/Feasts"};
+    const fe={uid:"feast-"+r.iso+"@orante",dt,summary:sw+" "+r.cel.name+(r.cel.cls<=2&&!r.isSunday?" ("+cls(r.cel.cls).replace(" class","")+")":""),desc,cat:"Orante/Feasts",
+      alarms:[["Today: "+r.cel.name,"PT6H"]].concat(r.cel.cls===1&&!r.isSunday?[["Tomorrow: "+r.cel.name+" (I class)","-PT6H"]]:[])};
     feasts.push(fe);all.push(fe);
     if(r.fast){const s=r.fast==="fastabs"?"Fast + abstinence":r.fast==="fast"?"Fast (meat at main meal)":"Abstinence";
       const why=r.ember?"Ember day":r.vigil||/Vigil/.test(r.cel.name)?"Vigil":(m===10&&d===31)?"Vigil of All Saints":r.fast==="abs"?"Friday":"Lent";
-      const ev={uid:"fast-"+r.iso+"@orante",dt,summary:"🍞 "+s+" · "+why,desc:E.FASTLAW[r.fast]+"\n1917 Code: fast ages 21–59, one full meal + two collations; abstinence from age 7, no flesh meat.\n"+r.fastNotes.join(" "),cat:"Orante/Fasts",alarm:"Tomorrow: "+s+" ("+why+")"};
+      const ev={uid:"fast-"+r.iso+"@orante",dt,summary:"🍞 "+s+" · "+why,desc:E.FASTLAW[r.fast]+"\n1917 Code: fast ages 21–59, one full meal + two collations; abstinence from age 7, no flesh meat.\n"+r.fastNotes.join(" "),cat:"Orante/Fasts",alarms:[["Tomorrow: "+s+" ("+why+")","-PT6H"]]};
       fasts.push(ev);all.push(ev)}
-    if(r.univHDO&&!r.isSunday){const ev={uid:"hdo-"+r.iso+"@orante",dt,summary:"✝ Holy day: "+r.cel.name.split(" (")[0]+(r.usHDO?"":" (not binding in US)"),desc:(r.usHDO?"Binding in the USA. ":"On the 1917 universal list of 10; US bishops keep 6. ")+"Mass obligatory; rest from servile work.",cat:"Orante/HolyDays",alarm:"Tomorrow is a holy day of obligation: "+r.cel.name.split(" (")[0]};
+    if(r.univHDO&&!r.isSunday){const ev={uid:"hdo-"+r.iso+"@orante",dt,summary:"✝ Holy day: "+r.cel.name.split(" (")[0]+(r.usHDO?"":" (not binding in US)"),desc:(r.usHDO?"Binding in the USA. ":"On the 1917 universal list of 10; US bishops keep 6. ")+"Mass obligatory; rest from servile work.",cat:"Orante/HolyDays",alarms:[["Tomorrow is a holy day of obligation: "+r.cel.name.split(" (")[0],"-PT6H"],["Today is a holy day of obligation: "+r.cel.name.split(" (")[0],"PT6H"]]};
       holy.push(ev);all.push(ev)}
     if(r.ind.length){r.ind.forEach((x,i)=>{const ev={uid:"ind-"+r.iso+"-"+i+"@orante",dt,summary:"☩ Plenary: "+(x[3]||x[1]),desc:x[1]+"\nRef: "+x[2]+"\n"+E.PLEN_COND,cat:"Orante/Indulgences"};ind.push(ev);all.push(ev)})}
   }
