@@ -40,7 +40,7 @@ a.b small{font-family:"EB Garamond",serif;font-size:13px;color:inherit;opacity:.
 <div class="line" id="l"></div>
 <a class="b p" id="m" style="margin:22px 0 14px" href="#">Holy Mass Propers <small>Divinum Officium</small></a>
 <div class="hours" id="h"></div>
-<p class="note">Latin with English, Rubrics 1960 (2020 USA calendar), from <a href="https://www.divinumofficium.com/" rel="noopener">Divinum Officium</a>. Open the <a id="app" href="/app/">full Ordo</a> for this day.</p>
+<p class="note">Latin with English: Mass from the 1962 Missal, Hours in Rubrics 1960 (2020 USA calendar), from <a href="https://www.divinumofficium.com/" rel="noopener">Divinum Officium</a>. Open the <a id="app" href="/app/">full Ordo</a> for this day.</p>
 </div>
 <script src="/engine.js"></script>
 <script>
@@ -49,7 +49,7 @@ const q=location.search.slice(1).replace(/[^0-9-]/g,"");const m=q.match(/^(\d{4}
 const now=new Date();const y=m?+m[1]:now.getFullYear(),mo=m?+m[2]:now.getMonth()+1,da=m?+m[3]:now.getDate();
 const dd=String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0")+"-"+y;
 const DO="https://www.divinumofficium.com/cgi-bin/",V="&version=Rubrics%201960%20-%202020%20USA&lang2=English";
-document.getElementById("m").href=DO+"missa/missa.pl?date="+dd+"&date1="+dd+"&command=prayMissa"+V;
+document.getElementById("m").href=DO+"missa/missa.pl?date="+dd+"&date1="+dd+"&command=prayMissa&version=Rubrics%201960%20-%201960&lang2=English";
 const HOURS=[
 ["Matutinum","Matutinus (Matins)","Midnight to 3am","of the morning","Looking forward to Christ's return and the light defeating the dark once and for all."],
 ["Laudes","Laudes (Lauds)","3am to dawn","praises","Celebrating the sunrise and the Resurrection; offering the new day to God."],

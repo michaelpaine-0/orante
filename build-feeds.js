@@ -39,7 +39,7 @@ let SAINTS={};try{JSON.parse(fs.readFileSync(path.join(__dirname,"saints.json"),
 /* Divinum Officium: Mass propers and the Hours for the day, 1960 rubrics, Latin with English */
 const DO="https://www.divinumofficium.com/cgi-bin/",DOV="&version=Rubrics%201960%20-%202020%20USA&lang2=English";
 const doDate=dt=>String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0")+"-"+dt.getFullYear();
-const doMass=dt=>DO+"missa/missa.pl?date="+doDate(dt)+"&date1="+doDate(dt)+"&command=prayMissa"+DOV;
+const doMass=dt=>DO+"missa/missa.pl?date="+doDate(dt)+"&date1="+doDate(dt)+"&command=prayMissa&version=Rubrics%201960%20-%201960&lang2=English";
 const doHour=(dt,h)=>DO+"horas/Pofficium.pl?date1="+doDate(dt)+"&command=pray"+h+DOV;
 const prayLines=dt=>["Mass propers (Divinum Officium): "+doMass(dt),"Lauds: "+doHour(dt,"Laudes"),"Vespers: "+doHour(dt,"Vesperae"),"Compline: "+doHour(dt,"Completorium")];
 /* Novus Ordo (USCCB) for the same day, so Mass-goers can see both calendars */
@@ -64,16 +64,17 @@ years.forEach(y=>{
     const hdo=r.univHDO&&!r.isSunday?(r.usHDO?"Holy day of obligation.":"Holy day on the universal list; not binding in the United States."):null;
     const dot=t=>/[.!?]$/.test(t.trim())?t.trim():t.trim()+".";
     const indS=r.ind.map(x=>"Plenary indulgence: "+dot(x[1])).concat(r.ind.length?["Usual conditions: Confession, Communion, prayer for the Pope, no attachment to sin."]:[]);
-    const link="https://orante.net/o/?"+r.iso,pray="Private devotions: "+link;
+    const link="https://orante.net/o/?"+r.iso,pray="Mass and private devotions: "+link;
     const local="For local norms, dispensations, and transfers, ask your pastor or local ordinary.";
-    /* one event per day: [dot] what binds: season, class. / one paragraph / one link */
+    /* one event per day: [dot] season: class (newer name). what binds. / bullets / one link */
     const binds=[hdo?(r.usHDO?"Holy Day of Obligation":"Holy Day on the universal list, not binding in the United States"):null,fastS?fastS.replace(/ abs/," Abs"):null].filter(Boolean).join(", ");
-    const head=sw+" "+(binds?binds+": ":"")+r.season+", "+cls(r.cel.cls).replace(/class/,"Class")+".";
-    const para=[sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean).join(" ");
-    const desc=[head,para,pray].filter(Boolean).join("\n");
+    const nu=r.cel.kind==="feast"?["Solemnity","Feast","Memorial"][r.cel.cls-1]:null;
+    const head=sw+" "+r.season+": Class "+["I","II","III","IV"][r.cel.cls-1]+(nu?" ("+nu+")":"")+"."+(binds?" "+binds+".":"");
+    const pts=[sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean);
+    const desc=[head,...pts.map(t=>"\u2022 "+t),"\u2022 "+pray].join("\n");
     const h=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
-    const html="<html><body><p>"+h(head)+"</p>"+(para?"<p>"+h(para)+"</p>":"")+'<p><a href="'+link+'">Private devotions</a></p></body></html>';
-    const title=r.cel.name;
+    const html="<html><body><p>"+h(head)+"</p><ul>"+pts.map(t=>"<li>"+h(t)+"</li>").join("")+'<li><a href="'+link+'">Mass and private devotions</a></li></ul></body></html>';
+    const title=r.cel.name.replace("Our Lord Jesus Christ","Our Lord, Jesus Christ");
     const fe={uid:"feast-"+r.iso+"@orante",dt,summary:sw+" "+title,desc,html,url:link,cat:"Orante/Feasts",
       alarms:[["Today: "+title+(fastS?". "+fastS:"")+(hdo?". Holy day of obligation":""),"PT6H"]].concat((r.cel.cls===1&&!r.isSunday)||r.fast||hdo?[["Tomorrow: "+title+(fastS?", "+fastS.toLowerCase():"")+(hdo?", holy day of obligation":""),"-PT6H"]]:[])};
     feasts.push(fe);all.push(fe);

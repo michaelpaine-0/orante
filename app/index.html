@@ -889,7 +889,7 @@ function renderDetail(){
   // 4. Pray the day (Divinum Officium, 1960 rubrics)
   const DO="https://www.divinumofficium.com/cgi-bin/",DOV="&version=Rubrics%201960%20-%202020%20USA&lang2=English",dd=String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0")+"-"+dt.getFullYear();
   const L=(t,u)=>'<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>';
-  h+='<div class="sec"><h3>Pray the day</h3><ul><li>'+L("Mass propers",DO+"missa/missa.pl?date="+dd+"&date1="+dd+"&command=prayMissa"+DOV)+' <span class="ref">Divinum Officium</span></li><li>'+["Matutinum|Matins","Laudes|Lauds","Prima|Prime","Tertia|Terce","Sexta|Sext","Nona|None","Vesperae|Vespers","Completorium|Compline"].map(x=>{const [c,t]=x.split("|");return L(t,DO+"horas/Pofficium.pl?date1="+dd+"&command=pray"+c+DOV)}).join(" · ")+'</li></ul></div>';
+  h+='<div class="sec"><h3>Pray the day</h3><ul><li>'+L("Mass propers",DO+"missa/missa.pl?date="+dd+"&date1="+dd+"&command=prayMissa&version=Rubrics%201960%20-%201960&lang2=English")+' <span class="ref">Divinum Officium</span></li><li>'+["Matutinum|Matins","Laudes|Lauds","Prima|Prime","Tertia|Terce","Sexta|Sext","Nona|None","Vesperae|Vespers","Completorium|Compline"].map(x=>{const [c,t]=x.split("|");return L(t,DO+"horas/Pofficium.pl?date1="+dd+"&command=pray"+c+DOV)}).join(" · ")+'</li></ul></div>';
   // 5. Indulgences
   const ind=r.ind.map(x=>'<li><span class="pl">Plenary</span>: '+esc(x[1])+' <span class="ref">'+esc(x[2])+'</span></li>');
   if(state.daily)DAILY_PLEN.forEach(x=>ind.push('<li class="note">Any day: '+esc(x[0])+' <span class="ref">'+esc(x[1])+'</span></li>'));
