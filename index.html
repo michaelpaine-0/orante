@@ -262,7 +262,7 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 .ctabar.on-paper .cta.glass::after{display:block;background:linear-gradient(135deg,rgba(255,255,255,.95) 0,rgba(30,26,23,.14) 30%,rgba(30,26,23,.08) 62%,rgba(30,26,23,.30) 100%)}
 /* the Ordo, third section: the nave stays behind while the calendar scrolls over it, so its glass has something to bend */
 .ordo{position:relative;background:#14110e;color:#fff}
-#ordoHost{position:relative;min-height:100svh}
+#ordoHost{position:relative;min-height:60svh}
 .ctabar.over-ordo .consent{display:none}
 .ordo-wait{margin:0;padding:120px 24px;text-align:center;color:rgba(255,255,255,.75)}.ordo-wait a{color:inherit}
 /* one nave behind the whole page: it stays put while everything scrolls over it, and dims once the first screen is passed */
@@ -270,10 +270,15 @@ html{background:#14110e}body{background:none}
 .nave{background:none}.stage{position:fixed;inset:0;height:100lvh;z-index:-1;background:#14110e}
 .shade{position:absolute;inset:0;background:#0c0906;opacity:var(--shade,0);pointer-events:none}
 .today,footer,.ordo{background:none}
-.today{padding-bottom:48px}
+section.sec.today{padding:20px var(--gutter) 20px}
+/* the two tiles are dark glass over the nave in either theme */
+.tile{--surface:rgba(20,16,12,.46);color:#f6f0e3;-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16),0 12px 34px rgba(0,0,0,.32)!important;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.tile .k,.tile .k b,.tile .ln{color:rgba(255,255,255,.74)}
+.tile li{background:rgba(255,255,255,.10);color:#f6f0e3}.tile li.ob{background:#f1ebdd;color:#16120f;text-shadow:none}.tile li.fa{background:rgba(243,168,134,.16);color:#f3a886}
+@media (prefers-reduced-transparency:reduce){.tile{--surface:#1e1a17;backdrop-filter:none;-webkit-backdrop-filter:none}}
 .top.paper{color:#fff;background:rgba(12,9,6,.42);border-bottom:0;-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3)}
 .top.paper .wm{text-shadow:0 1px 10px rgba(0,0,0,.5)}
-footer{border-top:0;color:rgba(255,255,255,.74);padding-bottom:calc(190px + env(safe-area-inset-bottom,0px));text-shadow:0 1px 8px rgba(0,0,0,.4)}footer a:hover{color:#fff}
+footer{border-top:0;color:rgba(255,255,255,.74);padding-top:8px;padding-bottom:calc(170px + env(safe-area-inset-bottom,0px));text-shadow:0 1px 8px rgba(0,0,0,.4)}footer a:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -404,6 +409,8 @@ document.addEventListener("touchstart",e=>{touch=true;const t=e.touches[0],b=sta
 document.addEventListener("touchmove",e=>{const t=e.touches[0],b=stage.getBoundingClientRect();tgt={x:t.clientX-b.left,y:t.clientY-b.top};kick()},{passive:true});
 document.addEventListener("touchend",()=>{tgt=null;kick()});
 addEventListener("resize",fit);addEventListener("scroll",onScroll,{passive:true});
+/* the first move down from the very top carries the page to the tiles, just under the header */
+{let prev=scrollY,auto=0;const lift=()=>{const y=scrollY;if(prev<4&&y>prev&&Date.now()>auto&&!matchMedia("(prefers-reduced-motion:reduce)").matches){auto=Date.now()+900;scrollTo({top:first.getBoundingClientRect().top+y-78,behavior:"smooth"})}prev=y};addEventListener("scroll",lift,{passive:true})}
 img.decode().catch(()=>{}).finally(()=>{fit();onScroll()});fit();onScroll();
 })();
 
@@ -532,7 +539,20 @@ build();addEventListener("resize",build);(document.fonts&&document.fonts.ready?d
 const GLASS=`
 :host{display:block;--bg:transparent;--panel:transparent;--fg:#f6f0e3;--muted:rgba(255,255,255,.72);--line:rgba(255,255,255,.13);--rule:rgba(255,255,255,.26);--accent:#e3d3f5;--accent-fg:#1a1322;--soft:rgba(255,255,255,.10);--today:#ecd08a;--fast:#f3a886;--ind:#96d6e6;--l-black:#000;color:var(--fg);font-family:var(--serif);font-size:16px;line-height:1.5;font-variant-numeric:oldstyle-nums;text-shadow:0 1px 8px rgba(0,0,0,.35);color-scheme:dark}
 *{box-sizing:border-box}
-.wrap{padding-block:104px 170px}.top h1,.wrap>nav{display:none}header.top{border:0;justify-content:flex-end;position:static;background:none}
+.wrap{padding-block:8px 28px;position:relative}.wrap nav,.top h1,header.top,.filters{display:none!important}
+/* three pills: Date, Search, Filter. Each opens a glass pop-up that grows from the pill it came from */
+.bar3{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.bar3 .btn{font-size:17px;min-height:44px;padding:8px 18px;display:inline-flex;align-items:center;gap:8px}
+.bar3 .btn[aria-expanded="true"]{background:#fff;color:#16120f;text-shadow:none}
+.bar3 .btn small{font-size:13px;opacity:.7}
+.pop.gl{position:absolute;z-index:6;left:0;top:0;width:min(380px,100%);padding:18px;border-radius:26px;background:rgba(20,16,12,.34);will-change:transform,opacity}
+.pop h4{margin:0 0 10px;font:500 13px/1 var(--serif);font-variant:small-caps;letter-spacing:.1em;color:var(--muted)}
+.pop .rowx{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.pop .rowx+h4{margin-top:18px}
+.pop .month-title{flex:1;text-align:center;font-family:var(--display);font-size:26px;min-width:0}
+.pop select{flex:1}.pop .search{width:100%;min-width:0;font-style:italic}
+.pop label{display:flex;align-items:center;gap:10px;min-height:44px;width:100%;cursor:pointer;font-size:17px}
+.pop label input{width:20px;height:20px;accent-color:#fff}
+.pop .views{display:flex;gap:8px}.pop #prev,.pop #next{min-width:44px;justify-content:center}
 /* glass panels: frosted so the text reads, bent at the rim, a hairline of caught light */
 .gl{position:relative;border:0!important;border-radius:24px;background:rgba(20,16,12,.22);-webkit-backdrop-filter:blur(12px) brightness(.8) saturate(1.3);backdrop-filter:blur(12px) brightness(.8) saturate(1.3);box-shadow:0 14px 40px rgba(0,0,0,.30)}
 .gl::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:3;background:linear-gradient(135deg,rgba(255,255,255,.7) 0,rgba(255,255,255,.10) 28%,rgba(255,255,255,.04) 62%,rgba(255,255,255,.45) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
@@ -559,7 +579,35 @@ function mount(html){const doc=new DOMParser().parseFromString(html,"text/html")
   root.innerHTML='<svg id="defs" width="0" height="0" style="position:absolute" aria-hidden="true"></svg><style>'+css+'</style><style>'+GLASS+'</style><div class="wrap">'+wrap.innerHTML+'</div>';
   ["#grid",".tablewrap","#key","#detail"].forEach(q=>{const el=root.querySelector(q);if(el)el.classList.add("gl")});
   new Function("document",code)({querySelector:q=>root.querySelector(q),querySelectorAll:q=>root.querySelectorAll(q),addEventListener:(t,f,o)=>root.addEventListener(t,f,o)});
-  glass(root)}
+  popups(root);glass(root)}
+/* Date, Search and Filter: the Ordo's own controls are moved, with their handlers, into three pop-ups */
+function popups(root){const $=q=>root.querySelector(q),wrap=$(".wrap"),main=$("main"),reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const bar=document.createElement("div");bar.className="bar3";bar.innerHTML='<button class="btn" type="button" data-pop="date" aria-expanded="false" aria-haspopup="dialog"><span id="dateLbl"></span></button><button class="btn" type="button" data-pop="search" aria-expanded="false" aria-haspopup="dialog">Search<small id="qLbl"></small></button><button class="btn" type="button" data-pop="filter" aria-expanded="false" aria-haspopup="dialog">Filter<small id="fLbl"></small></button>';
+  const mk=(id,label)=>{const d=document.createElement("div");d.className="pop gl";d.id="pop-"+id;d.hidden=true;d.setAttribute("role","dialog");d.setAttribute("aria-label",label);return d};
+  const row=(...n)=>{const r=document.createElement("div");r.className="rowx";n.forEach(x=>x&&r.appendChild(x));return r},h4=t=>{const h=document.createElement("h4");h.textContent=t;return h};
+  const pd=mk("date","Date"),ps=mk("search","Search"),pf=mk("filter","Filter");
+  pd.append(h4("Month"),row($("#prev"),$("#mtitle"),$("#next")),h4("Year"),row($("#year"),$("#todayBtn")));
+  ps.append(h4("Find a feast"),row($("#q")));
+  const labels=[...root.querySelectorAll(".filters label")];pf.append(h4("View"),row($(".views")),h4("Show"),row(...labels));const hint=$("#hint");
+  wrap.insertBefore(bar,main);wrap.append(pd,ps,pf);if(hint)wrap.insertBefore(hint,main);
+  /* the pills say what is set */
+  const lbl=()=>{$("#dateLbl").textContent=$("#mtitle").textContent;const q=$("#q").value.trim();$("#qLbl").textContent=q?"\u201C"+q+"\u201D":"";const n=labels.filter(l=>l.querySelector("input").checked).length;$("#fLbl").textContent=n+" on"};
+  new MutationObserver(lbl).observe($("#mtitle"),{childList:true,characterData:true,subtree:true});root.addEventListener("input",lbl);root.addEventListener("change",lbl);lbl();
+  /* one spring per pop-up, 0 shut and 1 open, always from its live value so it can be reversed mid-flight; it grows from the pill's own centre */
+  const P={};let open=null;
+  [["date",pd],["search",ps],["filter",pf]].forEach(([k,el])=>{const b=bar.querySelector('[data-pop="'+k+'"]'),o=P[k]={el,b,p:0,v:0,to:0,raf:0,last:0};
+    o.place=()=>{const w=wrap.getBoundingClientRect(),r=b.getBoundingClientRect(),pw=Math.min(380,w.width);let left=r.left-w.left;left=Math.max(0,Math.min(left,w.width-pw));el.style.left=left+"px";el.style.top=(r.bottom-w.top+10)+"px";el.style.transformOrigin=(r.left-w.left+r.width/2-left)+"px -"+(10+r.height/2)+"px"};
+    o.draw=()=>{const p=o.p;el.style.transform="scale("+(.55+.45*p).toFixed(4)+")";el.style.opacity=Math.max(0,Math.min(1,p*1.4)).toFixed(3)};
+    o.step=t=>{const dt=Math.min(.032,(t-o.last)/1000||.016);o.last=t;const k=o.to?260:340,z=o.to?.78:1,c=2*z*Math.sqrt(k);o.v+=(-k*(o.p-o.to)-c*o.v)*dt;o.p+=o.v*dt;o.draw();
+      if(Math.abs(o.p-o.to)>.002||Math.abs(o.v)>.02)o.raf=requestAnimationFrame(o.step);else{o.raf=0;o.p=o.to;o.v=0;o.draw();if(!o.to)el.hidden=true}};
+    o.set=on=>{o.to=on?1:0;b.setAttribute("aria-expanded",on?"true":"false");if(on){el.hidden=false;o.place();const r=el.getBoundingClientRect(),over=r.bottom-(innerHeight-150);if(over>0)scrollBy({top:Math.min(over,b.getBoundingClientRect().top-90),behavior:reduce?"auto":"smooth"})}if(reduce){o.p=o.to;o.draw();if(!on)el.hidden=true;return}if(!o.raf){o.last=performance.now();o.raf=requestAnimationFrame(o.step)}};
+    o.draw();
+    b.addEventListener("click",e=>{e.stopPropagation();const was=open===k;if(open&&open!==k)P[open].set(false);open=was?null:k;o.set(!was);if(!was&&k==="search")setTimeout(()=>$("#q").focus({preventScroll:true}),60)})});
+  const shut=()=>{if(open){P[open].set(false);open=null}};
+  document.addEventListener("pointerdown",e=>{if(!open)return;const path=e.composedPath();if(path.includes(P[open].el)||path.includes(P[open].b))return;shut()});
+  root.addEventListener("keydown",e=>{if(e.key==="Escape"&&open){const b=P[open].b;shut();b.focus()}});
+  addEventListener("resize",()=>{if(open)P[open].place()});
+  $("#todayBtn").addEventListener("click",shut);$(".views").addEventListener("click",shut)}
 function glass(root){const defs=root.getElementById("defs"),NS="http://www.w3.org/2000/svg",reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
   const lens=CSS.supports("backdrop-filter","url(#a)")&&!/^((?!chrome|android).)*safari/i.test(navigator.userAgent);
   /* rim-only displacement map, drawn to each panel's own size, redrawn when the panel changes size */
