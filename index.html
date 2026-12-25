@@ -323,7 +323,7 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 <footer>
   <div class="in">
     <nav aria-label="Legal"><a href="/about/">About</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/legal/disclaimer.html">Disclaimer</a><a href="/legal/accessibility.html">Accessibility</a><a href="/legal/contact.html">Contact</a></nav>
-    <span>Orante, 2026. No cookies, no accounts, no analytics.</span>
+    <span>Orante, 2026. No cookies, no accounts, no analytics. <a href="#" onclick="oranteChoice();return false">Privacy choices</a></span>
   </div>
 </footer>
 <div class="ctabar" id="bar">
@@ -511,5 +511,6 @@ function build(){const w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight
   x.putImageData(d,0,0);img.setAttribute("href",c.toDataURL());img.setAttribute("width",w);img.setAttribute("height",h);disp.setAttribute("scale",String(Math.round(bez*2.6)))}
 build();addEventListener("resize",build);(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(build)})();
 </script>
+<script src="/consent.js" defer></script>
 </body>
 </html>
