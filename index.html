@@ -202,8 +202,8 @@ footer a:hover{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.sheet{transition:opacity .2s ease}.cta{transition:none}}
 
 /* ---- v3: pinned picture, paper slides over it; text reveals line by line ---- */
-.nave{position:sticky;top:0;height:100svh;z-index:0}
-.hold{height:55svh}
+.nave{position:relative;height:100svh}
+.stage{position:relative}
 section.sec,footer{position:relative;z-index:2}
 footer{background:var(--paper)}
 section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
@@ -247,8 +247,6 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
     </div>
   </div>
 </div>
-
-<div class="hold" aria-hidden="true"></div>
 
 <section class="sec today" id="today" aria-labelledby="todayH">
   <div class="in">
