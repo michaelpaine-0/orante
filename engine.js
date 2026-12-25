@@ -534,8 +534,8 @@ function computeDay(dt,Y,opts){
     else{
       const f=main.flags;
       if(f.includes("b"))pref="Blessed Virgin Mary";
-      else if(f.includes("a")&&!/Evangelist|Mark|Luke/.test(main.name))pref="Apostles";
-      else if(f.includes("a"))pref="Apostles";
+      else if(f.replace("leap","").includes("a")&&!/Evangelist|Mark|Luke/.test(main.name))pref="Apostles";
+      else if(f.replace("leap","").includes("a"))pref="Apostles";
       else if(f.includes("j"))pref="St Joseph";
       else if(f.includes("L")&&/Transfiguration|Baptism/.test(main.name))pref="Nativity";
       else if(f.includes("L")&&/Cross|Blood/.test(main.name))pref="Holy Cross";
@@ -554,7 +554,7 @@ function computeDay(dt,Y,opts){
     if(temp.kind==="vigil"&&temp.color==="violet")gloria=false;
   } else {
     gloria=!(main.flags.includes("v")||main.flags.includes("souls"));
-    credo=main.cls===1||main.flags.includes("a")||main.flags.includes("b")||main.flags.includes("d")||main.flags.includes("L")||main.flags.includes("j")||!!temp.oct;
+    credo=main.cls===1||main.flags.replace("leap","").includes("a")||main.flags.includes("b")||main.flags.includes("d")||main.flags.includes("L")||main.flags.includes("j")||!!temp.oct;
     if(main.flags.includes("souls"))credo=false;
   }
   if(isSunday&&cel!==temp)credo=true;

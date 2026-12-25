@@ -15,7 +15,7 @@ rc.generateCalendar(year).then(c=>{const out={};
   if(/Ascension/.test(p.name)&&dow===4)note.push('Most US dioceses keep the Ascension on the following Sunday; Boston, Hartford, New York, Newark, Omaha and Philadelphia keep Thursday.');
   let fast=null;
   if(d===iso(ash)||d===iso(gf))fast='Fast and abstinence (1983 Code: ages 18–59 fast, from 14 abstain).';
-  else if(dow===5&&dt>ash&&dt<E)fast='Abstinence from meat (Friday of Lent).';
+  else if(dow===5&&dt>ash&&dt<E&&String(p.rank).toLowerCase()!=='solemnity')fast='Abstinence from meat (Friday of Lent).';
   else if(dow===5&&!(String(p.rank).toLowerCase()==='solemnity'))fast='Friday penance: abstinence or another work of penance (USCCB 1966).';
   out[d]={name:p.name,rank:p.rankName||p.rank,color:(p.colorNames||p.colors||[])[0],season:(p.seasonNames||[])[0],week:p.calendar&&p.calendar.weekOfSeason,opt,hdo:hd,sunday:dow===0,fast,note:note.join(' ')};
  }

@@ -11,8 +11,7 @@
 <meta property="og:title" content="Orante, the traditional Catholic calendar"><meta property="og:description" content="The 1962 Missal in the calendar you already use. Free, for Apple, Google and Outlook.">
 <meta property="og:image" content="https://orante.net/plates/master.webp"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<script>try{if(localStorage.getItem("orante-choice")!=="essential")document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">')}catch(e){}</script>
 <link rel="preload" as="image" href="/plates/master.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Orante","url":"https://orante.net/","description":"The traditional Catholic liturgical year (1962 Missal) as a free calendar guide and a daily Ordo.","publisher":{"@type":"Organization","name":"Orante","url":"https://orante.net/","logo":"https://orante.net/apple-touch-icon.png","email":"hello@orante.net"}}</script>
 <style>
@@ -266,6 +265,7 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 .ordo-bg{position:sticky;top:0;height:100lvh;margin-bottom:-100lvh;background:#14110e url(/plates/master.webp) 50% 66%/cover no-repeat}
 .ordo-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(12,9,6,.72),rgba(12,9,6,.5) 45%,rgba(12,9,6,.7))}
 #ordoHost{position:relative;min-height:100svh}
+.ctabar.over-ordo .consent{display:none}
 .ordo-wait{margin:0;padding:120px 24px;text-align:center;color:rgba(255,255,255,.75)}.ordo-wait a{color:inherit}
 </style>
 </head>
@@ -319,18 +319,6 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
   <div id="ordoHost"><p class="ordo-wait">Loading the Ordo. <a href="/app/">Open it on its own page</a>.</p></div>
 </section>
 
-<section class="sec layers" aria-labelledby="layersH">
-  <div class="in">
-    <h2 class="sr" id="layersH">The four layers</h2>
-    <div class="rows" id="rows">
-      <div class="row"><h3><span class="sw c-violet"></span>Feasts</h3><p>Each day's feast, colour and rank, with a sentence on the saint.</p><span class="n" data-n="feasts">—<small>days</small></span></div>
-      <div class="row"><h3><span class="sw" style="background:var(--fast)"></span>Fasts</h3><p>Fast and abstinence under the 1917 Code.</p><span class="n" data-n="fasts">—<small>days</small></span></div>
-      <div class="row"><h3><span class="sw c-gold"></span>Holy days</h3><p>Days of obligation, universal and United States.</p><span class="n" data-n="holydays">—<small>days</small></span></div>
-      <div class="row"><h3><span class="sw" style="background:var(--ind)"></span>Indulgences</h3><p>Plenary indulgences tied to dates.</p><span class="n" data-n="indulgences">—<small>days</small></span></div>
-    </div>
-    <p style="margin-top:22px;color:var(--ink-2)"><a href="/about/">Alerts, sources and removal</a></p>
-  </div>
-</section>
 
 <footer>
   <div class="in">
@@ -479,7 +467,7 @@ const endDrag=e=>{if(!drag||e.pointerId!==drag.id)return;const h=drag.hist,[t0,p
   const proj=y+(vel/1000)*0.998/(1-0.998)*1000/1000;drag=null;go(proj>.5||vel>1.8?1:0,vel)};
 sheet.addEventListener("pointerup",endDrag);sheet.addEventListener("pointercancel",endDrag);
 /* the bar's button: press feedback is on pointerdown via :active; the bar reads as paper once the nave has scrolled away */
-const firstSec=document.getElementById("today");addEventListener("scroll",()=>{const o=document.getElementById("ordo").getBoundingClientRect(),line=innerHeight-70;bar.classList.toggle("on-paper",firstSec.getBoundingClientRect().top<line&&!(o.top<line&&o.bottom>line))},{passive:true});
+const firstSec=document.getElementById("today");addEventListener("scroll",()=>{const o=document.getElementById("ordo").getBoundingClientRect(),line=innerHeight-70;const over=o.top<line&&o.bottom>line;bar.classList.toggle("over-ordo",over);bar.classList.toggle("on-paper",firstSec.getBoundingClientRect().top<line&&!over)},{passive:true});
 apply();
 /* press feedback grows from the point touched */
 document.addEventListener("pointerdown",e=>{const b=e.target.closest(".cta,.btn,.pill,.seg button,summary,.more,.tile");if(!b)return;const r=b.getBoundingClientRect();b.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%"},{passive:true});
@@ -505,7 +493,7 @@ function go(){const E=window.ORDO;if(!E)return setTimeout(go,60);
   const n={feasts:0,fasts:0,holydays:0,indulgences:0};for(let m=1;m<=12;m++)for(let d=1;d<=31;d++){const dt=E.D(y,m,d);if(dt.getMonth()!==m-1)continue;const q=E.computeDay(dt,Y,{us:true});n.feasts++;if(q.fast)n.fasts++;if(q.univHDO&&!q.isSunday)n.holydays++;if(q.ind.length)n.indulgences++}
   document.querySelectorAll("[data-n]").forEach(el=>{el.innerHTML=n[el.dataset.n]+'<small>days</small>'});
   // the parish calendar for the same day
-  fetch("/novus-"+y+".json?v=3").then(r=>r.ok?r.json():{}).then(J=>{const v=J[iso];const el=document.getElementById("calNO");if(!v){el.innerHTML='<div class="k"><b>Novus Ordo</b><span>USCCB</span></div><p style="margin-top:12px;color:var(--mute)">Not yet published for '+y+'.</p>';return}
+  fetch("/novus-"+y+".json?v=4").then(r=>r.ok?r.json():{}).then(J=>{const v=J[iso];const el=document.getElementById("calNO");if(!v){el.innerHTML='<div class="k"><b>Novus Ordo</b><span>USCCB</span></div><p style="margin-top:12px;color:var(--mute)">Not yet published for '+y+'.</p>';return}
     const L=[];if(v.sunday)L.push('<li class="ob">Sunday: Mass obligatory.</li>');else if(v.hdo)L.push('<li class="ob">Holy day of obligation in the United States.</li>');if(v.note)L.push('<li>'+esc(v.note)+'</li>');if(v.fast&&!(/^Friday penance/.test(v.fast)&&String(v.rank).toLowerCase()==="solemnity"))L.push('<li class="fa">'+esc(v.fast)+'</li>');if(v.opt&&v.opt.length)L.push('<li>Optional: '+esc(v.opt.join("; "))+'</li>');if(!L.length)L.push('<li>No fast. No obligation.</li>');
     el.innerHTML='<div class="k"><b>Novus Ordo</b></div><h3>'+esc(v.name)+'</h3><div class="ln">'+vest(v.color)+'<span>'+esc(v.season||"")+': '+esc(capw(v.rank))+'</span></div><ul>'+L.join("")+'</ul>'}).catch(()=>{})}
 go();
@@ -537,7 +525,7 @@ build();addEventListener("resize",build);(document.fonts&&document.fonts.ready?d
 const GLASS=`
 :host{display:block;--bg:transparent;--panel:transparent;--fg:#f6f0e3;--muted:rgba(255,255,255,.72);--line:rgba(255,255,255,.13);--rule:rgba(255,255,255,.26);--accent:#e3d3f5;--accent-fg:#1a1322;--soft:rgba(255,255,255,.10);--today:#ecd08a;--fast:#f3a886;--ind:#96d6e6;--l-black:#000;color:var(--fg);font-family:var(--serif);font-size:16px;line-height:1.5;font-variant-numeric:oldstyle-nums;text-shadow:0 1px 8px rgba(0,0,0,.35);color-scheme:dark}
 *{box-sizing:border-box}
-.wrap{padding-block:104px 170px}.top h1,.wrap>nav{display:none}.top{border:0;justify-content:flex-end}
+.wrap{padding-block:104px 170px}.top h1,.wrap>nav{display:none}header.top{border:0;justify-content:flex-end;position:static;background:none}
 /* glass panels: frosted so the text reads, bent at the rim, a hairline of caught light */
 .gl{position:relative;border:0!important;border-radius:24px;background:rgba(20,16,12,.22);-webkit-backdrop-filter:blur(12px) brightness(.8) saturate(1.3);backdrop-filter:blur(12px) brightness(.8) saturate(1.3);box-shadow:0 14px 40px rgba(0,0,0,.30)}
 .gl::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:3;background:linear-gradient(135deg,rgba(255,255,255,.7) 0,rgba(255,255,255,.10) 28%,rgba(255,255,255,.04) 62%,rgba(255,255,255,.45) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
@@ -545,7 +533,7 @@ const GLASS=`
 aside.detail.gl{padding:22px;top:84px;max-height:calc(100vh - 230px)}
 @media (max-width:960px){aside.detail.gl{padding:20px;max-height:none}}
 .dow{background:transparent}
-table.list th{background:rgba(20,16,12,.9);top:0}
+table.list th{background:transparent;position:static}
 /* things you press: a spring on scale, a highlight under the pointer */
 .btn,.cell:not(.empty),select,.search{transform:scale(var(--s,1));-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .cell:not(.empty){background:transparent;overflow:hidden}

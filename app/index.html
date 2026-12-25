@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Orante">
 <link rel="manifest" href='data:application/manifest+json,{"name":"Orante","short_name":"Orante","display":"standalone","start_url":".","background_color":"%23f7f5f0","theme_color":"%233b2a52"}'>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<script>try{if(localStorage.getItem("orante-choice")!=="essential")document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">')}catch(e){}</script>
 <style>
 /* Orante · Ordo. One serif family, hairline rules, liturgical colour as a thin bar. */
 :root{
@@ -715,8 +715,8 @@ function computeDay(dt,Y,opts){
     else{
       const f=main.flags;
       if(f.includes("b"))pref="Blessed Virgin Mary";
-      else if(f.includes("a")&&!/Evangelist|Mark|Luke/.test(main.name))pref="Apostles";
-      else if(f.includes("a"))pref="Apostles";
+      else if(f.replace("leap","").includes("a")&&!/Evangelist|Mark|Luke/.test(main.name))pref="Apostles";
+      else if(f.replace("leap","").includes("a"))pref="Apostles";
       else if(f.includes("j"))pref="St Joseph";
       else if(f.includes("L")&&/Transfiguration|Baptism/.test(main.name))pref="Nativity";
       else if(f.includes("L")&&/Cross|Blood/.test(main.name))pref="Holy Cross";
@@ -735,7 +735,7 @@ function computeDay(dt,Y,opts){
     if(temp.kind==="vigil"&&temp.color==="violet")gloria=false;
   } else {
     gloria=!(main.flags.includes("v")||main.flags.includes("souls"));
-    credo=main.cls===1||main.flags.includes("a")||main.flags.includes("b")||main.flags.includes("d")||main.flags.includes("L")||main.flags.includes("j")||!!temp.oct;
+    credo=main.cls===1||main.flags.replace("leap","").includes("a")||main.flags.includes("b")||main.flags.includes("d")||main.flags.includes("L")||main.flags.includes("j")||!!temp.oct;
     if(main.flags.includes("souls"))credo=false;
   }
   if(isSunday&&cel!==temp)credo=true;
@@ -802,6 +802,9 @@ const $=s=>document.querySelector(s);
 let state={year:2026,month:0,view:"month",sel:null,us:true,strict:false,daily:false};
 try{const s=JSON.parse(localStorage.getItem("orante")||"{}");Object.assign(state,s)}catch(e){}
 const today=new Date();
+/* a stored state is only a memory of options: bad values are dropped, and the Ordo always opens on today, or on the day named in the address */
+state.year=+state.year;if(!(state.year>=2026&&state.year<=2030))state.year=2026;state.month=+state.month;if(!(state.month>=0&&state.month<=11))state.month=0;state.view="month";state.sel=null;
+{const h=(location.hash||"").match(/^#(\d{4})-(\d{2})-(\d{2})$/),t=h?new Date(+h[1],+h[2]-1,+h[3]):today;if(t.getFullYear()>=2026&&t.getFullYear()<=2030&&!isNaN(t)){state.year=t.getFullYear();state.month=t.getMonth();state.sel=iso(t)}}
 if(!state.sel){state.year=Math.min(2030,Math.max(2026,today.getFullYear()));state.month=today.getFullYear()===state.year?today.getMonth():0;state.sel=iso(today.getFullYear()===state.year?today:D(state.year,1,1))}
 let Y=null,cache={};
 function rebuild(){Y=buildYear(state.year);computeTransfers(Y,state.year,{us:state.us,strict:state.strict});cache={}}
@@ -846,7 +849,7 @@ function renderList(){
   }
   $("#list").innerHTML=h+'</tbody>';
 }
-let NOVUS={},NVY={};function novus(y){if(NVY[y])return;NVY[y]=1;fetch("/novus-"+y+".json?v=3").then(r=>r.ok?r.json():{}).then(j=>{Object.assign(NOVUS,j);if(state.view!=="key")renderDetail()}).catch(()=>{})}
+let NOVUS={},NVY={};function novus(y){if(NVY[y])return;NVY[y]=1;fetch("/novus-"+y+".json?v=4").then(r=>r.ok?r.json():{}).then(j=>{Object.assign(NOVUS,j);if(state.view!=="key")renderDetail()}).catch(()=>{})}
 let SAINTS=null;fetch("/saints.json").then(r=>r.ok?r.json():[]).then(a=>{SAINTS={};a.forEach(x=>SAINTS[x.key]=x);if(state.view!=="key")renderDetail()}).catch(()=>{SAINTS={}});
 function renderDetail(){
   const dt=new Date(state.sel+"T12:00:00");const r=day(dt);
@@ -931,8 +934,8 @@ document.addEventListener("click",e=>{
   const v=e.target.closest("[data-view]");if(v){state.view=v.dataset.view;render();return}
 });
 /* months run on across the years the Ordo covers, and stop at either end */
-$("#prev").onclick=()=>{if(state.month>0)state.month--;else if(state.year>2026){state.year--;state.month=11;rebuild()}render()};
-$("#next").onclick=()=>{if(state.month<11)state.month++;else if(state.year<2030){state.year++;state.month=0;rebuild()}render()};
+$("#prev").onclick=()=>{if(state.month>0)state.month--;else if(state.year>2026){state.year--;state.month=11;rebuild();state.sel=iso(D(state.year,12,1))}render()};
+$("#next").onclick=()=>{if(state.month<11)state.month++;else if(state.year<2030){state.year++;state.month=0;rebuild();state.sel=iso(D(state.year,1,1))}render()};
 $("#todayBtn").onclick=()=>{if(today.getFullYear()!==state.year){state.year=Math.min(2030,Math.max(2026,today.getFullYear()));rebuild()}state.month=today.getMonth();state.sel=iso(today);state.view="month";render()};
 $("#year").onchange=e=>{state.year=+e.target.value;rebuild();state.sel=iso(D(state.year,state.month+1,1));render()};
 $("#q").oninput=()=>render();

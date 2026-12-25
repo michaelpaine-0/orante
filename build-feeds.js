@@ -82,7 +82,7 @@ years.forEach(y=>{
     const html="<html><body><p>"+h(head)+"</p><ul>"+pts.map(t=>"<li>"+h(t)+"</li>").join("")+'<li><a href="'+link+'">Mass and private devotions</a></li></ul></body></html>';
     const title=r.cel.name.replace("Our Lord Jesus Christ","Our Lord, Jesus Christ");
     const fe={uid:"feast-"+r.iso+"@orante",dt,summary:sw+" "+title,desc,html,url:link,cat:"Orante/Feasts",
-      alarms:[["Today: "+title+(fastS?". "+fastS:"")+(hdo?". Holy day of obligation":""),"PT6H"]].concat((r.cel.cls===1&&!r.isSunday)||r.fast||hdo?[["Tomorrow: "+title+(fastS?", "+fastS.toLowerCase():"")+(hdo?", holy day of obligation":""),"-PT6H"]]:[])};
+      alarms:[["Today: "+title+(fastS?". "+fastS:"")+(hdo&&r.usHDO?". Holy day of obligation":""),"PT6H"]].concat((r.cel.cls===1&&!r.isSunday)||r.fast||hdo?[["Tomorrow: "+title+(fastS?", "+fastS.toLowerCase():"")+(hdo&&r.usHDO?", holy day of obligation":""),"-PT6H"]]:[])};
     feasts.push(fe);all.push(fe);
     if(fastS){const ev={uid:"fast-"+r.iso+"@orante",dt,summary:"🍞 "+fastS+", "+why,desc:E.FASTLAW[r.fast]+"\n1917 Code: fast ages 21–59, one full meal and two small collations; abstinence from age 7, no flesh meat.\n"+local+"\n"+pray,cat:"Orante/Fasts",alarms:[["Tomorrow: "+fastS+" ("+why+")","-PT6H"]]};fasts.push(ev)}
     if(hdo){const ev={uid:"hdo-"+r.iso+"@orante",dt,summary:"✝ Holy day: "+title.split(" (")[0]+(r.usHDO?"":" (not binding in US)"),desc:hdo+" Mass obligatory; rest from servile work.\n"+local+"\n"+pray,cat:"Orante/HolyDays",alarms:[["Tomorrow is a holy day of obligation: "+title.split(" (")[0],"-PT6H"],["Today is a holy day of obligation: "+title.split(" (")[0],"PT6H"]]};holy.push(ev)}

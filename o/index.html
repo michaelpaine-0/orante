@@ -5,7 +5,7 @@
 <title>Pray the day</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<script>try{if(localStorage.getItem("orante-choice")!=="essential")document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">')}catch(e){}</script>
 <style>
 :root{--ink:#fff;--mute:rgba(255,255,255,.74);color-scheme:dark}
 *{box-sizing:border-box}html{background:#14110e}
@@ -50,7 +50,7 @@ h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-he
 <script src="/engine.js"></script>
 <script>
 (()=>{
-const q=location.search.slice(1).replace(/[^0-9-]/g,"");const m=q.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+let m=location.search.slice(1).match(/^(\d{4})-(\d{2})-(\d{2})(?:&|$)/);if(m){const t=new Date(+m[1],+m[2]-1,+m[3]);if(t.getMonth()!==+m[2]-1||t.getDate()!==+m[3])m=null}
 const now=new Date();const y=m?+m[1]:now.getFullYear(),mo=m?+m[2]:now.getMonth()+1,da=m?+m[3]:now.getDate();
 const dd=String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0")+"-"+y;
 const DO="https://www.divinumofficium.com/cgi-bin/",V="&version=Rubrics%201960%20-%202020%20USA&lang2=English";
@@ -68,7 +68,7 @@ document.getElementById("h").innerHTML=HOURS.map(h=>'<a class="lg hr" href="'+DO
 document.getElementById("app").href="/app/#"+y+"-"+String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0");
 const E=window.ORDO;if(!E)return;const Y=E.buildYear(y);E.computeTransfers(Y,y,{us:true});const r=E.computeDay(E.D(y,mo,da),Y,{us:true});
 const cls=c=>c>=1&&c<=4?"Class "+["I","II","III","IV"][c-1]:"";const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-document.getElementById("t").textContent=r.cel.name.replace("Our Lord Jesus Christ","Our Lord, Jesus Christ");document.title=r.cel.name+", pray the day";
+document.getElementById("t").textContent=r.cel.name.replace("Our Lord Jesus Christ","Our Lord, Jesus Christ");document.title=r.cel.name.replace("Our Lord Jesus Christ","Our Lord, Jesus Christ")+", devotions";
 document.getElementById("d").textContent=E.DOW[r.dow]+", "+E.MON[mo-1]+" "+da+", "+y;
 const col={white:"#f1ebdd",red:"#9e2a25",green:"#3b6b45",violet:"#5a3b7a",rose:"#c57a93",black:"#1a1a1a",gold:"#b8933b"}[r.color]||"#999";
 const orph=r.color==="white"||r.color==="rose"?"#b8933b":"#e2c77a";
