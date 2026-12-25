@@ -11,1952 +11,2000 @@ REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
 UID:ind-2026-01-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:☩ Plenary: Veni Creator (1 Jan)
-DESCRIPTION:• Veni Creator sung or recited publicly on 1 January.\n• Ho
- w to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/
- tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.h
- tml\n• For local norms\, dispensations\, and transfers\, ask your pastor
-  or local ordinary.\n• Mass and private devotions: https://orante.net/o/
- ?2026-01-01
+DESCRIPTION:• Veni Creator sung or recited publicly on 1 January.\n• No
+ rms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_
+ curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridi
+ on-indulgentiarum_lt.html\n• For local norms\, dispensations\, and trans
+ fers\, ask your pastor or local ordinary.\n• Mass and private devotions:
+  https://orante.net/o/?2026-01-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-01-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260125
 DTEND;VALUE=DATE:20260126
 SUMMARY:☩ Plenary: Christian Unity week closing
 DESCRIPTION:• Take part in some of the Week of Prayer for Christian Unity
-  (18–25 Jan) and attend its closing.\n• How to gain it (Apostolic Peni
- tentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/docume
- nts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, d
- ispensations\, and transfers\, ask your pastor or local ordinary.\n• Mas
- s and private devotions: https://orante.net/o/?2026-01-25
+  (18–25 Jan) and attend its closing.\n• Norms and grants (Enchiridion 
+ Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/
+ documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2026
+ -01-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-02-20-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2026-02-20
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2026
+ -02-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-02-27-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2026-02-27
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2026
+ -02-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-03-06-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2026-03-06
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2026
+ -03-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-03-13-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2026-03-13
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2026
+ -03-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-03-20-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2026-03-20
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2026
+ -03-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-03-27-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2026-03-27
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2026
+ -03-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
 SUMMARY:☩ Plenary: Tantum ergo at reposition
 DESCRIPTION:• Tantum ergo sung or recited at the solemn reposition of the
-  Blessed Sacrament.\n• How to gain it (Apostolic Penitentiary): https://
- www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_p
- ro_20000129_indulgence_en.html\n• For local norms\, dispensations\, and 
- transfers\, ask your pastor or local ordinary.\n• Mass and private devot
- ions: https://orante.net/o/?2026-04-02
+  Blessed Sacrament.\n• Norms and grants (Enchiridion Indulgentiarum): ht
+ tps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_a
+ ppen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local norms\
+ , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
+ Mass and private devotions: https://orante.net/o/?2026-04-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-03-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:☩ Plenary: Adoration of the Cross
-DESCRIPTION:• Adore the Cross in the solemn liturgical action.\n• How t
- o gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tri
- bunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html
- \n• For local norms\, dispensations\, and transfers\, ask your pastor or
-  local ordinary.\n• Mass and private devotions: https://orante.net/o/?20
- 26-04-03
+DESCRIPTION:• Adore the Cross in the solemn liturgical action.\n• Norms
+  and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cur
+ ia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-
+ indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfer
+ s\, ask your pastor or local ordinary.\n• Mass and private devotions: ht
+ tps://orante.net/o/?2026-04-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:☩ Plenary: Renew baptismal promises
 DESCRIPTION:• Renew baptismal promises in the Easter Vigil (any approved 
- formula).\n• How to gain it (Apostolic Penitentiary): https://www.vatica
- n.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_pro_2000012
- 9_indulgence_en.html\n• For local norms\, dispensations\, and transfers\
- , ask your pastor or local ordinary.\n• Mass and private devotions: http
- s://orante.net/o/?2026-04-04
+ formula).\n• Norms and grants (Enchiridion Indulgentiarum): https://www.
+ vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_2
+ 0020826_enchiridion-indulgentiarum_lt.html\n• For local norms\, dispensa
+ tions\, and transfers\, ask your pastor or local ordinary.\n• Mass and p
+ rivate devotions: https://orante.net/o/?2026-04-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-05-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:☩ Plenary: Urbi et Orbi blessing
 DESCRIPTION:• Receive devoutly the Pope's blessing Urbi et Orbi\, in pers
- on or by live radio\, television or internet.\n• How to gain it (Apostol
- ic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit
- /documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local no
- rms\, dispensations\, and transfers\, ask your pastor or local ordinary.\n
- • Mass and private devotions: https://orante.net/o/?2026-04-05
+ on or by live radio\, television or internet.\n• Norms and grants (Enchi
+ ridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost
+ _penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.
+ html\n• For local norms\, dispensations\, and transfers\, ask your pasto
+ r or local ordinary.\n• Mass and private devotions: https://orante.net/o
+ /?2026-04-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-12-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:☩ Plenary: Divine Mercy devotions
 DESCRIPTION:• Divine Mercy devotions in any church or oratory (Pater\, Cr
- edo\, invocation to the merciful Jesus).\n• How to gain it (Apostolic Pe
- nitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/docu
- ments/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\,
-  dispensations\, and transfers\, ask your pastor or local ordinary.\n• M
- ass and private devotions: https://orante.net/o/?2026-04-12
+ edo\, invocation to the merciful Jesus).\n• Norms and grants (Enchiridio
+ n Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_peni
+ t/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\
+ n• For local norms\, dispensations\, and transfers\, ask your pastor or 
+ local ordinary.\n• Mass and private devotions: https://orante.net/o/?202
+ 6-04-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-05-24-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:☩ Plenary: Veni Creator (Pentecost)
-DESCRIPTION:• Veni Creator sung or recited publicly on Pentecost.\n• Ho
- w to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/
- tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.h
- tml\n• For local norms\, dispensations\, and transfers\, ask your pastor
-  or local ordinary.\n• Mass and private devotions: https://orante.net/o/
- ?2026-05-24
+DESCRIPTION:• Veni Creator sung or recited publicly on Pentecost.\n• No
+ rms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_
+ curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridi
+ on-indulgentiarum_lt.html\n• For local norms\, dispensations\, and trans
+ fers\, ask your pastor or local ordinary.\n• Mass and private devotions:
+  https://orante.net/o/?2026-05-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-06-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:☩ Plenary: Corpus Christi procession
-DESCRIPTION:• Take part devoutly in the Eucharistic procession.\n• How 
- to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tr
- ibunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.htm
- l\n• For local norms\, dispensations\, and transfers\, ask your pastor o
- r local ordinary.\n• Mass and private devotions: https://orante.net/o/?2
- 026-06-04
+DESCRIPTION:• Take part devoutly in the Eucharistic procession.\n• Norm
+ s and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cu
+ ria/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion
+ -indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfe
+ rs\, ask your pastor or local ordinary.\n• Mass and private devotions: h
+ ttps://orante.net/o/?2026-06-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-06-12-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:☩ Plenary: Act of Reparation
 DESCRIPTION:• Act of Reparation (Iesu dulcissime) recited publicly.\n• 
- How to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curi
- a/tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en
- .html\n• For local norms\, dispensations\, and transfers\, ask your past
- or or local ordinary.\n• Mass and private devotions: https://orante.net/
- o/?2026-06-12
+ Norms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roma
+ n_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiri
+ dion-indulgentiarum_lt.html\n• For local norms\, dispensations\, and tra
+ nsfers\, ask your pastor or local ordinary.\n• Mass and private devotion
+ s: https://orante.net/o/?2026-06-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-06-29-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:☩ Plenary: Blessed object + profession of faith
 DESCRIPTION:• Devoutly use an object of piety blessed by the Pope or a bi
- shop\, adding an approved profession of faith.\n• How to gain it (Aposto
- lic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_peni
- t/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local n
- orms\, dispensations\, and transfers\, ask your pastor or local ordinary.\
- n• Mass and private devotions: https://orante.net/o/?2026-06-29
+ shop\, adding an approved profession of faith.\n• Norms and grants (Ench
+ iridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apos
+ t_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt
+ .html\n• For local norms\, dispensations\, and transfers\, ask your past
+ or or local ordinary.\n• Mass and private devotions: https://orante.net/
+ o/?2026-06-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-08-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:☩ Plenary: Portiuncula visit
 DESCRIPTION:• Portiuncula: visit the parish church (or a Franciscan churc
- h)\; Pater & Credo.\n• How to gain it (Apostolic Penitentiary): https://
- www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_p
- ro_20000129_indulgence_en.html\n• For local norms\, dispensations\, and 
- transfers\, ask your pastor or local ordinary.\n• Mass and private devot
- ions: https://orante.net/o/?2026-08-02
+ h)\; Pater & Credo.\n• Norms and grants (Enchiridion Indulgentiarum): ht
+ tps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_a
+ ppen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local norms\
+ , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
+ Mass and private devotions: https://orante.net/o/?2026-08-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-10-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:☩ Plenary: Act of Dedication to Christ the King
 DESCRIPTION:• Act of Dedication of the Human Race to Christ the King (Ies
- u dulcissime Redemptor) recited publicly.\n• How to gain it (Apostolic P
- enitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/doc
- uments/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\
- , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
- Mass and private devotions: https://orante.net/o/?2026-10-25
+ u dulcissime Redemptor) recited publicly.\n• Norms and grants (Enchiridi
+ on Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_pen
+ it/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html
+ \n• For local norms\, dispensations\, and transfers\, ask your pastor or
+  local ordinary.\n• Mass and private devotions: https://orante.net/o/?20
+ 26-10-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2026-11
- -01
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2026-11-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2026-11
- -02
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2026-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-02-1@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:☩ Plenary: Church visit for the dead
 DESCRIPTION:• Visit a church or oratory\; Pater & Credo. Applicable only 
- to the souls in Purgatory.\n• How to gain it (Apostolic Penitentiary): h
- ttps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_
- appen_pro_20000129_indulgence_en.html\n• For local norms\, dispensations
- \, and transfers\, ask your pastor or local ordinary.\n• Mass and privat
- e devotions: https://orante.net/o/?2026-11-02
+ to the souls in Purgatory.\n• Norms and grants (Enchiridion Indulgentiar
+ um): https://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc
+ _trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local
+  norms\, dispensations\, and transfers\, ask your pastor or local ordinary
+ .\n• Mass and private devotions: https://orante.net/o/?2026-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-03-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2026-11
- -03
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2026-11-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2026-11
- -04
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2026-11-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-05-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2026-11
- -05
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2026-11-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-06-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2026-11
- -06
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2026-11-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-07-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2026-11
- -07
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2026-11-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-08-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2026-11
- -08
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2026-11-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-12-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:☩ Plenary: Urbi et Orbi blessing
 DESCRIPTION:• Receive devoutly the Pope's blessing Urbi et Orbi\, in pers
- on or by live radio\, television or internet.\n• How to gain it (Apostol
- ic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit
- /documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local no
- rms\, dispensations\, and transfers\, ask your pastor or local ordinary.\n
- • Mass and private devotions: https://orante.net/o/?2026-12-25
+ on or by live radio\, television or internet.\n• Norms and grants (Enchi
+ ridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost
+ _penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.
+ html\n• For local norms\, dispensations\, and transfers\, ask your pasto
+ r or local ordinary.\n• Mass and private devotions: https://orante.net/o
+ /?2026-12-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-12-31-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:☩ Plenary: Te Deum (31 Dec)
-DESCRIPTION:• Te Deum sung or recited publicly in thanksgiving.\n• How 
- to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tr
- ibunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.htm
- l\n• For local norms\, dispensations\, and transfers\, ask your pastor o
- r local ordinary.\n• Mass and private devotions: https://orante.net/o/?2
- 026-12-31
+DESCRIPTION:• Te Deum sung or recited publicly in thanksgiving.\n• Norm
+ s and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cu
+ ria/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion
+ -indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfe
+ rs\, ask your pastor or local ordinary.\n• Mass and private devotions: h
+ ttps://orante.net/o/?2026-12-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-01-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:☩ Plenary: Veni Creator (1 Jan)
-DESCRIPTION:• Veni Creator sung or recited publicly on 1 January.\n• Ho
- w to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/
- tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.h
- tml\n• For local norms\, dispensations\, and transfers\, ask your pastor
-  or local ordinary.\n• Mass and private devotions: https://orante.net/o/
- ?2027-01-01
+DESCRIPTION:• Veni Creator sung or recited publicly on 1 January.\n• No
+ rms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_
+ curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridi
+ on-indulgentiarum_lt.html\n• For local norms\, dispensations\, and trans
+ fers\, ask your pastor or local ordinary.\n• Mass and private devotions:
+  https://orante.net/o/?2027-01-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-01-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:☩ Plenary: Christian Unity week closing
 DESCRIPTION:• Take part in some of the Week of Prayer for Christian Unity
-  (18–25 Jan) and attend its closing.\n• How to gain it (Apostolic Peni
- tentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/docume
- nts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, d
- ispensations\, and transfers\, ask your pastor or local ordinary.\n• Mas
- s and private devotions: https://orante.net/o/?2027-01-25
+  (18–25 Jan) and attend its closing.\n• Norms and grants (Enchiridion 
+ Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/
+ documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2027
+ -01-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-02-12-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2027-02-12
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2027
+ -02-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-02-19-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2027-02-19
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2027
+ -02-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-02-26-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2027-02-26
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2027
+ -02-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-03-05-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2027-03-05
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2027
+ -03-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-03-12-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2027-03-12
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2027
+ -03-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-03-19-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2027-03-19
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2027
+ -03-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-03-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:☩ Plenary: Tantum ergo at reposition
 DESCRIPTION:• Tantum ergo sung or recited at the solemn reposition of the
-  Blessed Sacrament.\n• How to gain it (Apostolic Penitentiary): https://
- www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_p
- ro_20000129_indulgence_en.html\n• For local norms\, dispensations\, and 
- transfers\, ask your pastor or local ordinary.\n• Mass and private devot
- ions: https://orante.net/o/?2027-03-25
+  Blessed Sacrament.\n• Norms and grants (Enchiridion Indulgentiarum): ht
+ tps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_a
+ ppen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local norms\
+ , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
+ Mass and private devotions: https://orante.net/o/?2027-03-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-03-26-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:☩ Plenary: Adoration of the Cross
-DESCRIPTION:• Adore the Cross in the solemn liturgical action.\n• How t
- o gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tri
- bunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html
- \n• For local norms\, dispensations\, and transfers\, ask your pastor or
-  local ordinary.\n• Mass and private devotions: https://orante.net/o/?20
- 27-03-26
+DESCRIPTION:• Adore the Cross in the solemn liturgical action.\n• Norms
+  and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cur
+ ia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-
+ indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfer
+ s\, ask your pastor or local ordinary.\n• Mass and private devotions: ht
+ tps://orante.net/o/?2027-03-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-03-27-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:☩ Plenary: Renew baptismal promises
 DESCRIPTION:• Renew baptismal promises in the Easter Vigil (any approved 
- formula).\n• How to gain it (Apostolic Penitentiary): https://www.vatica
- n.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_pro_2000012
- 9_indulgence_en.html\n• For local norms\, dispensations\, and transfers\
- , ask your pastor or local ordinary.\n• Mass and private devotions: http
- s://orante.net/o/?2027-03-27
+ formula).\n• Norms and grants (Enchiridion Indulgentiarum): https://www.
+ vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_2
+ 0020826_enchiridion-indulgentiarum_lt.html\n• For local norms\, dispensa
+ tions\, and transfers\, ask your pastor or local ordinary.\n• Mass and p
+ rivate devotions: https://orante.net/o/?2027-03-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-03-28-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:☩ Plenary: Urbi et Orbi blessing
 DESCRIPTION:• Receive devoutly the Pope's blessing Urbi et Orbi\, in pers
- on or by live radio\, television or internet.\n• How to gain it (Apostol
- ic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit
- /documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local no
- rms\, dispensations\, and transfers\, ask your pastor or local ordinary.\n
- • Mass and private devotions: https://orante.net/o/?2027-03-28
+ on or by live radio\, television or internet.\n• Norms and grants (Enchi
+ ridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost
+ _penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.
+ html\n• For local norms\, dispensations\, and transfers\, ask your pasto
+ r or local ordinary.\n• Mass and private devotions: https://orante.net/o
+ /?2027-03-28
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-04-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:☩ Plenary: Divine Mercy devotions
 DESCRIPTION:• Divine Mercy devotions in any church or oratory (Pater\, Cr
- edo\, invocation to the merciful Jesus).\n• How to gain it (Apostolic Pe
- nitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/docu
- ments/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\,
-  dispensations\, and transfers\, ask your pastor or local ordinary.\n• M
- ass and private devotions: https://orante.net/o/?2027-04-04
+ edo\, invocation to the merciful Jesus).\n• Norms and grants (Enchiridio
+ n Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_peni
+ t/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\
+ n• For local norms\, dispensations\, and transfers\, ask your pastor or 
+ local ordinary.\n• Mass and private devotions: https://orante.net/o/?202
+ 7-04-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-05-16-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:☩ Plenary: Veni Creator (Pentecost)
-DESCRIPTION:• Veni Creator sung or recited publicly on Pentecost.\n• Ho
- w to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/
- tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.h
- tml\n• For local norms\, dispensations\, and transfers\, ask your pastor
-  or local ordinary.\n• Mass and private devotions: https://orante.net/o/
- ?2027-05-16
+DESCRIPTION:• Veni Creator sung or recited publicly on Pentecost.\n• No
+ rms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_
+ curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridi
+ on-indulgentiarum_lt.html\n• For local norms\, dispensations\, and trans
+ fers\, ask your pastor or local ordinary.\n• Mass and private devotions:
+  https://orante.net/o/?2027-05-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-05-27-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:☩ Plenary: Corpus Christi procession
-DESCRIPTION:• Take part devoutly in the Eucharistic procession.\n• How 
- to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tr
- ibunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.htm
- l\n• For local norms\, dispensations\, and transfers\, ask your pastor o
- r local ordinary.\n• Mass and private devotions: https://orante.net/o/?2
- 027-05-27
+DESCRIPTION:• Take part devoutly in the Eucharistic procession.\n• Norm
+ s and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cu
+ ria/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion
+ -indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfe
+ rs\, ask your pastor or local ordinary.\n• Mass and private devotions: h
+ ttps://orante.net/o/?2027-05-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-06-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:☩ Plenary: Act of Reparation
 DESCRIPTION:• Act of Reparation (Iesu dulcissime) recited publicly.\n• 
- How to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curi
- a/tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en
- .html\n• For local norms\, dispensations\, and transfers\, ask your past
- or or local ordinary.\n• Mass and private devotions: https://orante.net/
- o/?2027-06-04
+ Norms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roma
+ n_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiri
+ dion-indulgentiarum_lt.html\n• For local norms\, dispensations\, and tra
+ nsfers\, ask your pastor or local ordinary.\n• Mass and private devotion
+ s: https://orante.net/o/?2027-06-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-06-29-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:☩ Plenary: Blessed object + profession of faith
 DESCRIPTION:• Devoutly use an object of piety blessed by the Pope or a bi
- shop\, adding an approved profession of faith.\n• How to gain it (Aposto
- lic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_peni
- t/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local n
- orms\, dispensations\, and transfers\, ask your pastor or local ordinary.\
- n• Mass and private devotions: https://orante.net/o/?2027-06-29
+ shop\, adding an approved profession of faith.\n• Norms and grants (Ench
+ iridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apos
+ t_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt
+ .html\n• For local norms\, dispensations\, and transfers\, ask your past
+ or or local ordinary.\n• Mass and private devotions: https://orante.net/
+ o/?2027-06-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-08-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20270802
 DTEND;VALUE=DATE:20270803
 SUMMARY:☩ Plenary: Portiuncula visit
 DESCRIPTION:• Portiuncula: visit the parish church (or a Franciscan churc
- h)\; Pater & Credo.\n• How to gain it (Apostolic Penitentiary): https://
- www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_p
- ro_20000129_indulgence_en.html\n• For local norms\, dispensations\, and 
- transfers\, ask your pastor or local ordinary.\n• Mass and private devot
- ions: https://orante.net/o/?2027-08-02
+ h)\; Pater & Credo.\n• Norms and grants (Enchiridion Indulgentiarum): ht
+ tps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_a
+ ppen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local norms\
+ , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
+ Mass and private devotions: https://orante.net/o/?2027-08-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-10-31-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:☩ Plenary: Act of Dedication to Christ the King
 DESCRIPTION:• Act of Dedication of the Human Race to Christ the King (Ies
- u dulcissime Redemptor) recited publicly.\n• How to gain it (Apostolic P
- enitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/doc
- uments/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\
- , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
- Mass and private devotions: https://orante.net/o/?2027-10-31
+ u dulcissime Redemptor) recited publicly.\n• Norms and grants (Enchiridi
+ on Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_pen
+ it/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html
+ \n• For local norms\, dispensations\, and transfers\, ask your pastor or
+  local ordinary.\n• Mass and private devotions: https://orante.net/o/?20
+ 27-10-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2027-11
- -01
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2027-11-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2027-11
- -02
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2027-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-02-1@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY:☩ Plenary: Church visit for the dead
 DESCRIPTION:• Visit a church or oratory\; Pater & Credo. Applicable only 
- to the souls in Purgatory.\n• How to gain it (Apostolic Penitentiary): h
- ttps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_
- appen_pro_20000129_indulgence_en.html\n• For local norms\, dispensations
- \, and transfers\, ask your pastor or local ordinary.\n• Mass and privat
- e devotions: https://orante.net/o/?2027-11-02
+ to the souls in Purgatory.\n• Norms and grants (Enchiridion Indulgentiar
+ um): https://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc
+ _trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local
+  norms\, dispensations\, and transfers\, ask your pastor or local ordinary
+ .\n• Mass and private devotions: https://orante.net/o/?2027-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-03-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2027-11
- -03
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2027-11-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2027-11
- -04
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2027-11-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-05-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271105
 DTEND;VALUE=DATE:20271106
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2027-11
- -05
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2027-11-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-06-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2027-11
- -06
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2027-11-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-07-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2027-11
- -07
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2027-11-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-11-08-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2027-11
- -08
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2027-11-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-12-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
 SUMMARY:☩ Plenary: Urbi et Orbi blessing
 DESCRIPTION:• Receive devoutly the Pope's blessing Urbi et Orbi\, in pers
- on or by live radio\, television or internet.\n• How to gain it (Apostol
- ic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit
- /documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local no
- rms\, dispensations\, and transfers\, ask your pastor or local ordinary.\n
- • Mass and private devotions: https://orante.net/o/?2027-12-25
+ on or by live radio\, television or internet.\n• Norms and grants (Enchi
+ ridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost
+ _penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.
+ html\n• For local norms\, dispensations\, and transfers\, ask your pasto
+ r or local ordinary.\n• Mass and private devotions: https://orante.net/o
+ /?2027-12-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2027-12-31-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:☩ Plenary: Te Deum (31 Dec)
-DESCRIPTION:• Te Deum sung or recited publicly in thanksgiving.\n• How 
- to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tr
- ibunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.htm
- l\n• For local norms\, dispensations\, and transfers\, ask your pastor o
- r local ordinary.\n• Mass and private devotions: https://orante.net/o/?2
- 027-12-31
+DESCRIPTION:• Te Deum sung or recited publicly in thanksgiving.\n• Norm
+ s and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cu
+ ria/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion
+ -indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfe
+ rs\, ask your pastor or local ordinary.\n• Mass and private devotions: h
+ ttps://orante.net/o/?2027-12-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-01-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:☩ Plenary: Veni Creator (1 Jan)
-DESCRIPTION:• Veni Creator sung or recited publicly on 1 January.\n• Ho
- w to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/
- tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.h
- tml\n• For local norms\, dispensations\, and transfers\, ask your pastor
-  or local ordinary.\n• Mass and private devotions: https://orante.net/o/
- ?2028-01-01
+DESCRIPTION:• Veni Creator sung or recited publicly on 1 January.\n• No
+ rms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_
+ curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridi
+ on-indulgentiarum_lt.html\n• For local norms\, dispensations\, and trans
+ fers\, ask your pastor or local ordinary.\n• Mass and private devotions:
+  https://orante.net/o/?2028-01-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-01-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280125
 DTEND;VALUE=DATE:20280126
 SUMMARY:☩ Plenary: Christian Unity week closing
 DESCRIPTION:• Take part in some of the Week of Prayer for Christian Unity
-  (18–25 Jan) and attend its closing.\n• How to gain it (Apostolic Peni
- tentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/docume
- nts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, d
- ispensations\, and transfers\, ask your pastor or local ordinary.\n• Mas
- s and private devotions: https://orante.net/o/?2028-01-25
+  (18–25 Jan) and attend its closing.\n• Norms and grants (Enchiridion 
+ Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/
+ documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2028
+ -01-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-03-03-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280303
 DTEND;VALUE=DATE:20280304
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2028-03-03
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2028
+ -03-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-03-10-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280310
 DTEND;VALUE=DATE:20280311
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2028-03-10
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2028
+ -03-10
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-03-17-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280317
 DTEND;VALUE=DATE:20280318
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2028-03-17
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2028
+ -03-17
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-03-24-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280324
 DTEND;VALUE=DATE:20280325
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2028-03-24
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2028
+ -03-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-03-31-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2028-03-31
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2028
+ -03-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-04-07-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280407
 DTEND;VALUE=DATE:20280408
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2028-04-07
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2028
+ -04-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-04-13-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280413
 DTEND;VALUE=DATE:20280414
 SUMMARY:☩ Plenary: Tantum ergo at reposition
 DESCRIPTION:• Tantum ergo sung or recited at the solemn reposition of the
-  Blessed Sacrament.\n• How to gain it (Apostolic Penitentiary): https://
- www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_p
- ro_20000129_indulgence_en.html\n• For local norms\, dispensations\, and 
- transfers\, ask your pastor or local ordinary.\n• Mass and private devot
- ions: https://orante.net/o/?2028-04-13
+  Blessed Sacrament.\n• Norms and grants (Enchiridion Indulgentiarum): ht
+ tps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_a
+ ppen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local norms\
+ , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
+ Mass and private devotions: https://orante.net/o/?2028-04-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-04-14-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280414
 DTEND;VALUE=DATE:20280415
 SUMMARY:☩ Plenary: Adoration of the Cross
-DESCRIPTION:• Adore the Cross in the solemn liturgical action.\n• How t
- o gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tri
- bunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html
- \n• For local norms\, dispensations\, and transfers\, ask your pastor or
-  local ordinary.\n• Mass and private devotions: https://orante.net/o/?20
- 28-04-14
+DESCRIPTION:• Adore the Cross in the solemn liturgical action.\n• Norms
+  and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cur
+ ia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-
+ indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfer
+ s\, ask your pastor or local ordinary.\n• Mass and private devotions: ht
+ tps://orante.net/o/?2028-04-14
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-04-15-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280415
 DTEND;VALUE=DATE:20280416
 SUMMARY:☩ Plenary: Renew baptismal promises
 DESCRIPTION:• Renew baptismal promises in the Easter Vigil (any approved 
- formula).\n• How to gain it (Apostolic Penitentiary): https://www.vatica
- n.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_pro_2000012
- 9_indulgence_en.html\n• For local norms\, dispensations\, and transfers\
- , ask your pastor or local ordinary.\n• Mass and private devotions: http
- s://orante.net/o/?2028-04-15
+ formula).\n• Norms and grants (Enchiridion Indulgentiarum): https://www.
+ vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_2
+ 0020826_enchiridion-indulgentiarum_lt.html\n• For local norms\, dispensa
+ tions\, and transfers\, ask your pastor or local ordinary.\n• Mass and p
+ rivate devotions: https://orante.net/o/?2028-04-15
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-04-16-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280416
 DTEND;VALUE=DATE:20280417
 SUMMARY:☩ Plenary: Urbi et Orbi blessing
 DESCRIPTION:• Receive devoutly the Pope's blessing Urbi et Orbi\, in pers
- on or by live radio\, television or internet.\n• How to gain it (Apostol
- ic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit
- /documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local no
- rms\, dispensations\, and transfers\, ask your pastor or local ordinary.\n
- • Mass and private devotions: https://orante.net/o/?2028-04-16
+ on or by live radio\, television or internet.\n• Norms and grants (Enchi
+ ridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost
+ _penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.
+ html\n• For local norms\, dispensations\, and transfers\, ask your pasto
+ r or local ordinary.\n• Mass and private devotions: https://orante.net/o
+ /?2028-04-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-04-23-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280423
 DTEND;VALUE=DATE:20280424
 SUMMARY:☩ Plenary: Divine Mercy devotions
 DESCRIPTION:• Divine Mercy devotions in any church or oratory (Pater\, Cr
- edo\, invocation to the merciful Jesus).\n• How to gain it (Apostolic Pe
- nitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/docu
- ments/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\,
-  dispensations\, and transfers\, ask your pastor or local ordinary.\n• M
- ass and private devotions: https://orante.net/o/?2028-04-23
+ edo\, invocation to the merciful Jesus).\n• Norms and grants (Enchiridio
+ n Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_peni
+ t/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\
+ n• For local norms\, dispensations\, and transfers\, ask your pastor or 
+ local ordinary.\n• Mass and private devotions: https://orante.net/o/?202
+ 8-04-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-06-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280604
 DTEND;VALUE=DATE:20280605
 SUMMARY:☩ Plenary: Veni Creator (Pentecost)
-DESCRIPTION:• Veni Creator sung or recited publicly on Pentecost.\n• Ho
- w to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/
- tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.h
- tml\n• For local norms\, dispensations\, and transfers\, ask your pastor
-  or local ordinary.\n• Mass and private devotions: https://orante.net/o/
- ?2028-06-04
+DESCRIPTION:• Veni Creator sung or recited publicly on Pentecost.\n• No
+ rms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_
+ curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridi
+ on-indulgentiarum_lt.html\n• For local norms\, dispensations\, and trans
+ fers\, ask your pastor or local ordinary.\n• Mass and private devotions:
+  https://orante.net/o/?2028-06-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-06-15-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280615
 DTEND;VALUE=DATE:20280616
 SUMMARY:☩ Plenary: Corpus Christi procession
-DESCRIPTION:• Take part devoutly in the Eucharistic procession.\n• How 
- to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tr
- ibunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.htm
- l\n• For local norms\, dispensations\, and transfers\, ask your pastor o
- r local ordinary.\n• Mass and private devotions: https://orante.net/o/?2
- 028-06-15
+DESCRIPTION:• Take part devoutly in the Eucharistic procession.\n• Norm
+ s and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cu
+ ria/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion
+ -indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfe
+ rs\, ask your pastor or local ordinary.\n• Mass and private devotions: h
+ ttps://orante.net/o/?2028-06-15
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-06-23-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280623
 DTEND;VALUE=DATE:20280624
 SUMMARY:☩ Plenary: Act of Reparation
 DESCRIPTION:• Act of Reparation (Iesu dulcissime) recited publicly.\n• 
- How to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curi
- a/tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en
- .html\n• For local norms\, dispensations\, and transfers\, ask your past
- or or local ordinary.\n• Mass and private devotions: https://orante.net/
- o/?2028-06-23
+ Norms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roma
+ n_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiri
+ dion-indulgentiarum_lt.html\n• For local norms\, dispensations\, and tra
+ nsfers\, ask your pastor or local ordinary.\n• Mass and private devotion
+ s: https://orante.net/o/?2028-06-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-06-29-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280629
 DTEND;VALUE=DATE:20280630
 SUMMARY:☩ Plenary: Blessed object + profession of faith
 DESCRIPTION:• Devoutly use an object of piety blessed by the Pope or a bi
- shop\, adding an approved profession of faith.\n• How to gain it (Aposto
- lic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_peni
- t/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local n
- orms\, dispensations\, and transfers\, ask your pastor or local ordinary.\
- n• Mass and private devotions: https://orante.net/o/?2028-06-29
+ shop\, adding an approved profession of faith.\n• Norms and grants (Ench
+ iridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apos
+ t_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt
+ .html\n• For local norms\, dispensations\, and transfers\, ask your past
+ or or local ordinary.\n• Mass and private devotions: https://orante.net/
+ o/?2028-06-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-08-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20280802
 DTEND;VALUE=DATE:20280803
 SUMMARY:☩ Plenary: Portiuncula visit
 DESCRIPTION:• Portiuncula: visit the parish church (or a Franciscan churc
- h)\; Pater & Credo.\n• How to gain it (Apostolic Penitentiary): https://
- www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_p
- ro_20000129_indulgence_en.html\n• For local norms\, dispensations\, and 
- transfers\, ask your pastor or local ordinary.\n• Mass and private devot
- ions: https://orante.net/o/?2028-08-02
+ h)\; Pater & Credo.\n• Norms and grants (Enchiridion Indulgentiarum): ht
+ tps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_a
+ ppen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local norms\
+ , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
+ Mass and private devotions: https://orante.net/o/?2028-08-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-10-29-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281029
 DTEND;VALUE=DATE:20281030
 SUMMARY:☩ Plenary: Act of Dedication to Christ the King
 DESCRIPTION:• Act of Dedication of the Human Race to Christ the King (Ies
- u dulcissime Redemptor) recited publicly.\n• How to gain it (Apostolic P
- enitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/doc
- uments/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\
- , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
- Mass and private devotions: https://orante.net/o/?2028-10-29
+ u dulcissime Redemptor) recited publicly.\n• Norms and grants (Enchiridi
+ on Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_pen
+ it/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html
+ \n• For local norms\, dispensations\, and transfers\, ask your pastor or
+  local ordinary.\n• Mass and private devotions: https://orante.net/o/?20
+ 28-10-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281101
 DTEND;VALUE=DATE:20281102
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2028-11
- -01
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2028-11-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281102
 DTEND;VALUE=DATE:20281103
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2028-11
- -02
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2028-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-02-1@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281102
 DTEND;VALUE=DATE:20281103
 SUMMARY:☩ Plenary: Church visit for the dead
 DESCRIPTION:• Visit a church or oratory\; Pater & Credo. Applicable only 
- to the souls in Purgatory.\n• How to gain it (Apostolic Penitentiary): h
- ttps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_
- appen_pro_20000129_indulgence_en.html\n• For local norms\, dispensations
- \, and transfers\, ask your pastor or local ordinary.\n• Mass and privat
- e devotions: https://orante.net/o/?2028-11-02
+ to the souls in Purgatory.\n• Norms and grants (Enchiridion Indulgentiar
+ um): https://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc
+ _trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local
+  norms\, dispensations\, and transfers\, ask your pastor or local ordinary
+ .\n• Mass and private devotions: https://orante.net/o/?2028-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-03-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281103
 DTEND;VALUE=DATE:20281104
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2028-11
- -03
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2028-11-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281104
 DTEND;VALUE=DATE:20281105
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2028-11
- -04
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2028-11-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-05-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281105
 DTEND;VALUE=DATE:20281106
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2028-11
- -05
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2028-11-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-06-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281106
 DTEND;VALUE=DATE:20281107
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2028-11
- -06
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2028-11-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-07-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281107
 DTEND;VALUE=DATE:20281108
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2028-11
- -07
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2028-11-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-11-08-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281108
 DTEND;VALUE=DATE:20281109
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2028-11
- -08
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2028-11-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-12-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281225
 DTEND;VALUE=DATE:20281226
 SUMMARY:☩ Plenary: Urbi et Orbi blessing
 DESCRIPTION:• Receive devoutly the Pope's blessing Urbi et Orbi\, in pers
- on or by live radio\, television or internet.\n• How to gain it (Apostol
- ic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit
- /documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local no
- rms\, dispensations\, and transfers\, ask your pastor or local ordinary.\n
- • Mass and private devotions: https://orante.net/o/?2028-12-25
+ on or by live radio\, television or internet.\n• Norms and grants (Enchi
+ ridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost
+ _penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.
+ html\n• For local norms\, dispensations\, and transfers\, ask your pasto
+ r or local ordinary.\n• Mass and private devotions: https://orante.net/o
+ /?2028-12-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2028-12-31-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20281231
 DTEND;VALUE=DATE:20290101
 SUMMARY:☩ Plenary: Te Deum (31 Dec)
-DESCRIPTION:• Te Deum sung or recited publicly in thanksgiving.\n• How 
- to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tr
- ibunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.htm
- l\n• For local norms\, dispensations\, and transfers\, ask your pastor o
- r local ordinary.\n• Mass and private devotions: https://orante.net/o/?2
- 028-12-31
+DESCRIPTION:• Te Deum sung or recited publicly in thanksgiving.\n• Norm
+ s and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cu
+ ria/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion
+ -indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfe
+ rs\, ask your pastor or local ordinary.\n• Mass and private devotions: h
+ ttps://orante.net/o/?2028-12-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-01-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290101
 DTEND;VALUE=DATE:20290102
 SUMMARY:☩ Plenary: Veni Creator (1 Jan)
-DESCRIPTION:• Veni Creator sung or recited publicly on 1 January.\n• Ho
- w to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/
- tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.h
- tml\n• For local norms\, dispensations\, and transfers\, ask your pastor
-  or local ordinary.\n• Mass and private devotions: https://orante.net/o/
- ?2029-01-01
+DESCRIPTION:• Veni Creator sung or recited publicly on 1 January.\n• No
+ rms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_
+ curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridi
+ on-indulgentiarum_lt.html\n• For local norms\, dispensations\, and trans
+ fers\, ask your pastor or local ordinary.\n• Mass and private devotions:
+  https://orante.net/o/?2029-01-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-01-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290125
 DTEND;VALUE=DATE:20290126
 SUMMARY:☩ Plenary: Christian Unity week closing
 DESCRIPTION:• Take part in some of the Week of Prayer for Christian Unity
-  (18–25 Jan) and attend its closing.\n• How to gain it (Apostolic Peni
- tentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/docume
- nts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, d
- ispensations\, and transfers\, ask your pastor or local ordinary.\n• Mas
- s and private devotions: https://orante.net/o/?2029-01-25
+  (18–25 Jan) and attend its closing.\n• Norms and grants (Enchiridion 
+ Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/
+ documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2029
+ -01-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-02-16-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290216
 DTEND;VALUE=DATE:20290217
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2029-02-16
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2029
+ -02-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-02-23-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290223
 DTEND;VALUE=DATE:20290224
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2029-02-23
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2029
+ -02-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-03-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290302
 DTEND;VALUE=DATE:20290303
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2029-03-02
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2029
+ -03-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-03-09-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290309
 DTEND;VALUE=DATE:20290310
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2029-03-09
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2029
+ -03-09
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-03-16-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290316
 DTEND;VALUE=DATE:20290317
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2029-03-16
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2029
+ -03-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-03-23-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290323
 DTEND;VALUE=DATE:20290324
 SUMMARY:☩ Plenary: En ego after Communion
 DESCRIPTION:• After Communion\, recite En ego\, O bone et dulcissime Iesu
-  before an image of Christ crucified.\n• How to gain it (Apostolic Penit
- entiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/documen
- ts/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\, di
- spensations\, and transfers\, ask your pastor or local ordinary.\n• Mass
-  and private devotions: https://orante.net/o/?2029-03-23
+  before an image of Christ crucified.\n• Norms and grants (Enchiridion I
+ ndulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_penit/d
+ ocuments/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n
+ • For local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\n• Mass and private devotions: https://orante.net/o/?2029
+ -03-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-03-29-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290329
 DTEND;VALUE=DATE:20290330
 SUMMARY:☩ Plenary: Tantum ergo at reposition
 DESCRIPTION:• Tantum ergo sung or recited at the solemn reposition of the
-  Blessed Sacrament.\n• How to gain it (Apostolic Penitentiary): https://
- www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_p
- ro_20000129_indulgence_en.html\n• For local norms\, dispensations\, and 
- transfers\, ask your pastor or local ordinary.\n• Mass and private devot
- ions: https://orante.net/o/?2029-03-29
+  Blessed Sacrament.\n• Norms and grants (Enchiridion Indulgentiarum): ht
+ tps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_a
+ ppen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local norms\
+ , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
+ Mass and private devotions: https://orante.net/o/?2029-03-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-03-30-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290330
 DTEND;VALUE=DATE:20290331
 SUMMARY:☩ Plenary: Adoration of the Cross
-DESCRIPTION:• Adore the Cross in the solemn liturgical action.\n• How t
- o gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tri
- bunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html
- \n• For local norms\, dispensations\, and transfers\, ask your pastor or
-  local ordinary.\n• Mass and private devotions: https://orante.net/o/?20
- 29-03-30
+DESCRIPTION:• Adore the Cross in the solemn liturgical action.\n• Norms
+  and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cur
+ ia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-
+ indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfer
+ s\, ask your pastor or local ordinary.\n• Mass and private devotions: ht
+ tps://orante.net/o/?2029-03-30
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-03-31-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290331
 DTEND;VALUE=DATE:20290401
 SUMMARY:☩ Plenary: Renew baptismal promises
 DESCRIPTION:• Renew baptismal promises in the Easter Vigil (any approved 
- formula).\n• How to gain it (Apostolic Penitentiary): https://www.vatica
- n.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_pro_2000012
- 9_indulgence_en.html\n• For local norms\, dispensations\, and transfers\
- , ask your pastor or local ordinary.\n• Mass and private devotions: http
- s://orante.net/o/?2029-03-31
+ formula).\n• Norms and grants (Enchiridion Indulgentiarum): https://www.
+ vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_2
+ 0020826_enchiridion-indulgentiarum_lt.html\n• For local norms\, dispensa
+ tions\, and transfers\, ask your pastor or local ordinary.\n• Mass and p
+ rivate devotions: https://orante.net/o/?2029-03-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-04-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290401
 DTEND;VALUE=DATE:20290402
 SUMMARY:☩ Plenary: Urbi et Orbi blessing
 DESCRIPTION:• Receive devoutly the Pope's blessing Urbi et Orbi\, in pers
- on or by live radio\, television or internet.\n• How to gain it (Apostol
- ic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit
- /documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local no
- rms\, dispensations\, and transfers\, ask your pastor or local ordinary.\n
- • Mass and private devotions: https://orante.net/o/?2029-04-01
+ on or by live radio\, television or internet.\n• Norms and grants (Enchi
+ ridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost
+ _penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.
+ html\n• For local norms\, dispensations\, and transfers\, ask your pasto
+ r or local ordinary.\n• Mass and private devotions: https://orante.net/o
+ /?2029-04-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-04-08-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290408
 DTEND;VALUE=DATE:20290409
 SUMMARY:☩ Plenary: Divine Mercy devotions
 DESCRIPTION:• Divine Mercy devotions in any church or oratory (Pater\, Cr
- edo\, invocation to the merciful Jesus).\n• How to gain it (Apostolic Pe
- nitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/docu
- ments/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\,
-  dispensations\, and transfers\, ask your pastor or local ordinary.\n• M
- ass and private devotions: https://orante.net/o/?2029-04-08
+ edo\, invocation to the merciful Jesus).\n• Norms and grants (Enchiridio
+ n Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_peni
+ t/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\
+ n• For local norms\, dispensations\, and transfers\, ask your pastor or 
+ local ordinary.\n• Mass and private devotions: https://orante.net/o/?202
+ 9-04-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-05-20-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290520
 DTEND;VALUE=DATE:20290521
 SUMMARY:☩ Plenary: Veni Creator (Pentecost)
-DESCRIPTION:• Veni Creator sung or recited publicly on Pentecost.\n• Ho
- w to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/
- tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.h
- tml\n• For local norms\, dispensations\, and transfers\, ask your pastor
-  or local ordinary.\n• Mass and private devotions: https://orante.net/o/
- ?2029-05-20
+DESCRIPTION:• Veni Creator sung or recited publicly on Pentecost.\n• No
+ rms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_
+ curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridi
+ on-indulgentiarum_lt.html\n• For local norms\, dispensations\, and trans
+ fers\, ask your pastor or local ordinary.\n• Mass and private devotions:
+  https://orante.net/o/?2029-05-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-05-31-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290531
 DTEND;VALUE=DATE:20290601
 SUMMARY:☩ Plenary: Corpus Christi procession
-DESCRIPTION:• Take part devoutly in the Eucharistic procession.\n• How 
- to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tr
- ibunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.htm
- l\n• For local norms\, dispensations\, and transfers\, ask your pastor o
- r local ordinary.\n• Mass and private devotions: https://orante.net/o/?2
- 029-05-31
+DESCRIPTION:• Take part devoutly in the Eucharistic procession.\n• Norm
+ s and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cu
+ ria/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion
+ -indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfe
+ rs\, ask your pastor or local ordinary.\n• Mass and private devotions: h
+ ttps://orante.net/o/?2029-05-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-06-08-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290608
 DTEND;VALUE=DATE:20290609
 SUMMARY:☩ Plenary: Act of Reparation
 DESCRIPTION:• Act of Reparation (Iesu dulcissime) recited publicly.\n• 
- How to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curi
- a/tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en
- .html\n• For local norms\, dispensations\, and transfers\, ask your past
- or or local ordinary.\n• Mass and private devotions: https://orante.net/
- o/?2029-06-08
+ Norms and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roma
+ n_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiri
+ dion-indulgentiarum_lt.html\n• For local norms\, dispensations\, and tra
+ nsfers\, ask your pastor or local ordinary.\n• Mass and private devotion
+ s: https://orante.net/o/?2029-06-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-06-29-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290629
 DTEND;VALUE=DATE:20290630
 SUMMARY:☩ Plenary: Blessed object + profession of faith
 DESCRIPTION:• Devoutly use an object of piety blessed by the Pope or a bi
- shop\, adding an approved profession of faith.\n• How to gain it (Aposto
- lic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_peni
- t/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local n
- orms\, dispensations\, and transfers\, ask your pastor or local ordinary.\
- n• Mass and private devotions: https://orante.net/o/?2029-06-29
+ shop\, adding an approved profession of faith.\n• Norms and grants (Ench
+ iridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apos
+ t_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt
+ .html\n• For local norms\, dispensations\, and transfers\, ask your past
+ or or local ordinary.\n• Mass and private devotions: https://orante.net/
+ o/?2029-06-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-08-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20290802
 DTEND;VALUE=DATE:20290803
 SUMMARY:☩ Plenary: Portiuncula visit
 DESCRIPTION:• Portiuncula: visit the parish church (or a Franciscan churc
- h)\; Pater & Credo.\n• How to gain it (Apostolic Penitentiary): https://
- www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_p
- ro_20000129_indulgence_en.html\n• For local norms\, dispensations\, and 
- transfers\, ask your pastor or local ordinary.\n• Mass and private devot
- ions: https://orante.net/o/?2029-08-02
+ h)\; Pater & Credo.\n• Norms and grants (Enchiridion Indulgentiarum): ht
+ tps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_a
+ ppen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local norms\
+ , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
+ Mass and private devotions: https://orante.net/o/?2029-08-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-10-28-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291028
 DTEND;VALUE=DATE:20291029
 SUMMARY:☩ Plenary: Act of Dedication to Christ the King
 DESCRIPTION:• Act of Dedication of the Human Race to Christ the King (Ies
- u dulcissime Redemptor) recited publicly.\n• How to gain it (Apostolic P
- enitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit/doc
- uments/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local norms\
- , dispensations\, and transfers\, ask your pastor or local ordinary.\n• 
- Mass and private devotions: https://orante.net/o/?2029-10-28
+ u dulcissime Redemptor) recited publicly.\n• Norms and grants (Enchiridi
+ on Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost_pen
+ it/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html
+ \n• For local norms\, dispensations\, and transfers\, ask your pastor or
+  local ordinary.\n• Mass and private devotions: https://orante.net/o/?20
+ 29-10-28
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-01-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291101
 DTEND;VALUE=DATE:20291102
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2029-11
- -01
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2029-11-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-02-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291102
 DTEND;VALUE=DATE:20291103
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2029-11
- -02
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2029-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-02-1@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291102
 DTEND;VALUE=DATE:20291103
 SUMMARY:☩ Plenary: Church visit for the dead
 DESCRIPTION:• Visit a church or oratory\; Pater & Credo. Applicable only 
- to the souls in Purgatory.\n• How to gain it (Apostolic Penitentiary): h
- ttps://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_
- appen_pro_20000129_indulgence_en.html\n• For local norms\, dispensations
- \, and transfers\, ask your pastor or local ordinary.\n• Mass and privat
- e devotions: https://orante.net/o/?2029-11-02
+ to the souls in Purgatory.\n• Norms and grants (Enchiridion Indulgentiar
+ um): https://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc
+ _trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html\n• For local
+  norms\, dispensations\, and transfers\, ask your pastor or local ordinary
+ .\n• Mass and private devotions: https://orante.net/o/?2029-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-03-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291103
 DTEND;VALUE=DATE:20291104
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2029-11
- -03
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2029-11-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-04-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291104
 DTEND;VALUE=DATE:20291105
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2029-11
- -04
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2029-11-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-05-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291105
 DTEND;VALUE=DATE:20291106
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2029-11
- -05
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2029-11-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-06-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291106
 DTEND;VALUE=DATE:20291107
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2029-11
- -06
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2029-11-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-07-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291107
 DTEND;VALUE=DATE:20291108
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2029-11
- -07
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2029-11-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-11-08-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291108
 DTEND;VALUE=DATE:20291109
 SUMMARY:☩ Plenary: Cemetery visit for the dead
 DESCRIPTION:• Visit a cemetery and pray\, even only mentally\, for the de
- ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• How to gai
- n it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tribunal
- s/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html\n•
-  For local norms\, dispensations\, and transfers\, ask your pastor or loca
- l ordinary.\n• Mass and private devotions: https://orante.net/o/?2029-11
- -08
+ ad (1–8 Nov). Applicable only to the souls in Purgatory.\n• Norms and 
+ grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_curia/tr
+ ibunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indul
+ gentiarum_lt.html\n• For local norms\, dispensations\, and transfers\, a
+ sk your pastor or local ordinary.\n• Mass and private devotions: https:/
+ /orante.net/o/?2029-11-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-12-25-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291225
 DTEND;VALUE=DATE:20291226
 SUMMARY:☩ Plenary: Urbi et Orbi blessing
 DESCRIPTION:• Receive devoutly the Pope's blessing Urbi et Orbi\, in pers
- on or by live radio\, television or internet.\n• How to gain it (Apostol
- ic Penitentiary): https://www.vatican.va/roman_curia/tribunals/apost_penit
- /documents/rc_trib_appen_pro_20000129_indulgence_en.html\n• For local no
- rms\, dispensations\, and transfers\, ask your pastor or local ordinary.\n
- • Mass and private devotions: https://orante.net/o/?2029-12-25
+ on or by live radio\, television or internet.\n• Norms and grants (Enchi
+ ridion Indulgentiarum): https://www.vatican.va/roman_curia/tribunals/apost
+ _penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.
+ html\n• For local norms\, dispensations\, and transfers\, ask your pasto
+ r or local ordinary.\n• Mass and private devotions: https://orante.net/o
+ /?2029-12-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2029-12-31-0@orante
-DTSTAMP:20261225T234158Z
+DTSTAMP:20261225T234327Z
 DTSTART;VALUE=DATE:20291231
 DTEND;VALUE=DATE:20300101
 SUMMARY:☩ Plenary: Te Deum (31 Dec)
-DESCRIPTION:• Te Deum sung or recited publicly in thanksgiving.\n• How 
- to gain it (Apostolic Penitentiary): https://www.vatican.va/roman_curia/tr
- ibunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.htm
- l\n• For local norms\, dispensations\, and transfers\, ask your pastor o
- r local ordinary.\n• Mass and private devotions: https://orante.net/o/?2
- 029-12-31
+DESCRIPTION:• Te Deum sung or recited publicly in thanksgiving.\n• Norm
+ s and grants (Enchiridion Indulgentiarum): https://www.vatican.va/roman_cu
+ ria/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion
+ -indulgentiarum_lt.html\n• For local norms\, dispensations\, and transfe
+ rs\, ask your pastor or local ordinary.\n• Mass and private devotions: h
+ ttps://orante.net/o/?2029-12-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
