@@ -264,6 +264,10 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 .ordo{position:relative;background:#14110e;color:#fff}
 #ordoHost{position:relative;min-height:60svh}
 .ctabar.over-ordo .consent{display:none}
+/* once the page has moved, whatever passes behind the Add button melts into a blur that deepens toward the bottom edge */
+.ctabar::before{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(100% + 80px);z-index:-1;pointer-events:none;opacity:0;transition:opacity .45s cubic-bezier(.2,.7,.2,1);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);background:linear-gradient(rgba(12,9,6,0),rgba(12,9,6,.5));-webkit-mask-image:linear-gradient(transparent,#000 58%);mask-image:linear-gradient(transparent,#000 58%)}
+.ctabar.scrolled::before{opacity:1}
+@media (prefers-reduced-transparency:reduce){.ctabar::before{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(rgba(12,9,6,0),rgba(12,9,6,.92) 55%)}}
 .ordo-wait{margin:0;padding:120px 24px;text-align:center;color:rgba(255,255,255,.75)}.ordo-wait a{color:inherit}
 /* one nave behind the whole page: it stays put while everything scrolls over it, and dims once the first screen is passed */
 html{background:#14110e}body{background:none}
@@ -415,7 +419,7 @@ document.addEventListener("touchmove",e=>{const t=e.touches[0],b=stage.getBoundi
 document.addEventListener("touchend",()=>{tgt=null;kick()});
 addEventListener("resize",fit);addEventListener("scroll",onScroll,{passive:true});
 /* at rest the first screen is the nave alone; the first move down fades the two tiles in where they wait, and scrolling on carries them up to uncover the calendar */
-{const sec=first,show=()=>sec.classList.toggle("shown",scrollY>4);addEventListener("scroll",show,{passive:true});show()}
+{const sec=first,cb=document.getElementById("bar"),show=()=>{const on=scrollY>4;sec.classList.toggle("shown",on);cb.classList.toggle("scrolled",on)};addEventListener("scroll",show,{passive:true});show()}
 img.decode().catch(()=>{}).finally(()=>{fit();onScroll()});fit();onScroll();
 })();
 
@@ -565,6 +569,11 @@ const GLASS=`
 aside.detail.gl{padding:22px;top:84px;max-height:calc(100vh - 230px)}
 @media (max-width:960px){aside.detail.gl{padding:20px;max-height:none}}
 .dow{background:transparent}
+main:has(#view-month[hidden]){grid-template-columns:minmax(0,1fr)}
+main:has(#view-month[hidden]) aside.detail.gl{position:static;max-height:none}
+.reveal{overflow:hidden;max-height:var(--mh,56vh);transition:max-height .6s cubic-bezier(.2,.8,.2,1)}
+.reveal.more{-webkit-mask-image:linear-gradient(#000 calc(100% - 140px),transparent);mask-image:linear-gradient(#000 calc(100% - 140px),transparent)}
+@media (prefers-reduced-motion:reduce){.reveal{transition:none}}
 table.list th{background:transparent;position:static}
 /* things you press: a spring on scale, a highlight under the pointer */
 .btn,.cell:not(.empty),select,.search{transform:scale(var(--s,1));-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -616,7 +625,7 @@ function popups(root){const $=q=>root.querySelector(q),wrap=$(".wrap"),main=$("m
 function glass(root){const defs=root.getElementById("defs"),NS="http://www.w3.org/2000/svg",reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
   const lens=CSS.supports("backdrop-filter","url(#a)")&&!/^((?!chrome|android).)*safari/i.test(navigator.userAgent);
   /* rim-only displacement map, drawn to each panel's own size, redrawn when the panel changes size */
-  function build(el,i){const w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight);if(!w||!h)return;const rad=Math.min(24,h/2,w/2),bez=20,c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d"),d=x.createImageData(w,h),hx=w/2-rad,hy=h/2-rad,a=d.data;
+  function build(el,i){const w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight);if(!w||!h)return;if(w*h>3.2e6){el.style.backdropFilter="";return}const rad=Math.min(24,h/2,w/2),bez=20,c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d"),d=x.createImageData(w,h),hx=w/2-rad,hy=h/2-rad,a=d.data;
     for(let k=0;k<a.length;k+=4){a[k]=128;a[k+1]=128;a[k+2]=128;a[k+3]=255}
     const put=(px,py)=>{const ox=px+.5-w/2,oy=py+.5-h/2,qx=Math.abs(ox)-hx,qy=Math.abs(oy)-hy;let nx=0,ny=0,dist;if(qx>0&&qy>0){const l=Math.hypot(qx,qy)||1e-6;dist=l-rad;nx=qx/l*Math.sign(ox);ny=qy/l*Math.sign(oy)}else if(qx>qy){dist=qx-rad;nx=Math.sign(ox)}else{dist=qy-rad;ny=Math.sign(oy)}
       const ins=-dist;if(ins>=0&&ins<bez){const t=1-ins/bez,f=t*t*t,k=(py*w+px)*4;a[k]=128-nx*f*127;a[k+1]=128-ny*f*127}};
@@ -625,6 +634,15 @@ function glass(root){const defs=root.getElementById("defs"),NS="http://www.w3.or
     if(!f){f=document.createElementNS(NS,"filter");f.id=id;f.setAttribute("x","0");f.setAttribute("y","0");f.setAttribute("width","100%");f.setAttribute("height","100%");f.setAttribute("color-interpolation-filters","sRGB");f.innerHTML='<feImage result="m" preserveAspectRatio="none" x="0" y="0"/><feDisplacementMap in="SourceGraphic" in2="m" xChannelSelector="R" yChannelSelector="G" scale="52"/>';defs.appendChild(f)}
     const im=f.firstChild;im.setAttribute("href",c.toDataURL());im.setAttribute("width",w);im.setAttribute("height",h);el.style.backdropFilter="url(#"+id+") blur(12px) brightness(.8) saturate(1.3)"}
   if(lens&&window.ResizeObserver){const panels=[...root.querySelectorAll(".gl")],timers=new Map(),ro=new ResizeObserver(es=>es.forEach(e=>{const el=e.target,i=panels.indexOf(el);clearTimeout(timers.get(el));timers.set(el,setTimeout(()=>build(el,i),140))}));panels.forEach(p=>ro.observe(p))}
+  /* Year and Key open showing a first stretch; each time the reader reaches the faded end, another stretch is uncovered */
+  {const rev=[root.querySelector(".tablewrap"),root.querySelector("#key")].filter(Boolean),base=()=>Math.round(innerHeight*.56),cur=el=>parseFloat(el.style.getPropertyValue("--mh"))||base();
+   rev.forEach(el=>el.classList.add("reveal"));
+   const mark=()=>rev.forEach(el=>{if(el.offsetParent)el.classList.toggle("more",cur(el)<el.scrollHeight-2)});
+   const grow=()=>{rev.forEach(el=>{if(!el.offsetParent)return;const full=el.scrollHeight;if(cur(el)<full&&el.getBoundingClientRect().bottom<innerHeight-150)el.style.setProperty("--mh",Math.min(full,cur(el)+Math.round(innerHeight*.75))+"px")});mark()};
+   const reset=()=>{rev.forEach(el=>el.style.setProperty("--mh",base()+"px"));requestAnimationFrame(mark)};
+   addEventListener("scroll",grow,{passive:true});addEventListener("resize",mark);
+   const mo=new MutationObserver(reset);["#view-list","#view-key"].forEach(q=>{const v=root.querySelector(q);if(v)mo.observe(v,{attributes:true,attributeFilter:["hidden"]})});
+   new MutationObserver(mark).observe(root.querySelector("#list"),{childList:true});reset()}
   /* physics, delegated because the month redraws: one spring per pressed or hovered element, always from its live value */
   const S=new WeakMap(),PRESS=".btn,.cell:not(.empty),tr[data-d]",pick=e=>e.target.closest&&e.target.closest(PRESS);
   function spring(el){let o=S.get(el);if(o)return o;o={s:1,v:0,to:1,g:0,gto:0,raf:0,last:0,down:false,hover:false};S.set(el,o);
