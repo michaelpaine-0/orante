@@ -23,6 +23,8 @@ function cal(name,desc,color,events){
   events.forEach(e=>{
     L.push("BEGIN:VEVENT","UID:"+e.uid,"DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+ymd(e.dt),"DTEND;VALUE=DATE:"+ymd(next(e.dt)),
       "SUMMARY:"+esc(e.summary),"DESCRIPTION:"+esc(e.desc),"TRANSP:TRANSPARENT","CLASS:PUBLIC");
+    if(e.url)L.push("URL:"+e.url);
+    if(e.html)L.push("X-ALT-DESC;FMTTYPE=text/html:"+esc(e.html));
     if(e.cat)L.push("CATEGORIES:"+esc(e.cat));
     /* alarms: [text, trigger] pairs, relative to local midnight of the day. PT6H = 6 am that day, -PT6H = 6 pm the evening before */
     (e.alarms||[]).forEach(a=>L.push("BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+esc(a[0]),"TRIGGER:"+a[1],"END:VALARM"));
@@ -61,15 +63,17 @@ years.forEach(y=>{
     const why=r.ember?"Ember day":r.vigil||/Vigil/.test(r.cel.name)?"vigil":(m===10&&d===31)?"Vigil of All Saints":r.fast==="abs"?"Friday":"Lent";
     const hdo=r.univHDO&&!r.isSunday?(r.usHDO?"Holy day of obligation.":"Holy day on the universal list; not binding in the United States."):null;
     const indS=r.ind.map(x=>"Plenary indulgence: "+x[1]+" Usual conditions: Confession, Communion, prayer for the Pope, no attachment to sin.");
-    const pray="Pray the day: https://orante.net/o/?"+r.iso;
-    const local="Local norms, dispensations and transfers: ask your bishop or pastor.";
-    /* one event per day, short: colour and rank, one sentence, what binds, indulgence, one link */
-    const desc=[cap(r.color)+", "+cls(r.cel.cls)+", "+r.season+".",
-      sx&&sx.blurb?sx.blurb:null,
-      fastS?fastS+" ("+why+"). "+E.FASTLAW[r.fast]:null,
-      hdo, ...indS, (fastS||hdo||indS.length)?local:null, pray].filter(Boolean).join("\n");
+    const link="https://orante.net/o/?"+r.iso,pray="Pray the day here: "+link;
+    const local="For local norms, dispensations, and transfers, ask your pastor or local ordinary.";
+    /* one event per day: [dot] what binds: season, class. / one paragraph / one link */
+    const binds=[hdo?(r.usHDO?"Holy Day of Obligation":"Holy Day on the universal list, not binding in the United States"):null,fastS?fastS.replace(/ abs/," Abs"):null].filter(Boolean).join(", ");
+    const head=sw+" "+(binds?binds+": ":"")+r.season+", "+cls(r.cel.cls).replace(/class/,"Class")+".";
+    const para=[sx&&sx.blurb?sx.blurb:null,fastS?E.FASTLAW[r.fast]:null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean).join(" ");
+    const desc=[head,para,pray].filter(Boolean).join("\n");
+    const h=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+    const html="<html><body><p>"+h(head)+"</p>"+(para?"<p>"+h(para)+"</p>":"")+'<p><a href="'+link+'">Pray the day here.</a></p></body></html>';
     const title=r.cel.name;
-    const fe={uid:"feast-"+r.iso+"@orante",dt,summary:sw+" "+title,desc,cat:"Orante/Feasts",
+    const fe={uid:"feast-"+r.iso+"@orante",dt,summary:sw+" "+title,desc,html,url:link,cat:"Orante/Feasts",
       alarms:[["Today: "+title+(fastS?". "+fastS:"")+(hdo?". Holy day of obligation":""),"PT6H"]].concat((r.cel.cls===1&&!r.isSunday)||r.fast||hdo?[["Tomorrow: "+title+(fastS?", "+fastS.toLowerCase():"")+(hdo?", holy day of obligation":""),"-PT6H"]]:[])};
     feasts.push(fe);all.push(fe);
     if(fastS){const ev={uid:"fast-"+r.iso+"@orante",dt,summary:"🍞 "+fastS+", "+why,desc:E.FASTLAW[r.fast]+"\n1917 Code: fast ages 21–59, one full meal and two small collations; abstinence from age 7, no flesh meat.\n"+local+"\n"+pray,cat:"Orante/Fasts",alarms:[["Tomorrow: "+fastS+" ("+why+")","-PT6H"]]};fasts.push(ev)}
