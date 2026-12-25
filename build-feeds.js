@@ -63,7 +63,10 @@ years.forEach(y=>{
     const why=r.ember?"Ember day":r.vigil||/Vigil/.test(r.cel.name)?"vigil":(m===10&&d===31)?"Vigil of All Saints":r.fast==="abs"?"Friday":"Lent";
     const hdo=r.univHDO&&!r.isSunday?(r.usHDO?"Holy day of obligation.":"Holy day on the universal list; not binding in the United States."):null;
     const dot=t=>/[.!?]$/.test(t.trim())?t.trim():t.trim()+".";
-    const indS=r.ind.map(x=>"Plenary indulgence: "+dot(x[1])).concat(r.ind.length?["Usual conditions: Confession, Communion, prayer for the Pope, no attachment to sin."]:[]);
+    /* the Pope's blessing Urbi et Orbi, given at Christmas and Easter, carries a plenary indulgence (Enchiridion Indulgentiarum 1999, grant 4) */
+    if(((m===12&&d===25)||(Y.E&&dt.getTime()===Y.E.getTime()))&&!r.ind.some(x=>/Urbi et Orbi/.test(x[1])))r.ind.unshift(["plen","Receive devoutly the Pope's blessing Urbi et Orbi, in person or by live radio, television or internet.","Ench. Ind. 1999, conc. 4","Urbi et Orbi blessing"]);
+    /* one bullet, first in the list: the indulgences proper to this day */
+    const indS=r.ind.length?["Plenary indulgence today: "+r.ind.map(x=>dot(x[1])).join(" Also: ")+" Usual conditions: Confession, Communion, prayer for the Pope, no attachment to sin."]:[];
     const link="https://orante.net/o/?"+r.iso,pray="Mass and private devotions: "+link;
     const local="For local norms, dispensations, and transfers, ask your pastor or local ordinary.";
     /* one event per day: [dot] season: class (newer name). what binds. / bullets / one link */
@@ -71,12 +74,15 @@ years.forEach(y=>{
     const nu=r.cel.kind==="feast"?["Solemnity","Feast","Memorial"][r.cel.cls-1]:null;
     const head=sw+" "+r.season+": Class "+["I","II","III","IV"][r.cel.cls-1]+(nu?" ("+nu+")":"")+"."+(binds?" "+binds+".":"");
     /* the rest of what the Ordo shows for the day: the Mass, the newer calendar, patronage */
-    const mass="At Mass: "+dot(r.massLine)+(r.choice?" "+dot(r.choice):"")+(r.comms.length?" Commemoration"+(r.comms.length>1?"s":"")+": "+r.comms.join("; ")+".":"")+" "+(r.gloria?"Gloria":"No Gloria")+"; "+(r.credo?"Credo":"no Credo")+"; preface "+r.pref.replace(/^Preface of /,"of ").replace(/^Common$/,"common")+".";
+    const up=t=>t.charAt(0).toUpperCase()+t.slice(1);
+    const ml=up(r.massLine.replace(/^Three Masses: /,"").replace(/^Mass of the feast \((.*)\)$/,"$1").replace(/^Proper Mass of the /,"Proper of the ").replace(/^Mass of the /,"").replace(/^Mass /,"").replace(/, or Common$/,", or the Common"));
+    const noMass=/\bNo Mass\.?$/.test(ml);
+    const mass="Mass: "+(noMass?"none today. "+dot(ml.replace(/\s*No Mass\.?$/,"")):dot(ml))+(r.choice?" "+dot(r.choice):"")+(r.comms.length?" Commemoration"+(r.comms.length>1?"s":"")+": "+r.comms.join("; ")+".":"");
     const marks=[r.ember?"Ember day":null,r.rogation?(r.markers.join("; ")||"Rogation day"):null,r.vigil?"Vigil":null,r.octave?"Within the Octave of "+r.octave:null].filter(Boolean).map(dot).join(" ");
     const nv=NOVUS[r.iso],nvFast=nv&&nv.fast&&!(/^Friday penance/.test(nv.fast)&&String(nv.rank).toLowerCase()==="solemnity")?nv.fast:null;
     const novus=nv?"Novus Ordo (USCCB): "+nv.name+", "+nv.rank+(nv.color?", "+nv.color:"")+"."+(nv.hdo?" Holy day of obligation (USA).":"")+(nv.note?" "+dot(nv.note):"")+(nvFast?" "+dot(nvFast):""):null;
     const patron=[r.cel.name,...r.comms].map(n=>{const x=SAINTS[n];return x&&x.patron_of?(/^[A-Z][^:;]{0,40}: /.test(x.patron_of)?"Patronage: "+dot(x.patron_of):n.replace(/,.*$/,"")+": patron of "+dot(x.patron_of)):null}).filter(Boolean).join(" ");
-    const pts=[sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,marks||null,...r.notes.map(dot),mass,novus,patron||null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean);
+    const pts=[...indS,sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,marks||null,...r.notes.map(dot),mass,novus,patron||null,(fastS||hdo||indS.length)?local:null].filter(Boolean);
     const desc=[head,...pts.map(t=>"\u2022 "+t),"\u2022 "+pray].join("\n");
     const h=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
     const html="<html><body><p>"+h(head)+"</p><ul>"+pts.map(t=>"<li>"+h(t)+"</li>").join("")+'<li><a href="'+link+'">Mass and private devotions</a></li></ul></body></html>';
