@@ -200,6 +200,25 @@ footer a:hover{color:var(--ink)}
 .sheet .raw button{border-color:rgba(255,255,255,.4);color:#fff}
 .sheet .x{position:absolute;right:14px;top:14px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:20px;line-height:1;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.sheet{transition:opacity .2s ease}.cta{transition:none}}
+
+/* ---- v3: pinned picture, paper slides over it; text reveals line by line ---- */
+.nave{position:sticky;top:0;height:100svh;z-index:0}
+.hold{height:55svh}
+section.sec,footer{position:relative;z-index:2}
+footer{background:var(--paper)}
+section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
+.hero>div{max-width:none}
+.hero h1{color:#fff;font-weight:400;text-shadow:0 1px 14px rgba(0,0,0,.45);font-size:clamp(34px,6.2vw,84px)}
+@media (min-width:760px){.hero h1{white-space:nowrap;letter-spacing:.06em}}
+.veil{background:linear-gradient(to bottom,rgba(0,0,0,.42) 0,rgba(0,0,0,0) 26%,rgba(0,0,0,0) 64%,rgba(0,0,0,.5) 100%)}
+.on-paper .cta{box-shadow:none;outline:0;backdrop-filter:none;-webkit-backdrop-filter:none;background:#1e1a17}
+.on-paper .cta::before,.on-paper .cta::after{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .on-paper .cta{background:#ece5d7;color:#141210}}
+.ln{display:inline-block;opacity:0;transform:translateY(.5em);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.rv{opacity:0;transform:translateY(10px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.seen .ln,.seen.rv,.seen .rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.ln,.rv{opacity:1;transform:none;transition:none}}
+.row{padding:14px 0}
 </style>
 </head>
 <body>
@@ -224,18 +243,17 @@ footer a:hover{color:var(--ink)}
     <div class="hero" id="hero">
       <div>
         <h1>Pray without ceasing</h1>
-        <p>The traditional Catholic year, inside the calendar you already use. Free. No app.</p>
       </div>
     </div>
-    <div class="cue" aria-hidden="true"></div>
   </div>
 </div>
+
+<div class="hold" aria-hidden="true"></div>
 
 <section class="sec today" id="today" aria-labelledby="todayH">
   <div class="in">
     <p class="eyebrow" id="todayDate">Today</p>
     <h2 id="todayH">Two calendars, one day</h2>
-    <p class="lede">What the Missal of 1962 keeps today, and what the parish down the road keeps. Orante shows both, so devotion and the Sunday obligation never fall out of step.</p>
     <div class="cols">
       <div class="cal" id="cal62">
         <div class="k"><b>1962 Missal</b><span>loading</span></div>
@@ -252,47 +270,14 @@ footer a:hover{color:var(--ink)}
 
 <section class="sec layers" aria-labelledby="layersH">
   <div class="in">
-    <p class="eyebrow">What arrives</p>
-    <h2 id="layersH">Four layers, or all at once</h2>
-    <p class="lede">Each is its own calendar. Turn one off and the rest stay. Every entry carries the rank, the colour, the Mass notes, a word on the saint and a link to the day's Office.</p>
+    <h2 id="layersH">What arrives</h2>
     <div class="rows" id="rows">
-      <div class="row"><h3><span class="sw c-violet"></span>Feasts</h3><p>Every day's celebration with its class, colour, Gloria, Credo and preface, commemorations, octaves, Ember and Rogation days. A 6 am note on the day.</p><span class="n" data-n="feasts">—<small>days</small></span></div>
-      <div class="row"><h3><span class="sw" style="background:var(--fast)"></span>Fasts</h3><p>Fast and abstinence under the 1917 Code: Lent, Ember days, vigils, Fridays. A reminder the evening before.</p><span class="n" data-n="fasts">—<small>days</small></span></div>
-      <div class="row"><h3><span class="sw c-gold"></span>Holy days</h3><p>Days of obligation on the universal list of ten and the six kept in the United States, marked apart.</p><span class="n" data-n="holydays">—<small>days</small></span></div>
-      <div class="row"><h3><span class="sw" style="background:var(--ind)"></span>Indulgences</h3><p>Plenary indulgences tied to dates, from the Enchiridion of 1999, with the usual conditions.</p><span class="n" data-n="indulgences">—<small>days</small></span></div>
+      <div class="row"><h3><span class="sw c-violet"></span>Feasts</h3><p>Each day's feast, colour and rank, with a sentence on the saint.</p><span class="n" data-n="feasts">—<small>days</small></span></div>
+      <div class="row"><h3><span class="sw" style="background:var(--fast)"></span>Fasts</h3><p>Fast and abstinence under the 1917 Code.</p><span class="n" data-n="fasts">—<small>days</small></span></div>
+      <div class="row"><h3><span class="sw c-gold"></span>Holy days</h3><p>Days of obligation, universal and United States.</p><span class="n" data-n="holydays">—<small>days</small></span></div>
+      <div class="row"><h3><span class="sw" style="background:var(--ind)"></span>Indulgences</h3><p>Plenary indulgences tied to dates.</p><span class="n" data-n="indulgences">—<small>days</small></span></div>
     </div>
-  </div>
-</section>
-
-<section class="sec add" id="add" aria-labelledby="addH">
-  <div class="in">
-    <p class="eyebrow">Pray with ease</p>
-    <h2 id="addH">Add it in a minute</h2>
-    <p class="lede">Nothing to install and nothing to pay. Tap the button, accept your calendar's prompt, and the year is there. It keeps itself current when new years are published.</p>
-    <ul class="expect">
-      <li><b>Apple</b><span>Appears in about a minute. Tap Subscribe when asked.</span></li>
-      <li><b>Google</b><span>Can take up to 12 hours to show events; refreshes about once a day.</span></li>
-      <li><b>Outlook</b><span>A page opens; press Import. Refreshes within about 12 hours.</span></li>
-    </ul>
-    <details>
-      <summary>Get the 6 am alerts</summary>
-      <div class="body">
-        <p><b>iPhone:</b> Settings, Apps, Calendar, Calendar Accounts, Subscribed Calendars, Orante, then turn off <i>Remove Alerts</i>. Allow Calendar notifications.</p>
-        <p><b>Mac:</b> Calendar, right-click Orante, Get Info, untick <i>Remove: Alerts</i>.</p>
-        <p><b>Google:</b> on a computer, Settings, Orante, <i>All-day event notifications</i>, add "0 days before at 6 am" and "1 day before at 6 pm".</p>
-        <p><b>Outlook:</b> added calendars may not alert; use Apple or Google for alerts.</p>
-      </div>
-    </details>
-  </div>
-</section>
-
-<section class="sec note" aria-labelledby="noteH">
-  <div class="in">
-    <p class="eyebrow">Why two</p>
-    <h2 id="noteH">The old calendar, kept honestly</h2>
-    <p>Orante follows the Missal of 1962 and the rubrics of 1960: the calendar of the Traditional Latin Mass. Most parishes follow the calendar of 1969, which differs on many days. Each entry therefore also names the Novus Ordo celebration for the United States, with its rank, colour and obligation, so one calendar serves both the altar and the pew.</p>
-    <p>Fasting and abstinence are shown under the 1917 Code, which many who attend the old Mass keep by choice. The feed says which rule is binding and which is kept.</p>
-    <p><a class="more" href="/about/">Sources, method and how to remove it</a></p>
+    <p style="margin-top:22px;color:var(--ink-2)">Free. No app. Apple shows it in a minute; Google and Outlook within a day. <a href="/about/">Alerts, sources and removal</a>.</p>
   </div>
 </section>
 
@@ -349,15 +334,14 @@ const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
 function fit(){W=stage.clientWidth;H=stage.clientHeight;dpr=Math.min(2,devicePixelRatio||1);fx.width=W*dpr;fx.height=H*dpr;place()}
 /* cover the stage, keep the altar in the lower third, then push in with scroll */
 function place(){
-  const zoom=1+(reduce?0:.22)*prog;
+  const zoom=1;
   const s=Math.max(W/PLATE.w,H/PLATE.h)*zoom,pw=PLATE.w*s,ph=PLATE.h*s;
   let x=(W-pw)/2,y=H*.66-PLATE.host[1]*ph;             // Host at 66% of the screen height
   y=Math.min(0,Math.max(H-ph,y));                       // never show the plate's edge
   frame={s,x,y};img.style.transform=`translate(${x}px,${y}px) scale(${s})`;img.style.width=PLATE.w+"px";img.style.height=PLATE.h+"px";
   draw();
 }
-function onScroll(){const r=nave.getBoundingClientRect();const span=nave.offsetHeight-H;prog=span>0?Math.min(1,Math.max(0,-r.top/span)):0;
-  hero.classList.toggle("gone",prog>.22);top.classList.toggle("paper",r.bottom<80);place()}
+const first=document.getElementById("today");function onScroll(){top.classList.toggle("paper",first.getBoundingClientRect().top<70)}
 /* the reveal: a soft window onto the Crucified, placed so His feet rest on the Host */
 function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);if(!ptr||!frame||!christ.complete||shown<=0)return;
   const {s,x,y}=frame;const hx=x+PLATE.host[0]*PLATE.w*s,hy=y+PLATE.host[1]*PLATE.h*s;
@@ -419,7 +403,7 @@ const endDrag=e=>{if(!drag||e.pointerId!==drag.id)return;const h=drag.hist,[t0,p
   const proj=y+(vel/1000)*0.998/(1-0.998)*1000/1000;drag=null;go(proj>.5||vel>1.8?1:0,vel)};
 sheet.addEventListener("pointerup",endDrag);sheet.addEventListener("pointercancel",endDrag);
 /* the bar's button: press feedback is on pointerdown via :active; the bar reads as paper once the nave has scrolled away */
-const naveEl=document.getElementById("nave");addEventListener("scroll",()=>{bar.classList.toggle("on-paper",naveEl.getBoundingClientRect().bottom<innerHeight)},{passive:true});
+const firstSec=document.getElementById("today");addEventListener("scroll",()=>{bar.classList.toggle("on-paper",firstSec.getBoundingClientRect().top<innerHeight-70)},{passive:true});
 apply();
 /* press feedback grows from the point touched */
 document.addEventListener("pointerdown",e=>{const b=e.target.closest(".cta,.btn,.pill,.seg button,summary,.more");if(!b)return;const r=b.getBoundingClientRect();b.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%"},{passive:true});
@@ -445,6 +429,17 @@ function go(){const E=window.ORDO;if(!E)return setTimeout(go,60);
     const L=[];if(v.sunday)L.push('<li class="ob">Sunday: Mass obligatory.</li>');else if(v.hdo)L.push('<li class="ob">Holy day of obligation in the United States.</li>');if(v.note)L.push('<li>'+esc(v.note)+'</li>');if(v.fast)L.push('<li class="fa">'+esc(v.fast)+'</li>');if(v.opt&&v.opt.length)L.push('<li>Optional: '+esc(v.opt.join("; "))+'</li>');if(!L.length)L.push('<li>No fast. No obligation.</li>');
     el.innerHTML='<div class="k"><b>Novus Ordo</b><span>'+esc(v.rank)+', '+esc(v.season||"")+'</span></div><h3><span class="bar c-'+esc(v.color||"")+'"></span><span>'+esc(v.name)+'</span></h3><ul>'+L.join("")+'</ul>'}).catch(()=>{})}
 go();
+})();
+</script>
+<script>
+/* line-by-line reveal: split headings and paragraphs into their rendered lines, stagger each line as its block enters */
+(()=>{if(matchMedia("(prefers-reduced-motion:reduce)").matches||!("IntersectionObserver" in window))return;
+const split=el=>{if(el.children.length){el.classList.add("rv");return}const words=el.textContent.trim().split(/\s+/);el.textContent="";const sp=words.map(w=>{const x=document.createElement("span");x.textContent=w+" ";x.style.display="inline-block";x.style.whiteSpace="pre";el.appendChild(x);return x});
+  const lines=[];let top=null;sp.forEach(x=>{if(x.offsetTop!==top){top=x.offsetTop;lines.push([])}lines[lines.length-1].push(x.textContent)});el.textContent="";
+  lines.forEach((l,i)=>{const x=document.createElement("span");x.className="ln";x.textContent=l.join("");x.style.transitionDelay=(i*90)+"ms";el.appendChild(x);el.appendChild(document.createTextNode(" "))})};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("seen");io.unobserve(e.target)}}),{rootMargin:"0px 0px -12% 0px"});
+const run=()=>{document.querySelectorAll("section.sec h2,section.sec .eyebrow,section.sec .row,section.sec .cal,section.sec .more,section.sec .in>p").forEach((el,i)=>{if(el.matches("h2,.eyebrow"))split(el);else el.classList.add("rv");io.observe(el)})};
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(run);
 })();
 </script>
 </body>
