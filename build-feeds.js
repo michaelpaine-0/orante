@@ -85,9 +85,9 @@ years.forEach(y=>{
     const dot=t=>/[.!?]$/.test(t.trim())?t.trim():t.trim()+".";
     /* the Pope's blessing Urbi et Orbi, given at Christmas and Easter, carries a plenary indulgence (Enchiridion Indulgentiarum 1999, grant 4) */
     if(((m===12&&d===25)||(Y.E&&dt.getTime()===Y.E.getTime()))&&!r.ind.some(x=>/Urbi et Orbi/.test(x[1])))r.ind.unshift(["plen","Receive devoutly the Pope's blessing Urbi et Orbi, in person or by live radio, television or internet.","Ench. Ind. 1999, conc. 4","Urbi et Orbi blessing"]);
-    /* first in the list: the day's indulgence by name, with a link to the Enchiridion Indulgentiarum (4th ed., Latin, vatican.va) */
-    const AUTH="https://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_doc_20020826_enchiridion-indulgentiarum_lt.html";
-    const indS=r.ind.length?["Plenary indulgence today: "+r.ind.map(x=>x[3]||x[1]).join("; ")+". Norms and grants (Enchiridion Indulgentiarum): "+AUTH]:[];
+    /* first in the list: the day's indulgence by name, with a link to Orante's page of conditions for that day */
+    const AUTH="https://orante.net/i/?"+r.iso;
+    const indS=r.ind.length?["Plenary indulgence today: "+r.ind.map(x=>x[3]||x[1]).join("; ")+". Conditions: "+AUTH]:[];
     const link="https://orante.net/o/?"+r.iso,pray="Mass and private devotions: "+link;
     const local="For local norms, dispensations, and transfers, ask your pastor or local ordinary.";
     /* one event per day: [dot] season: class (newer name). what binds. / bullets / one link */
@@ -113,7 +113,7 @@ years.forEach(y=>{
     feasts.push(fe);all.push(fe);
     if(fastS){const ev={uid:"fast-"+r.iso+"@orante",dt,summary:"🍞 "+fastS+", "+why,desc:E.FASTLAW[r.fast]+"\n1917 Code: fast ages 21–59, one full meal and two small collations; abstinence from age 7, no flesh meat.\n"+local+"\n"+pray,cat:"Orante/Fasts",alarms:[["Tomorrow: "+fastS+" ("+why+")","-PT6H"]]};fasts.push(ev)}
     if(hdo){const ev={uid:"hdo-"+r.iso+"@orante",dt,summary:"✝ Holy day: "+title.split(" (")[0]+(r.usHDO?"":" (not binding in US)"),desc:hdo+" Mass obligatory; rest from servile work.\n"+local+"\n"+pray,cat:"Orante/HolyDays",alarms:[["Tomorrow is a holy day of obligation: "+title.split(" (")[0],"-PT6H"],["Today is a holy day of obligation: "+title.split(" (")[0],"PT6H"]]};holy.push(ev)}
-    r.ind.forEach((x,i)=>{const ev={uid:"ind-"+r.iso+"-"+i+"@orante",dt,summary:"☩ Plenary: "+(x[3]||x[1]),desc:["\u2022 "+dot(x[1]),"\u2022 Norms and grants (Enchiridion Indulgentiarum): "+AUTH,"\u2022 "+local,"\u2022 "+pray].join("\n"),cat:"Orante/Indulgences"};ind.push(ev)});
+    r.ind.forEach((x,i)=>{const ev={uid:"ind-"+r.iso+"-"+i+"@orante",dt,summary:"☩ Plenary: "+(x[3]||x[1]),desc:["\u2022 "+dot(x[1]),"\u2022 Conditions: https://orante.net/i/?"+r.iso,"\u2022 "+local,"\u2022 "+pray].join("\n"),cat:"Orante/Indulgences"};ind.push(ev)});
   }
 });
 fs.mkdirSync(out,{recursive:true});

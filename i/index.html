@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Indulgences</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem("orante-choice")!=="essential")document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">')}catch(e){}</script>
+<style>
+:root{--ink:#fff;--mute:rgba(255,255,255,.74);color-scheme:dark}
+*{box-sizing:border-box}html{background:#14110e}
+body{margin:0;color:var(--ink);font-family:"EB Garamond",Garamond,serif;font-size:17px;line-height:1.5;min-height:100svh}
+/* the nave behind everything, so the glass has something to bend */
+.bg{position:fixed;inset:0;z-index:-1;background:#14110e url(/plates/master.webp) 50% 66%/cover no-repeat}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(12,9,6,.62),rgba(12,9,6,.38) 40%,rgba(12,9,6,.58))}
+.wrap{max-width:560px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top,0px)) 20px 56px;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.wm{font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.22em;font-size:20px;color:var(--mute);text-decoration:none}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-height:1.1;margin:26px 0 4px;text-wrap:balance}
+.date{font-style:italic;color:var(--mute)}
+.line{display:flex;align-items:center;gap:8px;color:var(--mute);margin:8px 0 22px}
+.vest{width:24px;height:24px;flex:none}
+/* liquid glass: a clear body that bends the nave at its rim, a hairline of caught light, a highlight that follows the pointer */
+.lg{position:relative;isolation:isolate;display:block;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.02);-webkit-backdrop-filter:blur(8px) brightness(1.05);backdrop-filter:blur(8px) brightness(1.05);box-shadow:0 10px 28px rgba(0,0,0,.26);transform:scale(var(--s,1));will-change:transform;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.lg::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.75) 0,rgba(255,255,255,.10) 28%,rgba(255,255,255,.04) 62%,rgba(255,255,255,.50) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.lg::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;opacity:var(--glow,0);background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.22),rgba(255,255,255,.06) 45%,rgba(255,255,255,0) 70%)}
+.lg:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.mass{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:0 20px;margin:22px 0 14px;border-radius:999px;font-family:"Cormorant Garamond",serif;font-size:21px;letter-spacing:.04em}
+.mass small{font-family:"EB Garamond",serif;font-size:13px;opacity:.75;letter-spacing:0}
+.hr{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px 16px;margin:10px 0;border-radius:20px}
+.hr b{font-family:"Cormorant Garamond",serif;font-weight:500;font-style:italic;font-size:22px;letter-spacing:.02em;line-height:1.15}
+.hr time{font-size:14px;color:var(--mute);align-self:center;text-align:right;white-space:nowrap}
+.hr i{grid-column:1/-1;font-size:14.5px;color:var(--mute)}
+.hr span{grid-column:1/-1;font-size:15.5px;line-height:1.4}
+.note{font-size:14px;color:var(--mute);margin-top:22px}
+.note a{color:inherit}
+@media (prefers-reduced-transparency:reduce){.lg{background:#1e1a17!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.lg::before{display:none}}
+@media (prefers-contrast:more){.lg{outline:1px solid rgba(255,255,255,.8)}}
+</style>
+
+</head>
+<body><div class="bg" aria-hidden="true"></div><svg id="defs" width="0" height="0" style="position:absolute" aria-hidden="true"></svg><div class="wrap">
+<a class="wm" href="/">Orante</a>
+<h1 id="t">Indulgences</h1>
+<div class="date" id="d"></div>
+<div class="line" id="l"></div>
+<div class="hours" id="today"></div>
+<div class="hours" id="cond"></div>
+<p class="note">A summary of the norms in the Enchiridion Indulgentiarum (4th edition, 1999). For anything particular to your diocese, ask your pastor or local ordinary. <a id="dev" href="/o/">Mass and private devotions for this day</a>.</p>
+</div>
+<script src="/engine.js"></script>
+<script>
+(()=>{
+let m=location.search.slice(1).match(/^(\d{4})-(\d{2})-(\d{2})(?:&|$)/);if(m){const t=new Date(+m[1],+m[2]-1,+m[3]);if(t.getMonth()!==+m[2]-1||t.getDate()!==+m[3])m=null}
+const now=new Date();const y=m?+m[1]:now.getFullYear(),mo=m?+m[2]:now.getMonth()+1,da=m?+m[3]:now.getDate();
+const iso=y+"-"+String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0");document.getElementById("dev").href="/o/?"+iso;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const card=(h,side,sub,text)=>'<div class="lg hr"><b>'+esc(h)+'</b><time>'+esc(side||"")+'</time>'+(sub?'<i>'+esc(sub)+'</i>':'')+'<span>'+esc(text)+'</span></div>';
+/* the conditions common to every plenary indulgence */
+const COND=[
+["Intention and grace","Before you begin","Be baptised and in the state of grace, at least by the time the work is finished, and intend to gain the indulgence."],
+["Detachment from sin","Throughout","Be free of all attachment to sin, even venial sin. Without this the indulgence is partial."],
+["Confession","About 20 days before or after","Go to sacramental Confession. One Confession serves for several plenary indulgences."],
+["Communion","Best the same day","Receive Holy Communion. Each plenary indulgence needs its own Communion."],
+["Prayer for the Pope","Best the same day","Pray for the Pope's intentions. An Our Father and a Hail Mary suffice; each indulgence needs its own prayer."],
+["Limits","One a day","Only one plenary indulgence can be gained in a day. If any condition is missing it is partial. It may be kept for yourself or applied to the dead, not to another living person."]];
+document.getElementById("cond").innerHTML=COND.map(c=>card(c[0],c[1],"",c[2])).join("");
+const E=window.ORDO;if(!E)return;const Y=E.buildYear(y);E.computeTransfers(Y,y,{us:true});const dt=E.D(y,mo,da),r=E.computeDay(dt,Y,{us:true});
+const SPEC={
+ "Urbi et Orbi blessing":(r,dt,Y)=>{const easter=Y.E&&dt.getTime()===Y.E.getTime();return "It must be received as it is given: in St Peter's Square, or by following the live broadcast. A recording watched afterwards does not count. The Pope usually gives it at 12:00 noon in Rome ("+(easter?"CEST":"CET")+"), which is 6:00 am US Eastern ("+(easter?"EDT":"EST")+"); check the Vatican's schedule for the day."},
+ "Veni Creator (1 Jan)":()=>"The hymn must be said or sung publicly, in a church or with others; said alone it gains a partial indulgence.",
+ "Veni Creator (Pentecost)":()=>"The hymn must be said or sung publicly, in a church or with others; said alone it gains a partial indulgence.",
+ "Te Deum (31 Dec)":()=>"The hymn must be said or sung publicly, in a church or with others; said alone it gains a partial indulgence.",
+ "Christian Unity week closing":()=>"Both parts are needed: some of the week's services, and being present at its close.",
+ "En ego after Communion":()=>"Only on the Fridays of Lent, on a day you have received Communion, and before an image of Christ crucified; on other days the prayer gains a partial indulgence.",
+ "Tantum ergo at reposition":()=>"It is said or sung during the solemn reposition that follows the Mass of the Lord's Supper, so you must be at that rite.",
+ "Adoration of the Cross":()=>"It is gained by taking part in the adoration of the Cross within the Good Friday liturgy itself, in person.",
+ "Renew baptismal promises":()=>"The renewal must be made at the celebration of the Easter Vigil. The same grant applies on the anniversary of your own baptism.",
+ "Divine Mercy devotions":()=>"In a church or chapel, either take part in the devotions held in honour of Divine Mercy, or before the Blessed Sacrament say an Our Father, the Creed and a prayer to the merciful Jesus, such as \"Merciful Jesus, I trust in you\". The sick and others who cannot go may gain it before an image of the merciful Jesus, intending to meet the conditions as soon as they can.",
+ "Corpus Christi procession":()=>"You must take part in the procession itself, inside or outside a church. Where the feast is kept on the following Sunday, the procession and its indulgence are that day.",
+ "Act of Reparation":()=>"The act must be recited publicly on the feast of the Sacred Heart; said alone it gains a partial indulgence.",
+ "Act of Dedication to Christ the King":()=>"The act must be recited publicly on the feast of Christ the King; said alone it gains a partial indulgence. The grant names the feast, which the newer calendar keeps in November: ask your pastor which day applies where you worship.",
+ "Blessed object + profession of faith":()=>"The object (a crucifix, rosary, scapular or medal) must have been blessed by the Pope or a bishop, and you add a profession of faith in any approved form, such as the Apostles' Creed.",
+ "Portiuncula visit":()=>"Visit your parish church, the cathedral, a minor basilica or a Franciscan church and say there an Our Father and the Creed. The visit may be made from noon on 1 August to midnight on 2 August; the bishop may move the day to a nearby Sunday.",
+ "Cemetery visit for the dead":()=>"It can be gained once on each day from 1 to 8 November, and only for the souls in Purgatory, not for yourself.",
+ "Church visit for the dead":()=>"Say there an Our Father and the Creed. The visit may be made from noon on 1 November to midnight on 2 November; with the bishop's consent it may be kept on the Sunday before or after, or on All Saints. It is only for the souls in Purgatory."};
+if(((mo===12&&da===25)||(Y.E&&dt.getTime()===Y.E.getTime()))&&!r.ind.some(x=>/Urbi et Orbi/.test(x[1])))r.ind.unshift(["plen","Receive devoutly the Pope's blessing Urbi et Orbi, in person or by live radio, television or internet.","Ench. Ind. 1999, conc. 4","Urbi et Orbi blessing"]);
+const name=r.cel.name.replace("Our Lord Jesus Christ","Our Lord, Jesus Christ");
+document.getElementById("t").textContent=r.ind.length?"Plenary indulgence today":"Plenary indulgences";document.title=(r.ind.length?"Indulgence for ":"Indulgences, ")+name;
+document.getElementById("d").textContent=E.DOW[r.dow]+", "+E.MON[mo-1]+" "+da+", "+y;
+document.getElementById("l").textContent=name;
+document.getElementById("today").innerHTML=r.ind.length?r.ind.map(x=>card(x[3]||"Plenary indulgence","Today",x[2],x[1]+(SPEC[x[3]]?" "+SPEC[x[3]](r,dt,Y):""))).join(""):card("No indulgence tied to this date","","","The conditions below apply to any plenary indulgence, such as half an hour of Scripture, the Rosary in a church or with others, or half an hour of adoration.");
+})();
+</script>
+<script>
+/* liquid glass for every .lg: a rim-only displacement map drawn to each element's own size, a spring on scale, and a highlight under the pointer */
+(()=>{const els=[...document.querySelectorAll(".lg")],defs=document.getElementById("defs"),NS="http://www.w3.org/2000/svg";
+const lens=CSS.supports("backdrop-filter","url(#a)")&&!/^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function build(el,i){const w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight);if(!w||!h)return;
+  const rad=Math.min(parseFloat(getComputedStyle(el).borderTopLeftRadius)||0,h/2,w/2),bez=Math.min(22,rad*.9),pill=rad>=h/2-1;
+  const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d"),d=x.createImageData(w,h),hx=w/2-rad,hy=h/2-rad;
+  for(let py=0;py<h;py++)for(let px=0;px<w;px++){const ox=px+.5-w/2,oy=py+.5-h/2,qx=Math.abs(ox)-hx,qy=Math.abs(oy)-hy;let nx=0,ny=0,dist;
+    if(qx>0&&qy>0){const l=Math.hypot(qx,qy)||1e-6;dist=l-rad;nx=qx/l*Math.sign(ox);ny=qy/l*Math.sign(oy)}else if(qx>qy){dist=qx-rad;nx=Math.sign(ox)}else{dist=qy-rad;ny=Math.sign(oy)}
+    const inside=-dist;let f=0;if(inside>=0&&inside<bez){const t=1-inside/bez;f=t*t*t}
+    const k=(py*w+px)*4;d.data[k]=128-nx*f*127;d.data[k+1]=128-ny*f*127;d.data[k+2]=128;d.data[k+3]=255}
+  x.putImageData(d,0,0);const id="lg"+i;let f=document.getElementById(id);
+  if(!f){f=document.createElementNS(NS,"filter");f.id=id;f.setAttribute("x","0");f.setAttribute("y","0");f.setAttribute("width","100%");f.setAttribute("height","100%");f.setAttribute("color-interpolation-filters","sRGB");
+    f.innerHTML='<feImage result="m" preserveAspectRatio="none" x="0" y="0"/><feDisplacementMap in="SourceGraphic" in2="m" xChannelSelector="R" yChannelSelector="G"/>';defs.appendChild(f)}
+  const im=f.firstChild;im.setAttribute("href",c.toDataURL());im.setAttribute("width",w);im.setAttribute("height",h);f.lastChild.setAttribute("scale",String(Math.round(bez*2.6)));
+  /* the pill stays clear; the cards carry reading text, so they are frosted and dimmed a little behind the bend */
+  el.style.backdropFilter=pill?"url(#"+id+") brightness(1.08)":"url(#"+id+") blur(7px) brightness(.82) saturate(1.3)"}
+const all=()=>{if(lens)els.forEach(build)};all();let rt=0;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(all,120)});(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(all);
+/* physics: one spring per element on scale. Hover lifts it, a press sinks it at once, release springs back with a little bounce. It always starts from the live value, so it can be caught mid-motion. */
+els.forEach(el=>{let s=1,v=0,to=1,glow=0,gto=0,raf=0,last=0,hover=false,down=false;
+  const step=t=>{const dt=Math.min(.032,(t-last)/1000||.016);last=t;const k=down?520:300,z=down?1:.62,c=2*z*Math.sqrt(k);
+    v+=(-k*(s-to)-c*v)*dt;s+=v*dt;glow+=(gto-glow)*Math.min(1,dt*12);
+    el.style.setProperty("--s",s.toFixed(4));el.style.setProperty("--glow",glow.toFixed(3));
+    if(Math.abs(s-to)>.0004||Math.abs(v)>.002||Math.abs(glow-gto)>.01)raf=requestAnimationFrame(step);else{raf=0;el.style.setProperty("--s",to);el.style.setProperty("--glow",gto)}};
+  const go=()=>{to=reduce?1:down?.965:hover?1.018:1;gto=hover||down?1:0;if(!raf){last=performance.now();raf=requestAnimationFrame(step)}};
+  const at=e=>{const r=el.getBoundingClientRect();el.style.setProperty("--mx",(e.clientX-r.left)+"px");el.style.setProperty("--my",(e.clientY-r.top)+"px");el.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%"};
+  el.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"){hover=true;at(e);go()}});
+  el.addEventListener("pointermove",e=>{if(hover||down){const r=el.getBoundingClientRect();el.style.setProperty("--mx",(e.clientX-r.left)+"px");el.style.setProperty("--my",(e.clientY-r.top)+"px")}});
+  el.addEventListener("pointerleave",()=>{hover=false;down=false;go()});
+  el.addEventListener("pointerdown",e=>{down=true;at(e);go()});
+  ["pointerup","pointercancel"].forEach(n=>el.addEventListener(n,()=>{down=false;go()}));});
+})();
+</script>
+<script src="/consent.js" defer></script>
+</body></html>
