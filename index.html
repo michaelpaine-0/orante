@@ -219,6 +219,21 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 .seen .ln,.seen.rv,.seen .rv{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.ln,.rv{opacity:1;transform:none;transition:none}}
 .row{padding:14px 0}
+
+/* glass tabs */
+.tabs{position:relative;display:inline-flex;padding:4px;margin-top:16px;border-radius:999px;background:rgba(255,255,255,.10);box-shadow:inset 0 0 0 1px rgba(255,255,255,.20);touch-action:none;user-select:none;-webkit-user-select:none;max-width:100%}
+.tabs button,.tabs .toplabels span{font-family:var(--display);font-size:18px;letter-spacing:.04em;padding:0 18px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;flex:1 1 auto}
+.tabs button{background:none;border:0;color:rgba(255,255,255,.82);cursor:pointer;position:relative;z-index:1;-webkit-tap-highlight-color:transparent}
+.tabs .thumb{position:absolute;left:0;top:4px;bottom:4px;border-radius:999px;background:#fff;will-change:transform,width;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.tabs .toplabels{position:absolute;inset:4px;display:flex;pointer-events:none;z-index:2;color:#111}
+.tabs.lens{display:flex}
+.tabs.lens .thumb{top:-4px;bottom:-4px;background:rgba(255,255,255,.14);backdrop-filter:url(#lens) brightness(1.18) saturate(1.5);-webkit-backdrop-filter:blur(6px) brightness(1.18) saturate(1.5);box-shadow:0 8px 22px rgba(0,0,0,.32),inset 0 0 0 1px rgba(255,255,255,.30)}
+.tabs.lens .toplabels{color:#fff}
+.tabs.lens button{color:transparent}
+.tabs.lens .toplabels.base{color:rgba(255,255,255,.82);z-index:0}
+.tabs.lens .toplabels.base span{transform:none;font-weight:400;text-shadow:none}
+.tabs.lens .toplabels span{transform:scale(1.1);font-weight:500;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+@media (prefers-reduced-motion:no-preference){.tabs.land{animation:land .18s ease-out}.ctabar.land .cta{animation:land .18s ease-out}@keyframes land{0%{translate:0}30%{translate:2px 0}65%{translate:-1px 0}100%{translate:0}}}
 </style>
 </head>
 <body>
@@ -295,21 +310,15 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
   <button class="x" id="closeSheet" aria-label="Close">×</button>
   <h3 id="sheetH">Add Orante</h3>
   <p>One calendar, or the layers you want.</p>
-  <div class="seg" role="tablist" aria-label="Layers">
-    <button id="segAll" class="on" role="tab" aria-selected="true">Everything</button>
-    <button id="segPick" role="tab" aria-selected="false">Choose layers</button>
-  </div>
+  <div class="tabs" id="segTabs" role="tablist" aria-label="Layers"><button role="tab" data-v="all">Everything</button><button role="tab" data-v="pick">Choose layers</button></div>
   <div class="opts" id="opts" hidden>
     <label><input type="checkbox" data-k="feasts" checked> Feasts</label>
     <label><input type="checkbox" data-k="fasts" checked> Fasts</label>
     <label><input type="checkbox" data-k="holydays" checked> Holy days</label>
     <label><input type="checkbox" data-k="indulgences" checked> Indulgences</label>
   </div>
-  <div class="btns" id="btns">
-    <a class="btn prime" id="btnApple" href="#">Apple Calendar</a>
-    <a class="btn" id="btnGoogle" href="#" target="_blank" rel="noopener">Google Calendar</a>
-    <a class="btn" id="btnOutlook" href="#" target="_blank" rel="noopener">Outlook</a>
-  </div>
+  <div class="tabs lens" id="calTabs" role="tablist" aria-label="Calendar"><button role="tab" data-v="apple">Apple</button><button role="tab" data-v="google">Google</button><button role="tab" data-v="outlook">Outlook</button></div>
+  <div class="btns"><a class="btn prime" id="btnAdd" href="#">Add to Apple Calendar</a></div>
   <ul class="expect">
     <li><b>Apple</b><span>About a minute. Tap Subscribe when asked.</span></li>
     <li><b>Google</b><span>Up to 12 hours to show; refreshes daily.</span></li>
@@ -364,18 +373,43 @@ img.decode().catch(()=>{}).finally(()=>{fit();onScroll()});fit();onScroll();
 const BASE="https://orante.net/feeds/";const NAMES={feasts:"Feasts",fasts:"Fasts",holydays:"Holy days",indulgences:"Indulgences"};
 const sel=new Set(Object.keys(NAMES));let mode="all";const $=q=>document.querySelector(q);
 const webcal=u=>u.replace(/^https?:\/\//,"webcal://");
-const ua=navigator.userAgent;const plat=/iPhone|iPad|Macintosh/.test(ua)?"apple":/Android/.test(ua)?"google":/Windows/.test(ua)?"outlook":"apple";
+const ua=navigator.userAgent;let plat=/iPhone|iPad|Macintosh/.test(ua)?"apple":/Android/.test(ua)?"google":/Windows/.test(ua)?"outlook":"apple";
 const list=()=>{const ks=mode==="all"?Object.keys(NAMES):[...sel];return ks.length===4?[["Everything",BASE+"orante-all.ics","Orante"]]:ks.map(k=>[NAMES[k],BASE+"orante-"+k+".ics","Orante "+NAMES[k]])};
 const hrefs=f=>({apple:webcal(f[1]),google:"https://calendar.google.com/calendar/r?cid="+encodeURIComponent(f[1]),outlook:"https://outlook.live.com/calendar/0/addfromweb?url="+encodeURIComponent(f[1])+"&name="+encodeURIComponent(f[2])});
-function render(){const u=list(),f=u[0],n=u.length;const a=$("#btnApple"),g=$("#btnGoogle"),o=$("#btnOutlook"),m=$("#ctaMain");
-  [a,g,o,m].forEach(b=>b.setAttribute("aria-disabled",f?"false":"true"));
-  const h=f?hrefs(f):{apple:"#",google:"#",outlook:"#"};a.href=h.apple;g.href=h.google;o.href=h.outlook;
-  m.href=h[plat];m.target=plat==="apple"?"":"_blank";$("#ctaLabel").textContent={apple:"Add to Apple Calendar",google:"Add to Google Calendar",outlook:"Add to Outlook"}[plat];
-  $("#raw").innerHTML=u.map(x=>'<p><code>'+webcal(x[1])+'</code><button data-copy="'+webcal(x[1])+'">Copy</button></p>').join("")+(n>1?'<p style="opacity:.7;font-size:14px">The buttons add the first layer; copy the others.</p>':(f?"":"<p>Choose at least one layer.</p>"))}
-function setMode(md){mode=md;$("#segAll").classList.toggle("on",md==="all");$("#segPick").classList.toggle("on",md==="pick");$("#segAll").setAttribute("aria-selected",md==="all");$("#segPick").setAttribute("aria-selected",md==="pick");$("#opts").hidden=md==="all";render()}
-$("#segAll").addEventListener("click",()=>setMode("all"));$("#segPick").addEventListener("click",()=>setMode("pick"));
+const LABEL={apple:"Add to Apple Calendar",google:"Add to Google Calendar",outlook:"Add to Outlook"};
+function render(){const u=list(),f=u[0],n=u.length;const add=$("#btnAdd"),m=$("#ctaMain");
+  [add,m].forEach(b=>b.setAttribute("aria-disabled",f?"false":"true"));
+  const h=f?hrefs(f):{apple:"#",google:"#",outlook:"#"};
+  [add,m].forEach(b=>{b.href=h[plat];b.target=plat==="apple"?"":"_blank";b.rel="noopener"});add.textContent=LABEL[plat];$("#ctaLabel").textContent=LABEL[plat];
+  $("#raw").innerHTML=u.map(x=>'<p><code>'+webcal(x[1])+'</code><button data-copy="'+webcal(x[1])+'">Copy</button></p>').join("")+(n>1?'<p style="opacity:.7;font-size:14px">The button adds the first layer; copy the others.</p>':(f?"":"<p>Choose at least one layer.</p>"))}
+function setMode(md){mode=md;$("#opts").hidden=md==="all";render()}
+/* glass tabs: a thumb that springs between options, can be dragged and flicked, switches the text colour beneath it live, and the bar gives a small shake when it lands */
+function tabs(el,start,onChange){const bs=[...el.querySelectorAll("button")];const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const thumb=document.createElement("i");thumb.className="thumb";el.prepend(thumb);
+  const top=document.createElement("div");top.className="toplabels";top.setAttribute("aria-hidden","true");bs.forEach(b=>{const t=document.createElement("span");t.textContent=b.textContent;top.appendChild(t)});el.appendChild(top);
+  const base=el.classList.contains("lens")?top.cloneNode(true):null;if(base){base.className="toplabels base";el.insertBefore(base,top)}
+  let i=Math.max(0,bs.findIndex(b=>b.dataset.v===start)),x=0,w=0,vx=0,tx=0,tw=0,raf=0,last=0,drag=null;
+  const geo=k=>[bs[k].offsetLeft,bs[k].offsetWidth];
+  const paint=()=>{thumb.style.transform="translateX("+x.toFixed(1)+"px)";thumb.style.width=w.toFixed(1)+"px";const pad=4,W=el.clientWidth-pad*2;top.style.clipPath="inset(0 "+Math.max(0,W-(x-pad)-w).toFixed(1)+"px 0 "+Math.max(0,x-pad).toFixed(1)+"px round 999px)";if(base){const l=Math.max(0,x-pad).toFixed(1),r=(x-pad+w).toFixed(1),m="linear-gradient(to right,#000 0 "+l+"px,transparent "+l+"px "+r+"px,#000 "+r+"px)";base.style.maskImage=m;base.style.webkitMaskImage=m}};
+  const mark=()=>bs.forEach((b,k)=>b.setAttribute("aria-selected",k===i));
+  function step(t){const dt=Math.min(.032,(t-(last||t))/1000);last=t;const k=300,c=2*Math.sqrt(k)*.82;/* damping 0.82: a little overshoot, because a tap or flick carried it */
+    vx+=(-k*(x-tx)-c*vx)*dt;x+=vx*dt;w+=(tw-w)*Math.min(1,dt*18);
+    if(Math.abs(x-tx)<.3&&Math.abs(vx)<4&&Math.abs(w-tw)<.3){x=tx;w=tw;vx=0;raf=0;last=0;paint();el.classList.remove("land");void el.offsetWidth;el.classList.add("land");return}paint();raf=requestAnimationFrame(step)}
+  function set(k,vel,quiet){i=k;[tx,tw]=geo(k);mark();if(vel!==undefined)vx=vel;if(reduce||quiet){x=tx;w=tw;vx=0;paint()}else if(!raf)raf=requestAnimationFrame(step);if(!quiet)onChange(bs[k].dataset.v)}
+  const near=cx=>{let best=0,bd=1e9;bs.forEach((b,k)=>{const d=Math.abs(b.offsetLeft+b.offsetWidth/2-cx);if(d<bd){bd=d;best=k}});return best};
+  el.addEventListener("pointerdown",e=>{const r=el.getBoundingClientRect(),px=e.clientX-r.left;drag={id:e.pointerId,x0:e.clientX,off:(px>=x&&px<=x+w)?px-x:w/2,moved:false,hist:[[e.timeStamp,e.clientX]]};el.setPointerCapture(e.pointerId)});
+  el.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==drag.id)return;if(!drag.moved&&Math.abs(e.clientX-drag.x0)<6)return;drag.moved=true;if(raf){cancelAnimationFrame(raf);raf=0;last=0}
+    const r=el.getBoundingClientRect();x=Math.min(el.clientWidth-w-4,Math.max(4,e.clientX-r.left-drag.off));vx=0;drag.hist.push([e.timeStamp,e.clientX]);if(drag.hist.length>6)drag.hist.shift();paint()});
+  const up=e=>{if(!drag||e.pointerId!==drag.id)return;const d=drag;drag=null;const r=el.getBoundingClientRect();
+    if(!d.moved){set(near(e.clientX-r.left));return}
+    const h=d.hist,v=h.length>1&&h[h.length-1][0]>h[0][0]?(h[h.length-1][1]-h[0][1])/((h[h.length-1][0]-h[0][0])/1000):0;
+    const proj=x+w/2+Math.max(-160,Math.min(160,(v/1000)*.99/(1-.99)));set(near(proj),v)};
+  el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up);
+  el.addEventListener("keydown",e=>{if(e.key==="ArrowRight")set(Math.min(bs.length-1,i+1));if(e.key==="ArrowLeft")set(Math.max(0,i-1))});
+  const fit=()=>set(i,0,true);addEventListener("resize",fit);(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);fit();return{fit}}
+const T1=tabs($("#segTabs"),"all",v=>setMode(v));
+const T2=tabs($("#calTabs"),plat,v=>{plat=v;render()});
 document.querySelectorAll("#opts input").forEach(c=>c.addEventListener("change",e=>{e.target.checked?sel.add(e.target.dataset.k):sel.delete(e.target.dataset.k);render()}));
-const btns=$("#btns");if(plat==="google")btns.prepend($("#btnGoogle"));else if(plat==="outlook")btns.prepend($("#btnOutlook"));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const done=()=>{const T=$("#toast");T.classList.add("show");setTimeout(()=>T.classList.remove("show"),1400)};
   (navigator.clipboard?navigator.clipboard.writeText(b.dataset.copy):Promise.reject()).then(done,()=>{const r=document.createRange();r.selectNodeContents(b.previousElementSibling);const S=getSelection();S.removeAllRanges();S.addRange(r)})});
 render();
@@ -391,11 +425,11 @@ function apply(){const p=Math.min(1.2,Math.max(-.2,y));const k=Math.max(0,p);/* 
 function step(t){const dt=Math.min(.032,(t-(last||t))/1000);last=t;const k=190,c=2*Math.sqrt(k);/* damping ratio 1.0, response ≈0.35 s */
   const acc=-k*(y-target)-c*v;v+=acc*dt;y+=v*dt;if(Math.abs(y-target)<.001&&Math.abs(v)<.01){y=target;v=0;raf=0;last=0;apply();if(target===1)sheet.setAttribute("aria-hidden","true");return}apply();raf=requestAnimationFrame(step)}
 function go(t,vel){target=t;if(vel!==undefined)v=vel;if(t===0){sheet.setAttribute("aria-hidden","false")}scrim.classList.toggle("on",t===0);if(reduce){y=t;v=0;apply();return}if(!raf)raf=requestAnimationFrame(step)}
-const open=()=>{origin();go(0);$("#btnApple").focus({preventScroll:true})},close=()=>go(1);
+const open=()=>{T1.fit();T2.fit();origin();go(0);$("#btnAdd").focus({preventScroll:true})},close=()=>go(1);
 $("#openSheet").addEventListener("click",open);$("#closeSheet").addEventListener("click",close);scrim.addEventListener("click",close);
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&target===0)close()});
 /* drag: grab anywhere on the sheet that is not a control; respect the grab offset; rubber-band above the top */
-let drag=null;sheet.addEventListener("pointerdown",e=>{if(e.target.closest("a,button,input,label,summary,code"))return;drag={id:e.pointerId,y0:e.clientY,s0:y,hist:[[e.timeStamp,e.clientY]]};sheet.setPointerCapture(e.pointerId);if(raf){cancelAnimationFrame(raf);raf=0;last=0}});
+let drag=null;sheet.addEventListener("pointerdown",e=>{if(e.target.closest("a,button,input,label,summary,code,.tabs"))return;drag={id:e.pointerId,y0:e.clientY,s0:y,hist:[[e.timeStamp,e.clientY]]};sheet.setPointerCapture(e.pointerId);if(raf){cancelAnimationFrame(raf);raf=0;last=0}});
 sheet.addEventListener("pointermove",e=>{if(!drag||e.pointerId!==drag.id)return;const d=(e.clientY-drag.y0)/H();let ny=drag.s0+d;if(ny<0)ny=ny*.25/(1+Math.abs(ny));y=ny;v=0;drag.hist.push([e.timeStamp,e.clientY]);if(drag.hist.length>6)drag.hist.shift();apply()});
 const endDrag=e=>{if(!drag||e.pointerId!==drag.id)return;const h=drag.hist,[t0,p0]=h[0],[t1,p1]=h[h.length-1];const vel=t1>t0?((p1-p0)/((t1-t0)/1000))/H():0;/* share of height per second */
   const proj=y+(vel/1000)*0.998/(1-0.998)*1000/1000;drag=null;go(proj>.5||vel>1.8?1:0,vel)};
