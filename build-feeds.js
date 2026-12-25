@@ -50,6 +50,26 @@ const saintLines=(names,y)=>{if(y!==2026)return[];const out=[];names.forEach(n=>
   if(x.blurb)out.push(x.blurb);
   if(x.patron_of)out.push(who+" · patron of "+x.patron_of);
   if(x.prayer_url)out.push((x.prayer_title||"Prayer")+": "+x.prayer_url)});return out};
+/* What each dated grant asks beyond the usual conditions (Enchiridion Indulgentiarum, 4th ed. 1999, and the decrees cited in the Ordo). */
+const SPEC={
+ "Urbi et Orbi blessing":(r,dt,Y)=>{const easter=Y.E&&dt.getTime()===Y.E.getTime();return "It must be received as it is given: in St Peter's Square, or by following the live broadcast. A recording watched afterwards does not count. The Pope usually gives it at 12:00 noon in Rome ("+(easter?"CEST":"CET")+"), which is 6:00 am US Eastern ("+(easter?"EDT":"EST")+"); check the Vatican's schedule for the day."},
+ "Veni Creator (1 Jan)":()=>"The hymn must be said or sung publicly, in a church or with others; said alone it gains a partial indulgence.",
+ "Veni Creator (Pentecost)":()=>"The hymn must be said or sung publicly, in a church or with others; said alone it gains a partial indulgence.",
+ "Te Deum (31 Dec)":()=>"The hymn must be said or sung publicly, in a church or with others; said alone it gains a partial indulgence.",
+ "Christian Unity week closing":()=>"Both parts are needed: some of the week's services, and being present at its close.",
+ "En ego after Communion":()=>"Only on the Fridays of Lent, on a day you have received Communion, and before an image of Christ crucified; on other days the prayer gains a partial indulgence.",
+ "Tantum ergo at reposition":()=>"It is said or sung during the solemn reposition that follows the Mass of the Lord's Supper, so you must be at that rite.",
+ "Adoration of the Cross":()=>"It is gained by taking part in the adoration of the Cross within the Good Friday liturgy itself, in person.",
+ "Renew baptismal promises":()=>"The renewal must be made at the celebration of the Easter Vigil. The same grant applies on the anniversary of your own baptism.",
+ "Divine Mercy devotions":()=>"In a church or chapel, either take part in the devotions held in honour of Divine Mercy, or before the Blessed Sacrament say an Our Father, the Creed and a prayer to the merciful Jesus, such as \"Merciful Jesus, I trust in you\". The sick and others who cannot go may gain it before an image of the merciful Jesus, intending to meet the conditions as soon as they can.",
+ "Corpus Christi procession":()=>"You must take part in the procession itself, inside or outside a church. Where the feast is kept on the following Sunday, the procession and its indulgence are that day.",
+ "Act of Reparation":()=>"The act must be recited publicly on the feast of the Sacred Heart; said alone it gains a partial indulgence.",
+ "Act of Dedication to Christ the King":()=>"The act must be recited publicly on the feast of Christ the King; said alone it gains a partial indulgence. The grant names the feast, which the newer calendar keeps in November: ask your pastor which day applies where you worship.",
+ "Blessed object + profession of faith":()=>"The object (a crucifix, rosary, scapular or medal) must have been blessed by the Pope or a bishop, and you add a profession of faith in any approved form, such as the Apostles' Creed.",
+ "Portiuncula visit":()=>"Visit your parish church, the cathedral, a minor basilica or a Franciscan church and say there an Our Father and the Creed. The visit may be made from noon on 1 August to midnight on 2 August; the bishop may move the day to a nearby Sunday.",
+ "Cemetery visit for the dead":()=>"It can be gained once on each day from 1 to 8 November, and only for the souls in Purgatory, not for yourself.",
+ "Church visit for the dead":()=>"Say there an Our Father and the Creed. The visit may be made from noon on 1 November to midnight on 2 November; with the bishop's consent it may be kept on the Sunday before or after, or on All Saints. It is only for the souls in Purgatory."};
+const COND="Conditions for every plenary indulgence: be in the state of grace at least when the work is finished, and intend to gain it; be detached from all sin, even venial; go to sacramental Confession within about 20 days before or after; receive Holy Communion; and pray for the Pope's intentions (an Our Father and a Hail Mary suffice). Communion and the prayer are best on the same day as the work. Only one plenary indulgence can be gained in a day. One Confession serves for several; each needs its own Communion and prayer. If any condition is missing, the indulgence is partial. It may be kept for yourself or applied to the dead, not to another living person.";
 const feasts=[],fasts=[],holy=[],ind=[],all=[];
 years.forEach(y=>{
   const Y=E.buildYear(y);E.computeTransfers(Y,y,opts);
@@ -65,8 +85,8 @@ years.forEach(y=>{
     const dot=t=>/[.!?]$/.test(t.trim())?t.trim():t.trim()+".";
     /* the Pope's blessing Urbi et Orbi, given at Christmas and Easter, carries a plenary indulgence (Enchiridion Indulgentiarum 1999, grant 4) */
     if(((m===12&&d===25)||(Y.E&&dt.getTime()===Y.E.getTime()))&&!r.ind.some(x=>/Urbi et Orbi/.test(x[1])))r.ind.unshift(["plen","Receive devoutly the Pope's blessing Urbi et Orbi, in person or by live radio, television or internet.","Ench. Ind. 1999, conc. 4","Urbi et Orbi blessing"]);
-    /* one bullet, first in the list: the indulgences proper to this day */
-    const indS=r.ind.length?["Plenary indulgence today: "+r.ind.map(x=>dot(x[1])).join(" Also: ")+" Usual conditions: Confession, Communion, prayer for the Pope, no attachment to sin."]:[];
+    /* first in the list: each indulgence proper to this day with what that grant itself requires, then the conditions common to all */
+    const indS=r.ind.length?r.ind.map(x=>"Plenary indulgence today: "+dot(x[1])+(SPEC[x[3]]?" "+SPEC[x[3]](r,dt,Y):"")).concat([COND]):[];
     const link="https://orante.net/o/?"+r.iso,pray="Mass and private devotions: "+link;
     const local="For local norms, dispensations, and transfers, ask your pastor or local ordinary.";
     /* one event per day: [dot] season: class (newer name). what binds. / bullets / one link */
@@ -92,7 +112,7 @@ years.forEach(y=>{
     feasts.push(fe);all.push(fe);
     if(fastS){const ev={uid:"fast-"+r.iso+"@orante",dt,summary:"🍞 "+fastS+", "+why,desc:E.FASTLAW[r.fast]+"\n1917 Code: fast ages 21–59, one full meal and two small collations; abstinence from age 7, no flesh meat.\n"+local+"\n"+pray,cat:"Orante/Fasts",alarms:[["Tomorrow: "+fastS+" ("+why+")","-PT6H"]]};fasts.push(ev)}
     if(hdo){const ev={uid:"hdo-"+r.iso+"@orante",dt,summary:"✝ Holy day: "+title.split(" (")[0]+(r.usHDO?"":" (not binding in US)"),desc:hdo+" Mass obligatory; rest from servile work.\n"+local+"\n"+pray,cat:"Orante/HolyDays",alarms:[["Tomorrow is a holy day of obligation: "+title.split(" (")[0],"-PT6H"],["Today is a holy day of obligation: "+title.split(" (")[0],"PT6H"]]};holy.push(ev)}
-    r.ind.forEach((x,i)=>{const ev={uid:"ind-"+r.iso+"-"+i+"@orante",dt,summary:"☩ Plenary: "+(x[3]||x[1]),desc:x[1]+"\nUsual conditions: Confession, Communion, prayer for the Pope, no attachment to sin. Ref: "+x[2]+"\n"+local+"\n"+pray,cat:"Orante/Indulgences"};ind.push(ev)});
+    r.ind.forEach((x,i)=>{const ev={uid:"ind-"+r.iso+"-"+i+"@orante",dt,summary:"☩ Plenary: "+(x[3]||x[1]),desc:["\u2022 "+dot(x[1])+(SPEC[x[3]]?" "+SPEC[x[3]](r,dt,Y):""),"\u2022 "+COND,"\u2022 Source: "+x[2]+".","\u2022 "+local,"\u2022 "+pray].join("\n"),cat:"Orante/Indulgences"};ind.push(ev)});
   }
 });
 fs.mkdirSync(out,{recursive:true});
