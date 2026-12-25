@@ -34,7 +34,7 @@ function cal(name,desc,color,events){
   return L.map(fold).join("\r\n")+"\r\n";
 }
 
-/* saints.json: patronage + one prayer/litany link per celebration (2026 only, per request) */
+/* saints.json: a sentence, patronage and a prayer link per celebration, keyed by name, so it serves every year */
 let SAINTS={};try{JSON.parse(fs.readFileSync(path.join(__dirname,"saints.json"),"utf8")).forEach(x=>{SAINTS[x.key]=x})}catch(e){}
 /* Divinum Officium: Mass propers and the Hours for the day, 1960 rubrics, Latin with English */
 const DO="https://www.divinumofficium.com/cgi-bin/",DOV="&version=Rubrics%201960%20-%202020%20USA&lang2=English";
@@ -75,7 +75,7 @@ years.forEach(y=>{
     const marks=[r.ember?"Ember day":null,r.rogation?(r.markers.join("; ")||"Rogation day"):null,r.vigil?"Vigil":null,r.octave?"Within the Octave of "+r.octave:null].filter(Boolean).map(dot).join(" ");
     const nv=NOVUS[r.iso],nvFast=nv&&nv.fast&&!(/^Friday penance/.test(nv.fast)&&String(nv.rank).toLowerCase()==="solemnity")?nv.fast:null;
     const novus=nv?"Novus Ordo (USCCB): "+nv.name+", "+nv.rank+(nv.color?", "+nv.color:"")+"."+(nv.hdo?" Holy day of obligation (USA).":"")+(nv.note?" "+dot(nv.note):"")+(nvFast?" "+dot(nvFast):""):null;
-    const patron=[r.cel.name,...r.comms].map(n=>{const x=SAINTS[n];return x&&x.patron_of?n.replace(/,.*$/,"")+": patron of "+x.patron_of+".":null}).filter(Boolean).join(" ");
+    const patron=[r.cel.name,...r.comms].map(n=>{const x=SAINTS[n];return x&&x.patron_of?(/^[A-Z][^:;]{0,40}: /.test(x.patron_of)?"Patronage: "+dot(x.patron_of):n.replace(/,.*$/,"")+": patron of "+dot(x.patron_of)):null}).filter(Boolean).join(" ");
     const pts=[sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,marks||null,...r.notes.map(dot),mass,novus,patron||null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean);
     const desc=[head,...pts.map(t=>"\u2022 "+t),"\u2022 "+pray].join("\n");
     const h=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");

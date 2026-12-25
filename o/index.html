@@ -56,13 +56,13 @@ const dd=String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0")+"-"+y;
 const DO="https://www.divinumofficium.com/cgi-bin/",V="&version=Rubrics%201960%20-%202020%20USA&lang2=English";
 document.getElementById("m").href=DO+"missa/missa.pl?date="+dd+"&date1="+dd+"&command=prayMissa&version=Rubrics%201960%20-%201960&lang2=English";
 const HOURS=[
-["Matutinum","Matutinus (Matins)","Midnight to 3am","of the morning","Looking forward to Christ's return and the light defeating the dark once and for all."],
+["Matutinum","Matutinum (Matins)","Midnight to 3am","of the morning","Looking forward to Christ's return and the light defeating the dark once and for all."],
 ["Laudes","Laudes (Lauds)","3am to dawn","praises","Celebrating the sunrise and the Resurrection; offering the new day to God."],
 ["Prima","Prima (Prime)","About 6am","first hour","Consecrating the start of daily work and asking for guidance. Suppressed after Vatican II in 1963, though kept in some monasteries and in the Office prayed here."],
 ["Tertia","Tertia (Terce)","About 9am","third hour","Remembering the descent of the Holy Spirit at Pentecost; praying for strength in the morning's work."],
 ["Sexta","Sexta (Sext)","About noon","sixth hour","Remembering Christ's crucifixion at noon; pausing at the height of the day's heat and busyness."],
 ["Nona","Nona (None)","About 3pm","ninth hour","Remembering Christ's death on the cross; praying for perseverance as the workday winds down."],
-["Vesperae","Vespera (Vespers)","Sunset","evening","Giving thanks for the day's blessings; lighting the evening lamps."],
+["Vesperae","Vesperae (Vespers)","Sunset","evening","Giving thanks for the day's blessings; lighting the evening lamps."],
 ["Completorium","Completorium (Compline)","Bedtime, about 9pm","completion","Final examination of conscience, seeking forgiveness, and praying for peaceful sleep and protection through the night."]];
 document.getElementById("h").innerHTML=HOURS.map(h=>'<a class="lg hr" href="'+DO+"horas/Pofficium.pl?date1="+dd+"&command=pray"+h[0]+V+'"><b>'+h[1]+'</b><time>'+h[2]+'</time><i>\u201C'+h[3]+'\u201D</i><span>'+h[4]+'</span></a>').join("");
 document.getElementById("app").href="/app/#"+y+"-"+String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0");
