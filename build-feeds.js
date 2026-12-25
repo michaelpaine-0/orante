@@ -64,7 +64,7 @@ years.forEach(y=>{
     const hdo=r.univHDO&&!r.isSunday?(r.usHDO?"Holy day of obligation.":"Holy day on the universal list; not binding in the United States."):null;
     const dot=t=>/[.!?]$/.test(t.trim())?t.trim():t.trim()+".";
     const indS=r.ind.map(x=>"Plenary indulgence: "+dot(x[1])).concat(r.ind.length?["Usual conditions: Confession, Communion, prayer for the Pope, no attachment to sin."]:[]);
-    const link="https://orante.net/o/?"+r.iso,pray="Pray the day here: "+link;
+    const link="https://orante.net/o/?"+r.iso,pray="Private devotions: "+link;
     const local="For local norms, dispensations, and transfers, ask your pastor or local ordinary.";
     /* one event per day: [dot] what binds: season, class. / one paragraph / one link */
     const binds=[hdo?(r.usHDO?"Holy Day of Obligation":"Holy Day on the universal list, not binding in the United States"):null,fastS?fastS.replace(/ abs/," Abs"):null].filter(Boolean).join(", ");
@@ -72,7 +72,7 @@ years.forEach(y=>{
     const para=[sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean).join(" ");
     const desc=[head,para,pray].filter(Boolean).join("\n");
     const h=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
-    const html="<html><body><p>"+h(head)+"</p>"+(para?"<p>"+h(para)+"</p>":"")+'<p><a href="'+link+'">Pray the day here.</a></p></body></html>';
+    const html="<html><body><p>"+h(head)+"</p>"+(para?"<p>"+h(para)+"</p>":"")+'<p><a href="'+link+'">Private devotions</a></p></body></html>';
     const title=r.cel.name;
     const fe={uid:"feast-"+r.iso+"@orante",dt,summary:sw+" "+title,desc,html,url:link,cat:"Orante/Feasts",
       alarms:[["Today: "+title+(fastS?". "+fastS:"")+(hdo?". Holy day of obligation":""),"PT6H"]].concat((r.cel.cls===1&&!r.isSunday)||r.fast||hdo?[["Tomorrow: "+title+(fastS?", "+fastS.toLowerCase():"")+(hdo?", holy day of obligation":""),"-PT6H"]]:[])};

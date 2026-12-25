@@ -11,14 +11,14 @@ REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
 UID:ind-2026-01-01-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:☩ Plenary: Veni Creator (1 Jan)
 DESCRIPTION:Veni Creator sung or recited publicly on 1 January.\nUsual cond
  itions: Confession\, Communion\, prayer for the Pope\, no attachment to si
  n. Ref: Grant 26 §1 1°\nFor local norms\, dispensations\, and transfers\
- , ask your pastor or local ordinary.\nPray the day here: https://orante.ne
+ , ask your pastor or local ordinary.\nPrivate devotions: https://orante.ne
  t/o/?2026-01-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -26,7 +26,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-01-25-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260125
 DTEND;VALUE=DATE:20260126
 SUMMARY:☩ Plenary: Christian Unity week closing
@@ -34,14 +34,14 @@ DESCRIPTION:Take part in some of the Week of Prayer for Christian Unity (18
  –25 Jan) and attend its closing.\nUsual conditions: Confession\, Communi
  on\, prayer for the Pope\, no attachment to sin. Ref: Grant 11 §1\nFor lo
  cal norms\, dispensations\, and transfers\, ask your pastor or local ordin
- ary.\nPray the day here: https://orante.net/o/?2026-01-25
+ ary.\nPrivate devotions: https://orante.net/o/?2026-01-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-02-20-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:☩ Plenary: En ego after Communion
@@ -49,7 +49,7 @@ DESCRIPTION:After Communion\, recite En ego\, O bone et dulcissime Iesu bef
  ore an image of Christ crucified.\nUsual conditions: Confession\, Communio
  n\, prayer for the Pope\, no attachment to sin. Ref: Grant 8 §1 2° (part
  ial on other days)\nFor local norms\, dispensations\, and transfers\, ask 
- your pastor or local ordinary.\nPray the day here: https://orante.net/o/?2
+ your pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?2
  026-02-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -57,7 +57,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-02-27-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:☩ Plenary: En ego after Communion
@@ -65,7 +65,7 @@ DESCRIPTION:After Communion\, recite En ego\, O bone et dulcissime Iesu bef
  ore an image of Christ crucified.\nUsual conditions: Confession\, Communio
  n\, prayer for the Pope\, no attachment to sin. Ref: Grant 8 §1 2° (part
  ial on other days)\nFor local norms\, dispensations\, and transfers\, ask 
- your pastor or local ordinary.\nPray the day here: https://orante.net/o/?2
+ your pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?2
  026-02-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -73,7 +73,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-03-06-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:☩ Plenary: En ego after Communion
@@ -81,7 +81,7 @@ DESCRIPTION:After Communion\, recite En ego\, O bone et dulcissime Iesu bef
  ore an image of Christ crucified.\nUsual conditions: Confession\, Communio
  n\, prayer for the Pope\, no attachment to sin. Ref: Grant 8 §1 2° (part
  ial on other days)\nFor local norms\, dispensations\, and transfers\, ask 
- your pastor or local ordinary.\nPray the day here: https://orante.net/o/?2
+ your pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?2
  026-03-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -89,7 +89,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-03-13-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:☩ Plenary: En ego after Communion
@@ -97,7 +97,7 @@ DESCRIPTION:After Communion\, recite En ego\, O bone et dulcissime Iesu bef
  ore an image of Christ crucified.\nUsual conditions: Confession\, Communio
  n\, prayer for the Pope\, no attachment to sin. Ref: Grant 8 §1 2° (part
  ial on other days)\nFor local norms\, dispensations\, and transfers\, ask 
- your pastor or local ordinary.\nPray the day here: https://orante.net/o/?2
+ your pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?2
  026-03-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -105,7 +105,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-03-20-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:☩ Plenary: En ego after Communion
@@ -113,7 +113,7 @@ DESCRIPTION:After Communion\, recite En ego\, O bone et dulcissime Iesu bef
  ore an image of Christ crucified.\nUsual conditions: Confession\, Communio
  n\, prayer for the Pope\, no attachment to sin. Ref: Grant 8 §1 2° (part
  ial on other days)\nFor local norms\, dispensations\, and transfers\, ask 
- your pastor or local ordinary.\nPray the day here: https://orante.net/o/?2
+ your pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?2
  026-03-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -121,7 +121,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-03-27-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
 SUMMARY:☩ Plenary: En ego after Communion
@@ -129,7 +129,7 @@ DESCRIPTION:After Communion\, recite En ego\, O bone et dulcissime Iesu bef
  ore an image of Christ crucified.\nUsual conditions: Confession\, Communio
  n\, prayer for the Pope\, no attachment to sin. Ref: Grant 8 §1 2° (part
  ial on other days)\nFor local norms\, dispensations\, and transfers\, ask 
- your pastor or local ordinary.\nPray the day here: https://orante.net/o/?2
+ your pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?2
  026-03-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -137,29 +137,29 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-02-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
 SUMMARY:☩ Plenary: Tantum ergo at reposition
 DESCRIPTION:Tantum ergo sung or recited at the solemn reposition of the Ble
  ssed Sacrament.\nUsual conditions: Confession\, Communion\, prayer for the
   Pope\, no attachment to sin. Ref: Grant 7 §1 1°\nFor local norms\, disp
- ensations\, and transfers\, ask your pastor or local ordinary.\nPray the d
- ay here: https://orante.net/o/?2026-04-02
+ ensations\, and transfers\, ask your pastor or local ordinary.\nPrivate de
+ votions: https://orante.net/o/?2026-04-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-03-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:☩ Plenary: Adoration of the Cross
 DESCRIPTION:Adore the Cross in the solemn liturgical action.\nUsual conditi
  ons: Confession\, Communion\, prayer for the Pope\, no attachment to sin. 
  Ref: Grant 13 §1\nFor local norms\, dispensations\, and transfers\, ask y
- our pastor or local ordinary.\nPray the day here: https://orante.net/o/?20
+ our pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?20
  26-04-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -167,14 +167,14 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-04-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:☩ Plenary: Renew baptismal promises
 DESCRIPTION:Renew baptismal promises in the Easter Vigil (any approved form
  ula).\nUsual conditions: Confession\, Communion\, prayer for the Pope\, no
   attachment to sin. Ref: Grant 28 §1\nFor local norms\, dispensations\, a
- nd transfers\, ask your pastor or local ordinary.\nPray the day here: http
+ nd transfers\, ask your pastor or local ordinary.\nPrivate devotions: http
  s://orante.net/o/?2026-04-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -182,7 +182,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-04-12-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:☩ Plenary: Divine Mercy devotions
@@ -190,7 +190,7 @@ DESCRIPTION:Divine Mercy devotions in any church or oratory (Pater\, Credo\
  , invocation to the merciful Jesus).\nUsual conditions: Confession\, Commu
  nion\, prayer for the Pope\, no attachment to sin. Ref: Apostolic Penitent
  iary\, 29 Jun 2002\nFor local norms\, dispensations\, and transfers\, ask 
- your pastor or local ordinary.\nPray the day here: https://orante.net/o/?2
+ your pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?2
  026-04-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -198,14 +198,14 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-05-24-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:☩ Plenary: Veni Creator (Pentecost)
 DESCRIPTION:Veni Creator sung or recited publicly on Pentecost.\nUsual cond
  itions: Confession\, Communion\, prayer for the Pope\, no attachment to si
  n. Ref: Grant 26 §1 1°\nFor local norms\, dispensations\, and transfers\
- , ask your pastor or local ordinary.\nPray the day here: https://orante.ne
+ , ask your pastor or local ordinary.\nPrivate devotions: https://orante.ne
  t/o/?2026-05-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -213,14 +213,14 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-06-04-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:☩ Plenary: Corpus Christi procession
 DESCRIPTION:Take part devoutly in the Eucharistic procession.\nUsual condit
  ions: Confession\, Communion\, prayer for the Pope\, no attachment to sin.
   Ref: Grant 7 §1 3°\nFor local norms\, dispensations\, and transfers\, a
- sk your pastor or local ordinary.\nPray the day here: https://orante.net/o
+ sk your pastor or local ordinary.\nPrivate devotions: https://orante.net/o
  /?2026-06-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -228,14 +228,14 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-06-12-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:☩ Plenary: Act of Reparation
 DESCRIPTION:Act of Reparation (Iesu dulcissime) recited publicly.\nUsual co
  nditions: Confession\, Communion\, prayer for the Pope\, no attachment to 
  sin. Ref: Grant 3\nFor local norms\, dispensations\, and transfers\, ask y
- our pastor or local ordinary.\nPray the day here: https://orante.net/o/?20
+ our pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?20
  26-06-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -243,7 +243,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-06-29-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:☩ Plenary: Blessed object + profession of faith
@@ -251,29 +251,29 @@ DESCRIPTION:Devoutly use an object of piety blessed by the Pope or a bishop
  \, adding an approved profession of faith.\nUsual conditions: Confession\,
   Communion\, prayer for the Pope\, no attachment to sin. Ref: Grant 14 §1
  \nFor local norms\, dispensations\, and transfers\, ask your pastor or loc
- al ordinary.\nPray the day here: https://orante.net/o/?2026-06-29
+ al ordinary.\nPrivate devotions: https://orante.net/o/?2026-06-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-08-02-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:☩ Plenary: Portiuncula visit
 DESCRIPTION:Portiuncula: visit the parish church (or a Franciscan church)\;
   Pater & Credo.\nUsual conditions: Confession\, Communion\, prayer for the
   Pope\, no attachment to sin. Ref: Grant 33 §1 2°\nFor local norms\, dis
- pensations\, and transfers\, ask your pastor or local ordinary.\nPray the 
- day here: https://orante.net/o/?2026-08-02
+ pensations\, and transfers\, ask your pastor or local ordinary.\nPrivate d
+ evotions: https://orante.net/o/?2026-08-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-10-25-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:☩ Plenary: Act of Dedication to Christ the King
@@ -281,14 +281,14 @@ DESCRIPTION:Act of Dedication of the Human Race to Christ the King (Iesu du
  lcissime Redemptor) recited publicly.\nUsual conditions: Confession\, Comm
  union\, prayer for the Pope\, no attachment to sin. Ref: Grant 2\nFor loca
  l norms\, dispensations\, and transfers\, ask your pastor or local ordinar
- y.\nPray the day here: https://orante.net/o/?2026-10-25
+ y.\nPrivate devotions: https://orante.net/o/?2026-10-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-01-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:☩ Plenary: Cemetery visit for the dead
@@ -296,7 +296,7 @@ DESCRIPTION:Visit a cemetery and pray\, even only mentally\, for the dead (
  1–8 Nov). Applicable only to the souls in Purgatory.\nUsual conditions: 
  Confession\, Communion\, prayer for the Pope\, no attachment to sin. Ref: 
  Grant 29 §1 1°\nFor local norms\, dispensations\, and transfers\, ask yo
- ur pastor or local ordinary.\nPray the day here: https://orante.net/o/?202
+ ur pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?202
  6-11-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -304,7 +304,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-02-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:☩ Plenary: Cemetery visit for the dead
@@ -312,7 +312,7 @@ DESCRIPTION:Visit a cemetery and pray\, even only mentally\, for the dead (
  1–8 Nov). Applicable only to the souls in Purgatory.\nUsual conditions: 
  Confession\, Communion\, prayer for the Pope\, no attachment to sin. Ref: 
  Grant 29 §1 1°\nFor local norms\, dispensations\, and transfers\, ask yo
- ur pastor or local ordinary.\nPray the day here: https://orante.net/o/?202
+ ur pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?202
  6-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -320,7 +320,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-02-1@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:☩ Plenary: Church visit for the dead
@@ -328,14 +328,14 @@ DESCRIPTION:Visit a church or oratory\; Pater & Credo. Applicable only to t
  he souls in Purgatory.\nUsual conditions: Confession\, Communion\, prayer 
  for the Pope\, no attachment to sin. Ref: Grant 29 §1 2°\nFor local norm
  s\, dispensations\, and transfers\, ask your pastor or local ordinary.\nPr
- ay the day here: https://orante.net/o/?2026-11-02
+ ivate devotions: https://orante.net/o/?2026-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-03-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:☩ Plenary: Cemetery visit for the dead
@@ -343,7 +343,7 @@ DESCRIPTION:Visit a cemetery and pray\, even only mentally\, for the dead (
  1–8 Nov). Applicable only to the souls in Purgatory.\nUsual conditions: 
  Confession\, Communion\, prayer for the Pope\, no attachment to sin. Ref: 
  Grant 29 §1 1°\nFor local norms\, dispensations\, and transfers\, ask yo
- ur pastor or local ordinary.\nPray the day here: https://orante.net/o/?202
+ ur pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?202
  6-11-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -351,7 +351,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-04-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:☩ Plenary: Cemetery visit for the dead
@@ -359,7 +359,7 @@ DESCRIPTION:Visit a cemetery and pray\, even only mentally\, for the dead (
  1–8 Nov). Applicable only to the souls in Purgatory.\nUsual conditions: 
  Confession\, Communion\, prayer for the Pope\, no attachment to sin. Ref: 
  Grant 29 §1 1°\nFor local norms\, dispensations\, and transfers\, ask yo
- ur pastor or local ordinary.\nPray the day here: https://orante.net/o/?202
+ ur pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?202
  6-11-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -367,7 +367,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-05-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:☩ Plenary: Cemetery visit for the dead
@@ -375,7 +375,7 @@ DESCRIPTION:Visit a cemetery and pray\, even only mentally\, for the dead (
  1–8 Nov). Applicable only to the souls in Purgatory.\nUsual conditions: 
  Confession\, Communion\, prayer for the Pope\, no attachment to sin. Ref: 
  Grant 29 §1 1°\nFor local norms\, dispensations\, and transfers\, ask yo
- ur pastor or local ordinary.\nPray the day here: https://orante.net/o/?202
+ ur pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?202
  6-11-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -383,7 +383,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-06-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:☩ Plenary: Cemetery visit for the dead
@@ -391,7 +391,7 @@ DESCRIPTION:Visit a cemetery and pray\, even only mentally\, for the dead (
  1–8 Nov). Applicable only to the souls in Purgatory.\nUsual conditions: 
  Confession\, Communion\, prayer for the Pope\, no attachment to sin. Ref: 
  Grant 29 §1 1°\nFor local norms\, dispensations\, and transfers\, ask yo
- ur pastor or local ordinary.\nPray the day here: https://orante.net/o/?202
+ ur pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?202
  6-11-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -399,7 +399,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-07-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:☩ Plenary: Cemetery visit for the dead
@@ -407,7 +407,7 @@ DESCRIPTION:Visit a cemetery and pray\, even only mentally\, for the dead (
  1–8 Nov). Applicable only to the souls in Purgatory.\nUsual conditions: 
  Confession\, Communion\, prayer for the Pope\, no attachment to sin. Ref: 
  Grant 29 §1 1°\nFor local norms\, dispensations\, and transfers\, ask yo
- ur pastor or local ordinary.\nPray the day here: https://orante.net/o/?202
+ ur pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?202
  6-11-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -415,7 +415,7 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-11-08-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:☩ Plenary: Cemetery visit for the dead
@@ -423,7 +423,7 @@ DESCRIPTION:Visit a cemetery and pray\, even only mentally\, for the dead (
  1–8 Nov). Applicable only to the souls in Purgatory.\nUsual conditions: 
  Confession\, Communion\, prayer for the Pope\, no attachment to sin. Ref: 
  Grant 29 §1 1°\nFor local norms\, dispensations\, and transfers\, ask yo
- ur pastor or local ordinary.\nPray the day here: https://orante.net/o/?202
+ ur pastor or local ordinary.\nPrivate devotions: https://orante.net/o/?202
  6-11-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
@@ -431,14 +431,14 @@ CATEGORIES:Orante/Indulgences
 END:VEVENT
 BEGIN:VEVENT
 UID:ind-2026-12-31-0@orante
-DTSTAMP:20261225T191350Z
+DTSTAMP:20261225T192237Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:☩ Plenary: Te Deum (31 Dec)
 DESCRIPTION:Te Deum sung or recited publicly in thanksgiving.\nUsual condit
  ions: Confession\, Communion\, prayer for the Pope\, no attachment to sin.
   Ref: Grant 26 §1 2°\nFor local norms\, dispensations\, and transfers\, 
- ask your pastor or local ordinary.\nPray the day here: https://orante.net/
+ ask your pastor or local ordinary.\nPrivate devotions: https://orante.net/
  o/?2026-12-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
