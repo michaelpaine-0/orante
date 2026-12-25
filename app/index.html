@@ -930,8 +930,9 @@ document.addEventListener("click",e=>{
   const c=e.target.closest("[data-d]");if(c){state.sel=c.dataset.d;const dt=new Date(state.sel+"T12:00:00");state.month=dt.getMonth();render();if(window.innerWidth<=960)$("#detail").scrollIntoView({behavior:"smooth",block:"start"});return}
   const v=e.target.closest("[data-view]");if(v){state.view=v.dataset.view;render();return}
 });
-$("#prev").onclick=()=>{state.month--;if(state.month<0){state.month=11}render()};
-$("#next").onclick=()=>{state.month++;if(state.month>11){state.month=0}render()};
+/* months run on across the years the Ordo covers, and stop at either end */
+$("#prev").onclick=()=>{if(state.month>0)state.month--;else if(state.year>2026){state.year--;state.month=11;rebuild()}render()};
+$("#next").onclick=()=>{if(state.month<11)state.month++;else if(state.year<2030){state.year++;state.month=0;rebuild()}render()};
 $("#todayBtn").onclick=()=>{if(today.getFullYear()!==state.year){state.year=Math.min(2030,Math.max(2026,today.getFullYear()));rebuild()}state.month=today.getMonth();state.sel=iso(today);state.view="month";render()};
 $("#year").onchange=e=>{state.year=+e.target.value;rebuild();state.sel=iso(D(state.year,state.month+1,1));render()};
 $("#q").oninput=()=>render();

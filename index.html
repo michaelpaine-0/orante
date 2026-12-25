@@ -261,6 +261,12 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 /* ---- the pill stays glass on paper: ink lettering, a darker hairline ---- */
 .ctabar.on-paper .cta.glass{background:rgba(255,255,255,.02);color:var(--ink);text-shadow:none;backdrop-filter:url(#lensCta);-webkit-backdrop-filter:blur(2px);box-shadow:0 10px 28px rgba(60,40,20,.16)}
 .ctabar.on-paper .cta.glass::after{display:block;background:linear-gradient(135deg,rgba(255,255,255,.95) 0,rgba(30,26,23,.14) 30%,rgba(30,26,23,.08) 62%,rgba(30,26,23,.30) 100%)}
+/* the Ordo, third section: the nave stays behind while the calendar scrolls over it, so its glass has something to bend */
+.ordo{position:relative;background:#14110e;color:#fff}
+.ordo-bg{position:sticky;top:0;height:100lvh;margin-bottom:-100lvh;background:#14110e url(/plates/master.webp) 50% 66%/cover no-repeat}
+.ordo-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(12,9,6,.72),rgba(12,9,6,.5) 45%,rgba(12,9,6,.7))}
+#ordoHost{position:relative;min-height:100svh}
+.ordo-wait{margin:0;padding:120px 24px;text-align:center;color:rgba(255,255,255,.75)}.ordo-wait a{color:inherit}
 </style>
 </head>
 <body>
@@ -274,7 +280,7 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lensCta" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feImage id="lensCtaMap" x="0" y="0" width="1" height="1" result="m" preserveAspectRatio="none"/><feDisplacementMap id="lensCtaDisp" in="SourceGraphic" in2="m" scale="60" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <header class="top" id="top">
   <a class="wm" href="/">Orante</a>
-  <nav class="nav" aria-label="Site"><a href="/app/">Ordo</a><a href="/about/">About</a></nav>
+  <nav class="nav" aria-label="Site"><a href="#ordo">Ordo</a><a href="/about/">About</a></nav>
 </header>
 
 <!-- The nave. Scroll pushes the camera down the aisle; the cursor finds the Crucified above the altar. -->
@@ -295,16 +301,22 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
   <div class="in">
     <h2 class="sr" id="todayH">Today in both calendars</h2><span class="sr" id="todayDate"></span>
     <div class="cols">
-      <a class="cal tile" id="cal62" href="/app/" aria-label="1962 Missal today, open the Ordo">
+      <a class="cal tile" id="cal62" href="#ordo" aria-label="1962 Missal today, open the Ordo">
         <div class="k"><b>1962 Missal</b><span>loading</span></div>
         <h3><span class="bar"></span><span>&nbsp;</span></h3>
       </a>
-      <a class="cal tile" id="calNO" href="/app/" aria-label="Novus Ordo today, open the Ordo">
+      <a class="cal tile" id="calNO" href="#ordo" aria-label="Novus Ordo today, open the Ordo">
         <div class="k"><b>Novus Ordo</b><span>USCCB</span></div>
         <h3><span class="bar"></span><span>&nbsp;</span></h3>
       </a>
     </div>
   </div>
+</section>
+
+<section class="ordo" id="ordo" aria-labelledby="ordoH">
+  <div class="ordo-bg" aria-hidden="true"></div>
+  <h2 class="sr" id="ordoH">The Ordo, day by day</h2>
+  <div id="ordoHost"><p class="ordo-wait">Loading the Ordo. <a href="/app/">Open it on its own page</a>.</p></div>
 </section>
 
 <section class="sec layers" aria-labelledby="layersH">
@@ -467,7 +479,7 @@ const endDrag=e=>{if(!drag||e.pointerId!==drag.id)return;const h=drag.hist,[t0,p
   const proj=y+(vel/1000)*0.998/(1-0.998)*1000/1000;drag=null;go(proj>.5||vel>1.8?1:0,vel)};
 sheet.addEventListener("pointerup",endDrag);sheet.addEventListener("pointercancel",endDrag);
 /* the bar's button: press feedback is on pointerdown via :active; the bar reads as paper once the nave has scrolled away */
-const firstSec=document.getElementById("today");addEventListener("scroll",()=>{bar.classList.toggle("on-paper",firstSec.getBoundingClientRect().top<innerHeight-70)},{passive:true});
+const firstSec=document.getElementById("today");addEventListener("scroll",()=>{const o=document.getElementById("ordo").getBoundingClientRect(),line=innerHeight-70;bar.classList.toggle("on-paper",firstSec.getBoundingClientRect().top<line&&!(o.top<line&&o.bottom>line))},{passive:true});
 apply();
 /* press feedback grows from the point touched */
 document.addEventListener("pointerdown",e=>{const b=e.target.closest(".cta,.btn,.pill,.seg button,summary,.more,.tile");if(!b)return;const r=b.getBoundingClientRect();b.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%"},{passive:true});
@@ -518,6 +530,70 @@ function build(){const w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight
     const i=(py*w+px)*4;d.data[i]=128-(dx/dd)*f*127;d.data[i+1]=128-(dy/dd)*f*127;d.data[i+2]=128;d.data[i+3]=255}
   x.putImageData(d,0,0);img.setAttribute("href",c.toDataURL());img.setAttribute("width",w);img.setAttribute("height",h);disp.setAttribute("scale",String(Math.round(bez*2.6)))}
 build();addEventListener("resize",build);(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(build)})();
+</script>
+<script>
+/* The Ordo lives at /app/. Here it is mounted inside this section, in its own shadow root so neither page's styles touch the other, then dressed in glass. */
+(()=>{const host=document.getElementById("ordoHost");if(!host||!host.attachShadow)return;let done=false;
+const GLASS=`
+:host{display:block;--bg:transparent;--panel:transparent;--fg:#f6f0e3;--muted:rgba(255,255,255,.72);--line:rgba(255,255,255,.13);--rule:rgba(255,255,255,.26);--accent:#e3d3f5;--accent-fg:#1a1322;--soft:rgba(255,255,255,.10);--today:#ecd08a;--fast:#f3a886;--ind:#96d6e6;--l-black:#000;color:var(--fg);font-family:var(--serif);font-size:16px;line-height:1.5;font-variant-numeric:oldstyle-nums;text-shadow:0 1px 8px rgba(0,0,0,.35);color-scheme:dark}
+*{box-sizing:border-box}
+.wrap{padding-block:104px 170px}.top h1,.wrap>nav{display:none}.top{border:0;justify-content:flex-end}
+/* glass panels: frosted so the text reads, bent at the rim, a hairline of caught light */
+.gl{position:relative;border:0!important;border-radius:24px;background:rgba(20,16,12,.22);-webkit-backdrop-filter:blur(12px) brightness(.8) saturate(1.3);backdrop-filter:blur(12px) brightness(.8) saturate(1.3);box-shadow:0 14px 40px rgba(0,0,0,.30)}
+.gl::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:3;background:linear-gradient(135deg,rgba(255,255,255,.7) 0,rgba(255,255,255,.10) 28%,rgba(255,255,255,.04) 62%,rgba(255,255,255,.45) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.grid.gl{overflow:hidden}.tablewrap.gl{padding:6px 10px}.key.gl{padding:24px}
+aside.detail.gl{padding:22px;top:84px;max-height:calc(100vh - 230px)}
+@media (max-width:960px){aside.detail.gl{padding:20px;max-height:none}}
+.dow{background:transparent}
+table.list th{background:rgba(20,16,12,.9);top:0}
+/* things you press: a spring on scale, a highlight under the pointer */
+.btn,.cell:not(.empty),select,.search{transform:scale(var(--s,1));-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.cell:not(.empty){background:transparent;overflow:hidden}
+.cell:not(.empty)::before,.btn::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:var(--glow,0);background:radial-gradient(160px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.20),rgba(255,255,255,.05) 50%,rgba(255,255,255,0) 72%)}
+.cell:hover{background:transparent}.cell.sel{background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8)}
+.btn{position:relative;padding:8px 15px;border-radius:999px;border:0;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22),0 6px 18px rgba(0,0,0,.2);color:var(--fg);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-family:var(--serif);font-size:16px;min-height:40px}
+.btn.on{background:#fff;color:#16120f;text-shadow:none;border:0}
+select,.search{border:0;border-radius:999px;padding:8px 15px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);color:var(--fg);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-family:var(--serif);font-size:16px;min-height:40px}
+.month-title{text-shadow:0 2px 14px rgba(0,0,0,.5)}
+@media (prefers-reduced-transparency:reduce){.gl{background:#1e1a17;backdrop-filter:none;-webkit-backdrop-filter:none}}
+`;
+function mount(html){const doc=new DOMParser().parseFromString(html,"text/html");
+  const css=[...doc.querySelectorAll("style")].map(x=>x.textContent).sort((a,b)=>b.length-a.length)[0].replace(/html,body\{[^}]*\}/g,"").replace(/body::before\{[^}]*\}/g,"").replace(/:root(:not\([^)]*\))?(\[[^\]]*\])?/g,":host").replace(/(^|\})\s*body\{/g,"$1:host{");
+  const code=[...doc.querySelectorAll("script")].map(x=>x.textContent).find(t=>t.includes("CALENDAR ENGINE"));const wrap=doc.querySelector(".wrap");if(!code||!wrap)throw new Error("ordo source");
+  const root=host.attachShadow({mode:"open"});
+  root.innerHTML='<svg id="defs" width="0" height="0" style="position:absolute" aria-hidden="true"></svg><style>'+css+'</style><style>'+GLASS+'</style><div class="wrap">'+wrap.innerHTML+'</div>';
+  ["#grid",".tablewrap","#key","#detail"].forEach(q=>{const el=root.querySelector(q);if(el)el.classList.add("gl")});
+  new Function("document",code)({querySelector:q=>root.querySelector(q),querySelectorAll:q=>root.querySelectorAll(q),addEventListener:(t,f,o)=>root.addEventListener(t,f,o)});
+  glass(root)}
+function glass(root){const defs=root.getElementById("defs"),NS="http://www.w3.org/2000/svg",reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const lens=CSS.supports("backdrop-filter","url(#a)")&&!/^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+  /* rim-only displacement map, drawn to each panel's own size, redrawn when the panel changes size */
+  function build(el,i){const w=Math.round(el.offsetWidth),h=Math.round(el.offsetHeight);if(!w||!h)return;const rad=Math.min(24,h/2,w/2),bez=20,c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d"),d=x.createImageData(w,h),hx=w/2-rad,hy=h/2-rad,a=d.data;
+    for(let k=0;k<a.length;k+=4){a[k]=128;a[k+1]=128;a[k+2]=128;a[k+3]=255}
+    const put=(px,py)=>{const ox=px+.5-w/2,oy=py+.5-h/2,qx=Math.abs(ox)-hx,qy=Math.abs(oy)-hy;let nx=0,ny=0,dist;if(qx>0&&qy>0){const l=Math.hypot(qx,qy)||1e-6;dist=l-rad;nx=qx/l*Math.sign(ox);ny=qy/l*Math.sign(oy)}else if(qx>qy){dist=qx-rad;nx=Math.sign(ox)}else{dist=qy-rad;ny=Math.sign(oy)}
+      const ins=-dist;if(ins>=0&&ins<bez){const t=1-ins/bez,f=t*t*t,k=(py*w+px)*4;a[k]=128-nx*f*127;a[k+1]=128-ny*f*127}};
+    for(let py=0;py<h;py++){if(py<bez+rad||py>=h-bez-rad){for(let px=0;px<w;px++)put(px,py)}else{for(let px=0;px<bez;px++){put(px,py);put(w-1-px,py)}}}
+    x.putImageData(d,0,0);const id="og"+i;let f=root.getElementById(id);
+    if(!f){f=document.createElementNS(NS,"filter");f.id=id;f.setAttribute("x","0");f.setAttribute("y","0");f.setAttribute("width","100%");f.setAttribute("height","100%");f.setAttribute("color-interpolation-filters","sRGB");f.innerHTML='<feImage result="m" preserveAspectRatio="none" x="0" y="0"/><feDisplacementMap in="SourceGraphic" in2="m" xChannelSelector="R" yChannelSelector="G" scale="52"/>';defs.appendChild(f)}
+    const im=f.firstChild;im.setAttribute("href",c.toDataURL());im.setAttribute("width",w);im.setAttribute("height",h);el.style.backdropFilter="url(#"+id+") blur(12px) brightness(.8) saturate(1.3)"}
+  if(lens&&window.ResizeObserver){const panels=[...root.querySelectorAll(".gl")],timers=new Map(),ro=new ResizeObserver(es=>es.forEach(e=>{const el=e.target,i=panels.indexOf(el);clearTimeout(timers.get(el));timers.set(el,setTimeout(()=>build(el,i),140))}));panels.forEach(p=>ro.observe(p))}
+  /* physics, delegated because the month redraws: one spring per pressed or hovered element, always from its live value */
+  const S=new WeakMap(),PRESS=".btn,.cell:not(.empty),tr[data-d]",pick=e=>e.target.closest&&e.target.closest(PRESS);
+  function spring(el){let o=S.get(el);if(o)return o;o={s:1,v:0,to:1,g:0,gto:0,raf:0,last:0,down:false,hover:false};S.set(el,o);
+    o.step=t=>{const dt=Math.min(.032,(t-o.last)/1000||.016);o.last=t;const k=o.down?520:300,z=o.down?1:.62,c=2*z*Math.sqrt(k);o.v+=(-k*(o.s-o.to)-c*o.v)*dt;o.s+=o.v*dt;o.g+=(o.gto-o.g)*Math.min(1,dt*12);
+      el.style.setProperty("--s",o.s.toFixed(4));el.style.setProperty("--glow",o.g.toFixed(3));
+      if(Math.abs(o.s-o.to)>.0004||Math.abs(o.v)>.002||Math.abs(o.g-o.gto)>.01)o.raf=requestAnimationFrame(o.step);else{o.raf=0;el.style.setProperty("--s",o.to);el.style.setProperty("--glow",o.gto)}};
+    o.go=()=>{const big=el.classList.contains("btn");o.to=reduce?1:o.down?(big?.94:.965):o.hover?(big?1.05:1.025):1;o.gto=o.hover||o.down?1:0;if(!o.raf){o.last=performance.now();o.raf=requestAnimationFrame(o.step)}};return o}
+  const at=(el,e)=>{const r=el.getBoundingClientRect();el.style.setProperty("--mx",(e.clientX-r.left)+"px");el.style.setProperty("--my",(e.clientY-r.top)+"px");return r};
+  root.addEventListener("pointerover",e=>{const el=pick(e);if(!el||e.pointerType!=="mouse")return;const o=spring(el);if(!o.hover){o.hover=true;at(el,e);o.go()}});
+  root.addEventListener("pointerout",e=>{const el=pick(e);if(!el||(e.relatedTarget&&el.contains(e.relatedTarget)))return;const o=spring(el);o.hover=false;o.down=false;o.go()});
+  root.addEventListener("pointermove",e=>{const el=pick(e);if(el)at(el,e)},{passive:true});
+  root.addEventListener("pointerdown",e=>{const el=pick(e);if(!el)return;const o=spring(el),r=at(el,e);el.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%";o.down=true;o.go()});
+  ["pointerup","pointercancel"].forEach(n=>root.addEventListener(n,e=>{const el=pick(e);if(!el)return;const o=spring(el);o.down=false;o.go()}))}
+function load(){if(done)return;done=true;fetch("/app/index.html").then(r=>{if(!r.ok)throw 0;return r.text()}).then(mount).catch(()=>{done=false})}
+if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();load()}},{rootMargin:"900px 0px"});io.observe(host)}else load();
+if(location.hash==="#ordo")load();
+})();
 </script>
 <script src="/consent.js" defer></script>
 </body>
