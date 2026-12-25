@@ -379,9 +379,11 @@ const first=document.getElementById("today");function onScroll(){top.classList.t
 function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);if(!ptr||!frame||!christ.complete||shown<=0)return;
   const {s,x,y}=frame;const hx=x+PLATE.host[0]*PLATE.w*s,hy=y+PLATE.host[1]*PLATE.h*s;
   const ch=CHRIST.h*PLATE.h*s,cw=ch*CHRIST.aspect,cx=hx-CHRIST.feet[0]*cw,cy=hy-CHRIST.feet[1]*ch;
-  const r=Math.min(W,H)*(touch?.17:.07),px=ptr.x,py=ptr.y-(touch?90:0);
-  ctx.save();ctx.globalAlpha=shown;ctx.drawImage(christ,cx,cy,cw,ch);
-  ctx.globalCompositeOperation="destination-in";const g=ctx.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,"rgba(0,0,0,1)");g.addColorStop(.55,"rgba(0,0,0,.9)");g.addColorStop(1,"rgba(0,0,0,0)");ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.restore()}
+  /* the figure appears as itself: its own alpha is the edge, so the reveal hugs the body. How near the pointer is to the figure sets how present it is. */
+  const dxp=Math.max(cx-ptr.x,0,ptr.x-(cx+cw)),dyp=Math.max(cy-ptr.y,0,ptr.y-(cy+ch)),dist=Math.hypot(dxp,dyp),R=Math.min(W,H)*(touch?.22:.12),t=Math.min(1,dist/R),near=1-t*t*(3-2*t);
+  if(near<=0)return;
+  ctx.save();ctx.globalAlpha=shown*near*.96;ctx.filter="blur("+Math.max(.7,s*.75).toFixed(2)+"px) saturate(.92)";/* soften to the plate's own sharpness: one plate pixel covers s screen pixels */
+  ctx.drawImage(christ,cx,cy,cw,ch);ctx.restore()}
 let tgt=null,raf=0;function tick(){const k=.18;if(tgt){ptr=ptr?{x:ptr.x+(tgt.x-ptr.x)*k,y:ptr.y+(tgt.y-ptr.y)*k}:tgt;shown=Math.min(1,shown+.08)}else{shown=Math.max(0,shown-.08)}
   draw();if((tgt||shown>0))raf=requestAnimationFrame(tick);else raf=0}
 const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
