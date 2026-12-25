@@ -11,12 +11,13 @@ REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
 UID:fast-2026-01-02@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-01-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -28,12 +29,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-01-09@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260109
 DTEND;VALUE=DATE:20260110
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-01-09
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -45,12 +47,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-01-16@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-01-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -62,12 +65,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-01-23@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260123
 DTEND;VALUE=DATE:20260124
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-01-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -79,12 +83,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-01-30@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-01-30
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -96,12 +101,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-06@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260206
 DTEND;VALUE=DATE:20260207
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-02-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -113,12 +119,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-13@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260213
 DTEND;VALUE=DATE:20260214
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-02-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -130,718 +137,733 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-18@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-02-18
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-19@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-02-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-20@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-02-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-21@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260221
 DTEND;VALUE=DATE:20260222
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-02-21
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-23@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-02-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-24@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-02-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-25@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260225
 DTEND;VALUE=DATE:20260226
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-02-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-26@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-02-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-27@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-02-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-02-28@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260228
 DTEND;VALUE=DATE:20260301
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-02-28
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-02@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260302
 DTEND;VALUE=DATE:20260303
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-03@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-04@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260304
 DTEND;VALUE=DATE:20260305
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-05@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260305
 DTEND;VALUE=DATE:20260306
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-06@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-03-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-07@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-03-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-09@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-09
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-10@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-10
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-11@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-11
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-12@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-13@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-03-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-14@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-03-14
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-16@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-17@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-17
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-18@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-18
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-19@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-20@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-03-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-21@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-03-21
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-23@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-24@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260324
 DTEND;VALUE=DATE:20260325
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-25@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-26@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-27@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-03-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-28@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-03-28
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-30@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260330
 DTEND;VALUE=DATE:20260331
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-30
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-03-31@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-03-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-04-01@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-04-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-04-02@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
-SUMMARY:🍞 Fast (meat at main meal) · Lent
+SUMMARY:🍞 Fast\, Lent
 DESCRIPTION:Fast only (meat permitted at the principal meal)\n1917 Code: fa
- st ages 21–59\, one full meal + two collations\; abstinence from age 7\,
-  no flesh meat.\n
+ st ages 21–59\, one full meal and two small collations\; abstinence from
+  age 7\, no flesh meat.\nPray the day: https://orante.net/o/?2026-04-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast (meat at main meal) (Lent)
+DESCRIPTION:Tomorrow: Fast (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-04-03@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-04-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-04-04@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
-SUMMARY:🍞 Fast + abstinence · Lent
+SUMMARY:🍞 Fast and abstinence\, Lent
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\nHol
- y Saturday: fast and abstinence through the whole day (1957 rule\; before 
- 1957 it ended at noon).
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-04-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Lent)
+DESCRIPTION:Tomorrow: Fast and abstinence (Lent)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-04-10@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-04-10
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -853,12 +875,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-04-17@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-04-17
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -870,12 +893,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-04-24@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-04-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -887,12 +911,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-05-01@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-05-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -904,12 +929,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-05-08@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-05-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -921,12 +947,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-05-15@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-05-15
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -938,12 +965,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-05-22@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-05-22
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -955,80 +983,85 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-05-23@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
-SUMMARY:🍞 Fast + abstinence · Vigil
+SUMMARY:🍞 Fast and abstinence\, vigil
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-05-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Vigil)
+DESCRIPTION:Tomorrow: Fast and abstinence (vigil)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-05-27@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-05-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-05-29@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-05-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-05-30@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-05-30
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-06-05@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260606
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-06-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1040,12 +1073,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-06-12@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-06-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1057,12 +1091,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-06-19@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-06-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1074,12 +1109,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-06-26@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-06-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1091,12 +1127,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-07-03@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-07-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1108,12 +1145,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-07-10@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-07-10
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1125,12 +1163,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-07-17@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-07-17
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1142,12 +1181,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-07-24@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-07-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1159,12 +1199,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-07-31@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-07-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1176,12 +1217,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-08-07@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-08-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1193,29 +1235,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-08-14@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
-SUMMARY:🍞 Fast + abstinence · Vigil
+SUMMARY:🍞 Fast and abstinence\, vigil
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-08-14
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Vigil)
+DESCRIPTION:Tomorrow: Fast and abstinence (vigil)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-08-21@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-08-21
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1227,12 +1271,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-08-28@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-08-28
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1244,12 +1289,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-09-04@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-09-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1261,12 +1307,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-09-11@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-09-11
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1278,12 +1325,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-09-18@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-09-18
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1295,63 +1343,67 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-09-23@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-09-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-09-25@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-09-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-09-26@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-09-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-10-02@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-10-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1363,12 +1415,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-10-09@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-10-09
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1380,12 +1433,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-10-16@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-10-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1397,12 +1451,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-10-23@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-10-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1414,12 +1469,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-10-30@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-10-30
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1431,29 +1487,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-10-31@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:🍞 Fast + abstinence · Vigil of All Saints
+SUMMARY:🍞 Fast and abstinence\, Vigil of All Saints
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-10-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Vigil of All Saints)
+DESCRIPTION:Tomorrow: Fast and abstinence (Vigil of All Saints)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-11-06@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-11-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1465,12 +1523,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-11-13@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-11-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1482,12 +1541,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-11-20@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-11-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1499,12 +1559,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-11-27@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-11-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1516,12 +1577,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-12-04@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-12-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1533,12 +1595,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-12-11@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:🍞 Abstinence · Friday
+SUMMARY:🍞 Abstinence\, Friday
 DESCRIPTION:Abstinence from meat (no fast)\n1917 Code: fast ages 21–59\, 
- one full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ one full meal and two small collations\; abstinence from age 7\, no flesh 
+ meat.\nPray the day: https://orante.net/o/?2026-12-11
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
@@ -1550,69 +1613,73 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-12-16@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-12-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-12-18@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-12-18
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-12-19@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:🍞 Fast + abstinence · Ember day
+SUMMARY:🍞 Fast and abstinence\, Ember day
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-12-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Ember day)
+DESCRIPTION:Tomorrow: Fast and abstinence (Ember day)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2026-12-24@orante
-DTSTAMP:20261208T222531Z
+DTSTAMP:20261225T175707Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:🍞 Fast + abstinence · Vigil
+SUMMARY:🍞 Fast and abstinence\, vigil
 DESCRIPTION:Fast and complete abstinence\n1917 Code: fast ages 21–59\, on
- e full meal + two collations\; abstinence from age 7\, no flesh meat.\n
+ e full meal and two small collations\; abstinence from age 7\, no flesh me
+ at.\nPray the day: https://orante.net/o/?2026-12-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Fasts
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Fast + abstinence (Vigil)
+DESCRIPTION:Tomorrow: Fast and abstinence (vigil)
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT

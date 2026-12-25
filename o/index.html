@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pray the day</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+:root{--ink:#1e1a17;--mute:#7a7064;--line:#e0d7c7;--rule:#c9bba2;--paper:#f6f1e8;--gold:#b8933b}
+@media (prefers-color-scheme:dark){:root{--ink:#ece5d7;--mute:#a39888;--line:#2a2521;--rule:#4a4034;--paper:#141210;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"EB Garamond",Garamond,serif;font-size:17px;line-height:1.5}
+.wrap{max-width:560px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top,0px)) 20px 48px}
+.wm{font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.22em;font-size:20px;color:var(--mute);text-decoration:none}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-height:1.1;margin:26px 0 4px;text-wrap:balance}
+.date{font-style:italic;color:var(--mute)}
+.line{display:flex;align-items:center;gap:8px;color:var(--mute);margin:8px 0 22px}
+.sw{width:10px;height:10px;border-radius:50%;border:1px solid rgba(0,0,0,.2)}
+h2{font-family:"EB Garamond",serif;font-variant:small-caps;letter-spacing:.1em;font-weight:500;font-size:15px;color:var(--mute);margin:22px 0 8px;border-top:1px solid var(--line);padding-top:14px}
+a.b{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 16px;margin:8px 0;border:1px solid var(--rule);border-radius:999px;text-decoration:none;color:var(--ink);font-family:"Cormorant Garamond",serif;font-size:20px;letter-spacing:.04em}
+a.b.p{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+a.b small{font-family:"EB Garamond",serif;font-size:13px;color:inherit;opacity:.7;letter-spacing:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.note{font-size:14px;color:var(--mute);margin-top:22px}
+.note a{color:inherit}
+</style>
+</head>
+<body><div class="wrap">
+<a class="wm" href="/">Orante</a>
+<h1 id="t">Pray the day</h1>
+<div class="date" id="d"></div>
+<div class="line" id="l"></div>
+<h2>Holy Mass</h2>
+<a class="b p" id="m" href="#">Mass propers <small>Divinum Officium</small></a>
+<h2>The Hours</h2>
+<div class="grid" id="h"></div>
+<p class="note">Latin with English, rubrics of 1960, from <a href="https://www.divinumofficium.com/" rel="noopener">Divinum Officium</a>. Open the <a id="app" href="/app/">full Ordo</a> for this day.</p>
+</div>
+<script src="/engine.js"></script>
+<script>
+(()=>{
+const q=location.search.slice(1).replace(/[^0-9-]/g,"");const m=q.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+const now=new Date();const y=m?+m[1]:now.getFullYear(),mo=m?+m[2]:now.getMonth()+1,da=m?+m[3]:now.getDate();
+const dd=String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0")+"-"+y;
+const DO="https://www.divinumofficium.com/cgi-bin/",V="&version=Rubrics%201960%20-%201960&lang2=English";
+document.getElementById("m").href=DO+"missa/missa.pl?date="+dd+"&date1="+dd+"&command=prayMissa"+V;
+document.getElementById("h").innerHTML=["Matutinum|Matins","Laudes|Lauds","Prima|Prime","Tertia|Terce","Sexta|Sext","Nona|None","Vesperae|Vespers","Completorium|Compline"].map(x=>{const [c,t]=x.split("|");return '<a class="b" href="'+DO+"horas/Pofficium.pl?date1="+dd+"&command=pray"+c+V+'">'+t+'</a>'}).join("");
+document.getElementById("app").href="/app/#"+y+"-"+String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0");
+const E=window.ORDO;if(!E)return;const Y=E.buildYear(y);E.computeTransfers(Y,y,{us:true});const r=E.computeDay(E.D(y,mo,da),Y,{us:true});
+const cls=c=>c===1?"I class":c===2?"II class":c===3?"III class":c===4?"IV class":"";const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+document.getElementById("t").textContent=r.cel.name;document.title=r.cel.name+", pray the day";
+document.getElementById("d").textContent=E.DOW[r.dow]+", "+da+" "+E.MON[mo-1]+" "+y;
+const col={white:"#f1ebdd",red:"#9e2a25",green:"#3b6b45",violet:"#5a3b7a",rose:"#c57a93",black:"#1a1a1a",gold:"#b8933b"}[r.color]||"#999";
+document.getElementById("l").innerHTML='<span class="sw" style="background:'+col+'"></span>'+cap(r.color)+", "+cls(r.cel.cls)+", "+r.season;
+})();
+</script>
+</body></html>

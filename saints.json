@@ -1846,5 +1846,376 @@
 "prayer_title": "Novena to Saint Sylvester I",
 "prayer_url": "https://www.catholicdoors.com/prayers/novenas/p03944.htm",
 "blurb": "Pope 314 to 335 during Constantine's reign; the Lateran, St Peter's and other basilicas were built in his pontificate, and he sent legates to the Council of Nicaea in 325. Buried in the cemetery of Priscilla on the Via Salaria."
+},
+{
+"key": "Octave of the Nativity (Circumcision of Our Lord)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "On the eighth day the Child was circumcised and given the name Jesus; the Church has kept this day since the 6th century, closing the Christmas octave."
+},
+{
+"key": "Most Holy Name of Jesus",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "A feast of the name revealed to Mary and Joseph, spread by the Franciscans in the 15th century and set on the Sunday after the Circumcision by Innocent XIII in 1721."
+},
+{
+"key": "Epiphany of Our Lord",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The showing of Christ to the nations in the Magi, kept in the East by the 3rd century and in Rome by the 4th; the Baptism and Cana are read in its octave."
+},
+{
+"key": "Holy Family (Sunday I after Epiphany)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Jesus, Mary and Joseph in the house at Nazareth, a devotion of 17th-century Canada made a universal feast by Benedict XV in 1921."
+},
+{
+"key": "Commemoration of the Baptism of Our Lord",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The old octave day of Epiphany, kept for the Baptism in the Jordan, when the Father spoke and the Spirit came down as a dove."
+},
+{
+"key": "Septuagesima Sunday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "About seventy days before Easter the Church puts off the Alleluia and takes violet, three Sundays of quiet before Lent, a custom of Rome by the 6th century."
+},
+{
+"key": "Sexagesima Sunday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The second of the three pre-Lent Sundays; the station is at St Paul outside the Walls, and the Collect asks the Apostle's protection."
+},
+{
+"key": "Quinquagesima Sunday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The last Sunday before Lent; the Gospel is the blind man of Jericho and Christ's foretelling of His Passion, read as the Church turns toward Jerusalem."
+},
+{
+"key": "Ash Wednesday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Ashes are blessed and set on the forehead with the words of Genesis, remember that thou art dust; the fast of Lent begins, a Roman rite since the 7th century."
+},
+{
+"key": "Ember Wednesday of Lent",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The spring Ember days, three days of fast and prayer for the fruits of the earth and for those to be ordained on Saturday, older than the 5th century."
+},
+{
+"key": "Ember Friday of Lent",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The second of the spring Ember days; fast and abstinence, with the station at the Twelve Apostles."
+},
+{
+"key": "Ember Saturday of Lent",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The spring Ember Saturday, the ancient day of ordinations at St Peter's, with its five prophecies and long vigil Mass."
+},
+{
+"key": "Passion Sunday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Two weeks before Easter the crosses and images are veiled and the Judica me is dropped; the liturgy turns from penance to the Passion itself."
+},
+{
+"key": "Palm Sunday (II Passion Sunday)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Palms are blessed and carried in procession for Christ's entry into Jerusalem; then the Passion according to St Matthew is sung."
+},
+{
+"key": "Maundy Thursday (In Cena Domini)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The Last Supper, the Priesthood and the Eucharist; the Gloria returns with bells, the feet are washed, and the Host is carried to the altar of repose."
+},
+{
+"key": "Good Friday (In Passione et Morte Domini)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The one day without Mass: the Passion of St John, the great intercessions, the unveiling and adoration of the Cross, Communion from the reserved Host."
+},
+{
+"key": "Holy Saturday (Sabbato Sancto)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The day the Lord lay in the tomb, kept in silence; at night the new fire, the Exsultet, the prophecies, the font and the first Mass of Easter."
+},
+{
+"key": "Easter Sunday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The Resurrection of Christ from the dead, the feast of feasts, from which every movable day of the year is counted."
+},
+{
+"key": "Easter Monday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The second day of the Easter octave: the disciples on the road to Emmaus knew Him in the breaking of the bread."
+},
+{
+"key": "Easter Tuesday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The third day of the octave; the risen Christ stands among the Eleven and eats before them."
+},
+{
+"key": "Easter Wednesday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The fourth day of the octave; the Gospel is the breakfast of fish on the shore of Tiberias."
+},
+{
+"key": "Easter Thursday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The fifth day of the octave; Mary Magdalene at the tomb, the first to see Him risen."
+},
+{
+"key": "Easter Friday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The sixth day of the octave; the Eleven on the mountain in Galilee, sent to teach all nations."
+},
+{
+"key": "Easter Saturday (in albis)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The newly baptised laid aside their white robes on this day, in albis depositis; the station is at the Lateran."
+},
+{
+"key": "Low Sunday (Dominica in albis)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The octave day of Easter; Thomas puts his hand in the side and says, My Lord and my God."
+},
+{
+"key": "Vigil of the Ascension",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The eve of the Ascension, with its own Mass taken from the Sunday; the Rogation litanies end here."
+},
+{
+"key": "Ascension of Our Lord",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Forty days after Easter Christ went up to heaven before the Apostles; the Paschal candle is put out after the Gospel."
+},
+{
+"key": "Vigil of Pentecost",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The second great baptismal vigil of the year, with prophecies and the blessing of the font, before the coming of the Spirit."
+},
+{
+"key": "Pentecost Sunday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The Holy Ghost comes down on the Apostles in wind and fire fifty days after Easter; red vestments and the sequence Veni Sancte Spiritus."
+},
+{
+"key": "Pentecost Monday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The second day of the Pentecost octave, a I class day like Easter Monday; the Gospel is God so loved the world."
+},
+{
+"key": "Pentecost Tuesday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The third day of the octave; the Gospel of the Good Shepherd and the door of the sheepfold."
+},
+{
+"key": "Ember Wednesday of Pentecost",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The summer Ember days fall within the octave itself, fasting kept in red; prayer for ordinations and the harvest."
+},
+{
+"key": "Pentecost Thursday",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The fifth day of the octave; the Gospel is the sending of the Twelve to heal and to preach."
+},
+{
+"key": "Ember Friday of Pentecost",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Fast and abstinence within the octave of the Spirit; the paralytic let down through the roof."
+},
+{
+"key": "Ember Saturday of Pentecost",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The summer ordination day, with five lessons and the Spirit's gifts; the octave of Pentecost closes with None."
+},
+{
+"key": "Trinity Sunday (Sunday I after Pentecost)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "One God in three Persons, the feast ordered for the whole Church by John XXII in 1334 and fixed on the Sunday after Pentecost."
+},
+{
+"key": "Corpus Christi",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The Body of Christ, asked for by St Juliana of Liège and set by Urban IV in 1264; office and sequence by St Thomas Aquinas, with the procession of the Host."
+},
+{
+"key": "Vigil of St John the Baptist",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The eve of the only birthday kept besides those of Christ and His Mother; a day of fast under the old discipline."
+},
+{
+"key": "Transfiguration of Our Lord Jesus Christ",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Christ shown in glory on Tabor with Moses and Elias; made universal by Callistus III in 1457 in thanks for the victory at Belgrade."
+},
+{
+"key": "Vigil of the Assumption",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The eve of the Assumption, a fast day of the old law; the Mass looks to Mary taken up body and soul."
+},
+{
+"key": "Exaltation of the Holy Cross",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The recovery of the True Cross by Heraclius in 628 and its earlier finding by St Helena; the Cross is honoured as the sign of victory."
+},
+{
+"key": "Ember Wednesday of September",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The autumn Ember days, the oldest of the four, kept after the Holy Cross for the vintage and for ordinations."
+},
+{
+"key": "Ember Friday of September",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The second autumn Ember day; fast and abstinence, with Christ at the Pharisee's table."
+},
+{
+"key": "Ember Saturday of September",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The autumn ordination day; its lessons recall the Jewish feasts of the seventh month."
+},
+{
+"key": "Our Lord Jesus Christ the King",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Christ's kingship over men and nations, set by Pius XI in 1925 on the last Sunday of October, before All Saints."
+},
+{
+"key": "Commemoration of All the Faithful Departed (All Souls)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Prayer for the dead in purgatory, begun at Cluny under St Odilo about 998; three Masses may be said since 1915."
+},
+{
+"key": "Last Sunday after Pentecost (XXIV)",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The year ends with the Gospel of the last things, the abomination of desolation and the Son of Man coming on the clouds."
+},
+{
+"key": "Ember Wednesday of Advent",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The winter Ember days, after St Lucy; the Gospel is the Annunciation, the Rorate Mass of Advent."
+},
+{
+"key": "Ember Friday of Advent",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Fast and abstinence in Advent; the Gospel is the Visitation, Mary with Elizabeth in the hill country."
+},
+{
+"key": "Ember Saturday of Advent",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The winter ordination day with its five prophecies, the last of the Ember Saturdays before Christmas."
+},
+{
+"key": "Vigil of the Nativity",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "Christmas Eve, a fast and abstinence day of the old law; the Mass is violet and the Martyrology announces the Birth at Prime."
+},
+{
+"key": "Nativity of Our Lord Jesus Christ",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The Birth of Christ at Bethlehem, kept at Rome on 25 December by 336; three Masses, at Midnight, at Dawn and in the Day."
+},
+{
+"key": "Day within the Octave of the Nativity",
+"patron_of": "",
+"prayer_title": null,
+"prayer_url": null,
+"blurb": "The octave of Christmas; the Mass is that of the Day, with the Gospel of the Word made flesh."
 }
 ]
