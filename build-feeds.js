@@ -85,8 +85,9 @@ years.forEach(y=>{
     const dot=t=>/[.!?]$/.test(t.trim())?t.trim():t.trim()+".";
     /* the Pope's blessing Urbi et Orbi, given at Christmas and Easter, carries a plenary indulgence (Enchiridion Indulgentiarum 1999, grant 4) */
     if(((m===12&&d===25)||(Y.E&&dt.getTime()===Y.E.getTime()))&&!r.ind.some(x=>/Urbi et Orbi/.test(x[1])))r.ind.unshift(["plen","Receive devoutly the Pope's blessing Urbi et Orbi, in person or by live radio, television or internet.","Ench. Ind. 1999, conc. 4","Urbi et Orbi blessing"]);
-    /* first in the list: each indulgence proper to this day with what that grant itself requires, then the conditions common to all */
-    const indS=r.ind.length?r.ind.map(x=>"Plenary indulgence today: "+dot(x[1])+(SPEC[x[3]]?" "+SPEC[x[3]](r,dt,Y):"")).concat([COND]):[];
+    /* first in the list: the day's indulgence by name, with a link to the Apostolic Penitentiary's own note on how indulgences are gained */
+    const AUTH="https://www.vatican.va/roman_curia/tribunals/apost_penit/documents/rc_trib_appen_pro_20000129_indulgence_en.html";
+    const indS=r.ind.length?["Plenary indulgence today: "+r.ind.map(x=>x[3]||x[1]).join("; ")+". How to gain it (Apostolic Penitentiary): "+AUTH]:[];
     const link="https://orante.net/o/?"+r.iso,pray="Mass and private devotions: "+link;
     const local="For local norms, dispensations, and transfers, ask your pastor or local ordinary.";
     /* one event per day: [dot] season: class (newer name). what binds. / bullets / one link */
@@ -102,7 +103,7 @@ years.forEach(y=>{
     const nv=NOVUS[r.iso],nvFast=nv&&nv.fast&&!(/^Friday penance/.test(nv.fast)&&String(nv.rank).toLowerCase()==="solemnity")?nv.fast:null;
     const novus=nv?"Novus Ordo (USCCB): "+nv.name+", "+nv.rank+(nv.color?", "+nv.color:"")+"."+(nv.hdo?" Holy day of obligation (USA).":"")+(nv.note?" "+dot(nv.note):"")+(nvFast?" "+dot(nvFast):""):null;
     const patron=[r.cel.name,...r.comms].map(n=>{const x=SAINTS[n];return x&&x.patron_of?(/^[A-Z][^:;]{0,40}: /.test(x.patron_of)?"Patronage: "+dot(x.patron_of):n.replace(/,.*$/,"")+": patron of "+dot(x.patron_of)):null}).filter(Boolean).join(" ");
-    const pts=[...indS,sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,marks||null,...r.notes.map(dot),mass,novus,patron||null,(fastS||hdo||indS.length)?local:null].filter(Boolean);
+    const pts=[...indS,sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,marks||null,...r.notes.map(dot),mass,patron||null,(fastS||hdo||indS.length)?local:null].filter(Boolean);
     const desc=[head,...pts.map(t=>"\u2022 "+t),"\u2022 "+pray].join("\n");
     const h=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
     const html="<html><body><p>"+h(head)+"</p><ul>"+pts.map(t=>"<li>"+h(t)+"</li>").join("")+'<li><a href="'+link+'">Mass and private devotions</a></li></ul></body></html>';
@@ -112,7 +113,7 @@ years.forEach(y=>{
     feasts.push(fe);all.push(fe);
     if(fastS){const ev={uid:"fast-"+r.iso+"@orante",dt,summary:"🍞 "+fastS+", "+why,desc:E.FASTLAW[r.fast]+"\n1917 Code: fast ages 21–59, one full meal and two small collations; abstinence from age 7, no flesh meat.\n"+local+"\n"+pray,cat:"Orante/Fasts",alarms:[["Tomorrow: "+fastS+" ("+why+")","-PT6H"]]};fasts.push(ev)}
     if(hdo){const ev={uid:"hdo-"+r.iso+"@orante",dt,summary:"✝ Holy day: "+title.split(" (")[0]+(r.usHDO?"":" (not binding in US)"),desc:hdo+" Mass obligatory; rest from servile work.\n"+local+"\n"+pray,cat:"Orante/HolyDays",alarms:[["Tomorrow is a holy day of obligation: "+title.split(" (")[0],"-PT6H"],["Today is a holy day of obligation: "+title.split(" (")[0],"PT6H"]]};holy.push(ev)}
-    r.ind.forEach((x,i)=>{const ev={uid:"ind-"+r.iso+"-"+i+"@orante",dt,summary:"☩ Plenary: "+(x[3]||x[1]),desc:["\u2022 "+dot(x[1])+(SPEC[x[3]]?" "+SPEC[x[3]](r,dt,Y):""),"\u2022 "+COND,"\u2022 Source: "+x[2]+".","\u2022 "+local,"\u2022 "+pray].join("\n"),cat:"Orante/Indulgences"};ind.push(ev)});
+    r.ind.forEach((x,i)=>{const ev={uid:"ind-"+r.iso+"-"+i+"@orante",dt,summary:"☩ Plenary: "+(x[3]||x[1]),desc:["\u2022 "+dot(x[1]),"\u2022 How to gain it (Apostolic Penitentiary): "+AUTH,"\u2022 "+local,"\u2022 "+pray].join("\n"),cat:"Orante/Indulgences"};ind.push(ev)});
   }
 });
 fs.mkdirSync(out,{recursive:true});
