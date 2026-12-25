@@ -42,7 +42,7 @@ a.b small{font-family:"EB Garamond",serif;font-size:13px;color:inherit;opacity:.
 const q=location.search.slice(1).replace(/[^0-9-]/g,"");const m=q.match(/^(\d{4})-(\d{2})-(\d{2})$/);
 const now=new Date();const y=m?+m[1]:now.getFullYear(),mo=m?+m[2]:now.getMonth()+1,da=m?+m[3]:now.getDate();
 const dd=String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0")+"-"+y;
-const DO="https://www.divinumofficium.com/cgi-bin/",V="&version=Rubrics%201960%20-%201960&lang2=English";
+const DO="https://www.divinumofficium.com/cgi-bin/",V="&version=Rubrics%201960%20-%202020%20USA&lang2=English";
 document.getElementById("m").href=DO+"missa/missa.pl?date="+dd+"&date1="+dd+"&command=prayMissa"+V;
 document.getElementById("h").innerHTML=["Matutinum|Matins","Laudes|Lauds","Prima|Prime","Tertia|Terce","Sexta|Sext","Nona|None","Vesperae|Vespers","Completorium|Compline"].map(x=>{const [c,t]=x.split("|");return '<a class="b" href="'+DO+"horas/Pofficium.pl?date1="+dd+"&command=pray"+c+V+'">'+t+'</a>'}).join("");
 document.getElementById("app").href="/app/#"+y+"-"+String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0");

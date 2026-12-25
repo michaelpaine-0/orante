@@ -37,7 +37,7 @@ function cal(name,desc,color,events){
 /* saints.json: patronage + one prayer/litany link per celebration (2026 only, per request) */
 let SAINTS={};try{JSON.parse(fs.readFileSync(path.join(__dirname,"saints.json"),"utf8")).forEach(x=>{SAINTS[x.key]=x})}catch(e){}
 /* Divinum Officium: Mass propers and the Hours for the day, 1960 rubrics, Latin with English */
-const DO="https://www.divinumofficium.com/cgi-bin/",DOV="&version=Rubrics%201960%20-%201960&lang2=English";
+const DO="https://www.divinumofficium.com/cgi-bin/",DOV="&version=Rubrics%201960%20-%202020%20USA&lang2=English";
 const doDate=dt=>String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0")+"-"+dt.getFullYear();
 const doMass=dt=>DO+"missa/missa.pl?date="+doDate(dt)+"&date1="+doDate(dt)+"&command=prayMissa"+DOV;
 const doHour=(dt,h)=>DO+"horas/Pofficium.pl?date1="+doDate(dt)+"&command=pray"+h+DOV;
