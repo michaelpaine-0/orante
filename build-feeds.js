@@ -62,13 +62,14 @@ years.forEach(y=>{
     const fastS=r.fast==="fastabs"?"Fast and abstinence":r.fast==="fast"?"Fast":r.fast==="abs"?"Abstinence":null;
     const why=r.ember?"Ember day":r.vigil||/Vigil/.test(r.cel.name)?"vigil":(m===10&&d===31)?"Vigil of All Saints":r.fast==="abs"?"Friday":"Lent";
     const hdo=r.univHDO&&!r.isSunday?(r.usHDO?"Holy day of obligation.":"Holy day on the universal list; not binding in the United States."):null;
-    const indS=r.ind.map(x=>"Plenary indulgence: "+x[1]+" Usual conditions: Confession, Communion, prayer for the Pope, no attachment to sin.");
+    const dot=t=>/[.!?]$/.test(t.trim())?t.trim():t.trim()+".";
+    const indS=r.ind.map(x=>"Plenary indulgence: "+dot(x[1])).concat(r.ind.length?["Usual conditions: Confession, Communion, prayer for the Pope, no attachment to sin."]:[]);
     const link="https://orante.net/o/?"+r.iso,pray="Pray the day here: "+link;
     const local="For local norms, dispensations, and transfers, ask your pastor or local ordinary.";
     /* one event per day: [dot] what binds: season, class. / one paragraph / one link */
     const binds=[hdo?(r.usHDO?"Holy Day of Obligation":"Holy Day on the universal list, not binding in the United States"):null,fastS?fastS.replace(/ abs/," Abs"):null].filter(Boolean).join(", ");
     const head=sw+" "+(binds?binds+": ":"")+r.season+", "+cls(r.cel.cls).replace(/class/,"Class")+".";
-    const para=[sx&&sx.blurb?sx.blurb:null,fastS?E.FASTLAW[r.fast]:null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean).join(" ");
+    const para=[sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean).join(" ");
     const desc=[head,para,pray].filter(Boolean).join("\n");
     const h=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
     const html="<html><body><p>"+h(head)+"</p>"+(para?"<p>"+h(para)+"</p>":"")+'<p><a href="'+link+'">Pray the day here.</a></p></body></html>';
