@@ -21,12 +21,9 @@ a.b{display:flex;align-items:center;justify-content:space-between;min-height:52p
 a.b.p{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 a.b small{font-family:"EB Garamond",serif;font-size:13px;color:inherit;opacity:.7;letter-spacing:0}
 .hours{margin:0;padding:0;list-style:none}
-.hr{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px 16px;margin:8px 0;border:1px solid var(--rule);border-radius:18px;text-decoration:none;color:var(--ink);transition:transform 90ms ease-out}
+.hr{display:block;padding:13px 16px;margin:8px 0;border:1px solid var(--rule);border-radius:18px;text-decoration:none;color:var(--ink);font-size:16.5px;line-height:1.45;transition:transform 90ms ease-out}
 .hr:active{transform:scale(.985)}
-.hr b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:22px;letter-spacing:.03em;line-height:1.15}
-.hr time{font-size:14px;color:var(--mute);align-self:center;text-align:right;white-space:nowrap}
-.hr i{grid-column:1/-1;font-size:14.5px;color:var(--mute)}
-.hr span{grid-column:1/-1;font-size:15.5px;line-height:1.4}
+.hr i{font-size:1.06em}
 .key{font-size:14px;color:var(--mute);margin:0 0 6px}
 @media (prefers-reduced-motion:reduce){.hr{transition:none}}
 .note{font-size:14px;color:var(--mute);margin-top:22px}
@@ -41,7 +38,7 @@ a.b small{font-family:"EB Garamond",serif;font-size:13px;color:inherit;opacity:.
 <h2>Holy Mass</h2>
 <a class="b p" id="m" href="#">Mass propers <small>Divinum Officium</small></a>
 <h2>The Hours</h2>
-<p class="key">Each hour: its name, traditional time, the Latin behind the name, and what the prayer dwells on. Tap one to pray it.</p>
+<p class="key">Each hour: its Latin name, traditional time, what the name means, and what the prayer dwells on. Tap one to pray it.</p>
 <div class="hours" id="h"></div>
 <p class="note">Latin with English, Rubrics 1960 (2020 USA calendar), from <a href="https://www.divinumofficium.com/" rel="noopener">Divinum Officium</a>. Open the <a id="app" href="/app/">full Ordo</a> for this day.</p>
 </div>
@@ -54,15 +51,15 @@ const dd=String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0")+"-"+y;
 const DO="https://www.divinumofficium.com/cgi-bin/",V="&version=Rubrics%201960%20-%202020%20USA&lang2=English";
 document.getElementById("m").href=DO+"missa/missa.pl?date="+dd+"&date1="+dd+"&command=prayMissa"+V;
 const HOURS=[
-["Matutinum","Matins (Vigils)","Midnight to 3 am","Matutinus, of the morning","Looking forward to Christ's return, and light overcoming darkness."],
-["Laudes","Lauds","3 am to dawn","Laudes, praises","Celebrating the sunrise and the Resurrection; offering the new day to God."],
-["Prima","Prime","About 6 am","Prima, the first hour","Consecrating the start of daily work and asking for guidance. Suppressed after Vatican II in 1963, though kept in some monasteries and in the Office prayed here."],
-["Tertia","Terce","About 9 am","Tertia, the third hour","Remembering the descent of the Holy Spirit at Pentecost; praying for strength in the morning's work."],
-["Sexta","Sext","About noon","Sexta, the sixth hour","Remembering Christ's crucifixion at noon; pausing at the height of the day's heat and busyness."],
-["Nona","None","About 3 pm","Nona, the ninth hour","Remembering Christ's death on the cross; praying for perseverance as the workday winds down."],
-["Vesperae","Vespers","Sunset, evening","Vespera, evening","Giving thanks for the day's blessings; lighting the evening lamps."],
-["Completorium","Compline","Bedtime, about 9 pm","Completorium, completion","Final examination of conscience, seeking forgiveness, and praying for peaceful sleep and protection through the night."]];
-document.getElementById("h").innerHTML=HOURS.map(h=>'<a class="hr" href="'+DO+"horas/Pofficium.pl?date1="+dd+"&command=pray"+h[0]+V+'"><b>'+h[1]+'</b><time>'+h[2]+'</time><i>'+h[3]+'</i><span>'+h[4]+'</span></a>').join("");
+["Matutinum","Matutinus (Matins)","Midnight to 3am","of the morning","Looking forward to Christ's return and the light defeating the dark once and for all."],
+["Laudes","Laudes (Lauds)","3am to dawn","praises","Celebrating the sunrise and the Resurrection; offering the new day to God."],
+["Prima","Prima (Prime)","About 6am","first hour","Consecrating the start of daily work and asking for guidance. Suppressed after Vatican II in 1963, though kept in some monasteries and in the Office prayed here."],
+["Tertia","Tertia (Terce)","About 9am","third hour","Remembering the descent of the Holy Spirit at Pentecost; praying for strength in the morning's work."],
+["Sexta","Sexta (Sext)","About noon","sixth hour","Remembering Christ's crucifixion at noon; pausing at the height of the day's heat and busyness."],
+["Nona","Nona (None)","About 3pm","ninth hour","Remembering Christ's death on the cross; praying for perseverance as the workday winds down."],
+["Vesperae","Vespera (Vespers)","Sunset","evening","Giving thanks for the day's blessings; lighting the evening lamps."],
+["Completorium","Completorium (Compline)","Bedtime, about 9pm","completion","Final examination of conscience, seeking forgiveness, and praying for peaceful sleep and protection through the night."]];
+document.getElementById("h").innerHTML=HOURS.map(h=>'<a class="hr" href="'+DO+"horas/Pofficium.pl?date1="+dd+"&command=pray"+h[0]+V+'"><i>'+h[1]+'</i>: '+h[2]+' \u201c'+h[3]+'\u201d '+h[4]+'</a>').join("");
 document.getElementById("app").href="/app/#"+y+"-"+String(mo).padStart(2,"0")+"-"+String(da).padStart(2,"0");
 const E=window.ORDO;if(!E)return;const Y=E.buildYear(y);E.computeTransfers(Y,y,{us:true});const r=E.computeDay(E.D(y,mo,da),Y,{us:true});
 const cls=c=>c===1?"I class":c===2?"II class":c===3?"III class":c===4?"IV class":"";const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
