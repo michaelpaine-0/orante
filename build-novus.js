@@ -16,7 +16,7 @@ rc.generateCalendar(year).then(c=>{const out={};
   let fast=null;
   if(d===iso(ash)||d===iso(gf))fast='Fast and abstinence (1983 Code: ages 18–59 fast, from 14 abstain).';
   else if(dow===5&&dt>ash&&dt<E)fast='Abstinence from meat (Friday of Lent).';
-  else if(dow===5&&!(p.rank==='solemnity'))fast='Friday penance: abstinence or another work of penance (USCCB 1966).';
+  else if(dow===5&&!(String(p.rank).toLowerCase()==='solemnity'))fast='Friday penance: abstinence or another work of penance (USCCB 1966).';
   out[d]={name:p.name,rank:p.rankName||p.rank,color:(p.colorNames||p.colors||[])[0],season:(p.seasonNames||[])[0],week:p.calendar&&p.calendar.weekOfSeason,opt,hdo:hd,sunday:dow===0,fast,note:note.join(' ')};
  }
  fs.writeFileSync('novus-'+year+'.json',JSON.stringify(out));console.log(Object.keys(out).length,'days; hdo',Object.values(out).filter(x=>x.hdo).length, 'optional-memorial days',Object.values(out).filter(x=>x.opt.length).length);
