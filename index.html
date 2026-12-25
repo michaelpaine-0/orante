@@ -262,11 +262,18 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 .ctabar.on-paper .cta.glass::after{display:block;background:linear-gradient(135deg,rgba(255,255,255,.95) 0,rgba(30,26,23,.14) 30%,rgba(30,26,23,.08) 62%,rgba(30,26,23,.30) 100%)}
 /* the Ordo, third section: the nave stays behind while the calendar scrolls over it, so its glass has something to bend */
 .ordo{position:relative;background:#14110e;color:#fff}
-.ordo-bg{position:sticky;top:0;height:100lvh;margin-bottom:-100lvh;background:#14110e url(/plates/master.webp) 50% 66%/cover no-repeat}
-.ordo-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(12,9,6,.72),rgba(12,9,6,.5) 45%,rgba(12,9,6,.7))}
 #ordoHost{position:relative;min-height:100svh}
 .ctabar.over-ordo .consent{display:none}
 .ordo-wait{margin:0;padding:120px 24px;text-align:center;color:rgba(255,255,255,.75)}.ordo-wait a{color:inherit}
+/* one nave behind the whole page: it stays put while everything scrolls over it, and dims once the first screen is passed */
+html{background:#14110e}body{background:none}
+.nave{background:none}.stage{position:fixed;inset:0;height:100lvh;z-index:-1;background:#14110e}
+.shade{position:absolute;inset:0;background:#0c0906;opacity:var(--shade,0);pointer-events:none}
+.today,footer,.ordo{background:none}
+.today{padding-bottom:48px}
+.top.paper{color:#fff;background:rgba(12,9,6,.42);border-bottom:0;-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3)}
+.top.paper .wm{text-shadow:0 1px 10px rgba(0,0,0,.5)}
+footer{border-top:0;color:rgba(255,255,255,.74);padding-bottom:calc(190px + env(safe-area-inset-bottom,0px));text-shadow:0 1px 8px rgba(0,0,0,.4)}footer a:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -289,10 +296,11 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
     <img class="plate" id="plate" src="/plates/master.webp" alt="The Elevation at a Pontifical Solemn High Mass in a Roman basilica" decoding="async" fetchpriority="high">
     <canvas id="fx" aria-hidden="true"></canvas>
     <div class="veil" aria-hidden="true"></div>
-    <div class="hero" id="hero">
-      <div>
-        <h1>Pray without ceasing</h1>
-      </div>
+    <div class="shade" id="shade" aria-hidden="true"></div>
+  </div>
+  <div class="hero" id="hero">
+    <div>
+      <h1>Pray without ceasing</h1>
     </div>
   </div>
 </div>
@@ -314,7 +322,6 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 </section>
 
 <section class="ordo" id="ordo" aria-labelledby="ordoH">
-  <div class="ordo-bg" aria-hidden="true"></div>
   <h2 class="sr" id="ordoH">The Ordo, day by day</h2>
   <div id="ordoHost"><p class="ordo-wait">Loading the Ordo. <a href="/app/">Open it on its own page</a>.</p></div>
 </section>
@@ -374,7 +381,7 @@ function place(){
   frame={s,x,y};img.style.transform=`translate(${x}px,${y}px) scale(${s})`;img.style.width=PLATE.w+"px";img.style.height=PLATE.h+"px";
   draw();
 }
-const first=document.getElementById("today");function onScroll(){top.classList.toggle("paper",first.getBoundingClientRect().top<70)}
+const first=document.getElementById("today");function onScroll(){top.classList.toggle("paper",first.getBoundingClientRect().top<70);stage.style.setProperty("--shade",Math.min(.6,Math.max(0,scrollY/(innerHeight*.8))*.6).toFixed(3))}
 /* the reveal: the pointer rubs a small soft patch into a memory layer; the patch builds while held, lingers, then fades.
    Only the figure's own pixels show through it, so each patch is cut to the body's outline. Seeing the whole takes moving over it. */
 const mem=document.createElement("canvas"),mx=mem.getContext("2d");let life=0;
@@ -391,11 +398,11 @@ function rub(){if(mem.width!==Math.ceil(W/2)||mem.height!==Math.ceil(H/2)){mem.w
 let tgt=null,raf=0;function tick(){const k=.22;if(tgt)ptr=ptr?{x:ptr.x+(tgt.x-ptr.x)*k,y:ptr.y+(tgt.y-ptr.y)*k}:tgt;
   rub();if(life>0)life--;draw();if(tgt||life>0)raf=requestAnimationFrame(tick);else{raf=0;mx.clearRect(0,0,mem.width,mem.height);draw()}}
 const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
-stage.addEventListener("pointermove",e=>{if(e.pointerType==="touch")return;touch=false;const b=stage.getBoundingClientRect();tgt={x:e.clientX-b.left,y:e.clientY-b.top};kick()});
-stage.addEventListener("pointerleave",()=>{tgt=null;kick()});
-stage.addEventListener("touchstart",e=>{touch=true;const t=e.touches[0],b=stage.getBoundingClientRect();tgt={x:t.clientX-b.left,y:t.clientY-b.top};ptr=tgt;kick()},{passive:true});
-stage.addEventListener("touchmove",e=>{const t=e.touches[0],b=stage.getBoundingClientRect();tgt={x:t.clientX-b.left,y:t.clientY-b.top};kick()},{passive:true});
-stage.addEventListener("touchend",()=>{tgt=null;kick()});
+document.addEventListener("pointermove",e=>{if(e.pointerType==="touch")return;touch=false;const b=stage.getBoundingClientRect();tgt={x:e.clientX-b.left,y:e.clientY-b.top};kick()});
+document.documentElement.addEventListener("pointerleave",()=>{tgt=null;kick()});
+document.addEventListener("touchstart",e=>{touch=true;const t=e.touches[0],b=stage.getBoundingClientRect();tgt={x:t.clientX-b.left,y:t.clientY-b.top};ptr=tgt;kick()},{passive:true});
+document.addEventListener("touchmove",e=>{const t=e.touches[0],b=stage.getBoundingClientRect();tgt={x:t.clientX-b.left,y:t.clientY-b.top};kick()},{passive:true});
+document.addEventListener("touchend",()=>{tgt=null;kick()});
 addEventListener("resize",fit);addEventListener("scroll",onScroll,{passive:true});
 img.decode().catch(()=>{}).finally(()=>{fit();onScroll()});fit();onScroll();
 })();
@@ -467,7 +474,7 @@ const endDrag=e=>{if(!drag||e.pointerId!==drag.id)return;const h=drag.hist,[t0,p
   const proj=y+(vel/1000)*0.998/(1-0.998)*1000/1000;drag=null;go(proj>.5||vel>1.8?1:0,vel)};
 sheet.addEventListener("pointerup",endDrag);sheet.addEventListener("pointercancel",endDrag);
 /* the bar's button: press feedback is on pointerdown via :active; the bar reads as paper once the nave has scrolled away */
-const firstSec=document.getElementById("today");addEventListener("scroll",()=>{const o=document.getElementById("ordo").getBoundingClientRect(),line=innerHeight-70;const over=o.top<line&&o.bottom>line;bar.classList.toggle("over-ordo",over);bar.classList.toggle("on-paper",firstSec.getBoundingClientRect().top<line&&!over)},{passive:true});
+const firstSec=document.getElementById("today");addEventListener("scroll",()=>{const o=document.getElementById("ordo").getBoundingClientRect(),line=innerHeight-70;const over=o.top<line&&o.bottom>line;bar.classList.toggle("over-ordo",over);bar.classList.remove("on-paper")},{passive:true});
 apply();
 /* press feedback grows from the point touched */
 document.addEventListener("pointerdown",e=>{const b=e.target.closest(".cta,.btn,.pill,.seg button,summary,.more,.tile");if(!b)return;const r=b.getBoundingClientRect();b.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%"},{passive:true});
