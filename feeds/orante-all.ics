@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
 UID:feast-2026-01-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:⚪ Octave of the Nativity (Circumcision of Our Lord)
@@ -21,7 +21,8 @@ DESCRIPTION:White\, I class\, Christmastide.\nOn the eighth day the Child w
  ce the 6th century\, closing the Christmas octave.\nHoly day of obligation
  .\nPlenary indulgence: Veni Creator sung or recited publicly on 1 January.
   Usual conditions: Confession\, Communion\, prayer for the Pope\, no attac
- hment to sin.\nPray the day: https://orante.net/o/?2026-01-01
+ hment to sin.\nLocal norms\, dispensations and transfers: ask your bishop 
+ or pastor.\nPray the day: https://orante.net/o/?2026-01-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -40,12 +41,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
 SUMMARY:⚪ Friday (feria)
 DESCRIPTION:White\, IV class\, Christmastide.\nAbstinence (Friday). Abstine
- nce from meat (no fast)\nPray the day: https://orante.net/o/?2026-01-02
+ nce from meat (no fast)\nLocal norms\, dispensations and transfers: ask yo
+ ur bishop or pastor.\nPray the day: https://orante.net/o/?2026-01-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -62,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
 SUMMARY:⚪ Saturday (feria)
@@ -79,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260104
 DTEND;VALUE=DATE:20260105
 SUMMARY:⚪ Most Holy Name of Jesus
@@ -98,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260105
 DTEND;VALUE=DATE:20260106
 SUMMARY:⚪ Monday (feria)
@@ -115,15 +117,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260106
 DTEND;VALUE=DATE:20260107
 SUMMARY:⚪ Epiphany of Our Lord
 DESCRIPTION:White\, I class\, Christmastide.\nThe showing of Christ to the 
  nations in the Magi\, kept in the East by the 3rd century and in Rome by t
  he 4th\; the Baptism and Cana are read in its octave.\nHoly day on the uni
- versal list\; not binding in the United States.\nPray the day: https://ora
- nte.net/o/?2026-01-06
+ versal list\; not binding in the United States.\nLocal norms\, dispensatio
+ ns and transfers: ask your bishop or pastor.\nPray the day: https://orante
+ .net/o/?2026-01-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -140,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260107
 DTEND;VALUE=DATE:20260108
 SUMMARY:⚪ Wednesday (feria)
@@ -157,7 +160,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260108
 DTEND;VALUE=DATE:20260109
 SUMMARY:⚪ Thursday (feria)
@@ -174,12 +177,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260109
 DTEND;VALUE=DATE:20260110
 SUMMARY:⚪ Friday (feria)
 DESCRIPTION:White\, IV class\, Christmastide.\nAbstinence (Friday). Abstine
- nce from meat (no fast)\nPray the day: https://orante.net/o/?2026-01-09
+ nce from meat (no fast)\nLocal norms\, dispensations and transfers: ask yo
+ ur bishop or pastor.\nPray the day: https://orante.net/o/?2026-01-09
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -196,7 +200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260110
 DTEND;VALUE=DATE:20260111
 SUMMARY:⚪ Saturday (feria)
@@ -213,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260111
 DTEND;VALUE=DATE:20260112
 SUMMARY:⚪ Holy Family (Sunday I after Epiphany)
@@ -232,7 +236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 SUMMARY:⚪ Monday (feria)
@@ -249,7 +253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260113
 DTEND;VALUE=DATE:20260114
 SUMMARY:⚪ Commemoration of the Baptism of Our Lord
@@ -267,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:⚪ St Hilary\, Bishop\, Confessor & Doctor
@@ -287,7 +291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260115
 DTEND;VALUE=DATE:20260116
 SUMMARY:⚪ St Paul the First Hermit\, Confessor
@@ -307,7 +311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260116
 DTEND;VALUE=DATE:20260117
 SUMMARY:🔴 St Marcellus I\, Pope & Martyr
@@ -315,7 +319,8 @@ DESCRIPTION:Red\, III class\, Time after Epiphany.\nPope from 308 to 309\,
  who reorganized the Roman Church after the Diocletian persecution. His str
  ict penances for apostates provoked riots\, and Maxentius banished him\; h
  e died in exile that year.\nAbstinence (Friday). Abstinence from meat (no 
- fast)\nPray the day: https://orante.net/o/?2026-01-16
+ fast)\nLocal norms\, dispensations and transfers: ask your bishop or pasto
+ r.\nPray the day: https://orante.net/o/?2026-01-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -332,7 +337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260117
 DTEND;VALUE=DATE:20260118
 SUMMARY:⚪ St Anthony\, Abbot
@@ -352,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260118
 DTEND;VALUE=DATE:20260119
 SUMMARY:🟢 Sunday II after Epiphany
@@ -369,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260119
 DTEND;VALUE=DATE:20260120
 SUMMARY:🟢 Monday (feria)
@@ -386,7 +391,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260120
 DTEND;VALUE=DATE:20260121
 SUMMARY:🔴 Sts Fabian\, Pope\, & Sebastian\, Martyrs
@@ -406,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260121
 DTEND;VALUE=DATE:20260122
 SUMMARY:🔴 St Agnes\, Virgin & Martyr
@@ -426,7 +431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:🔴 Sts Vincent & Anastasius\, Martyrs
@@ -446,7 +451,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260123
 DTEND;VALUE=DATE:20260124
 SUMMARY:⚪ St Raymond of Peñafort\, Confessor
@@ -454,8 +459,8 @@ DESCRIPTION:White\, III class\, Time after Epiphany.\nCatalan Dominican can
  onist (c. 1175–1275) who compiled the Decretals of Gregory IX in 1234\, 
  the standard code of church law for seven centuries. Third master general 
  of the order\; died at Barcelona aged nearly 100.\nAbstinence (Friday). Ab
- stinence from meat (no fast)\nPray the day: https://orante.net/o/?2026-01-
- 23
+ stinence from meat (no fast)\nLocal norms\, dispensations and transfers: a
+ sk your bishop or pastor.\nPray the day: https://orante.net/o/?2026-01-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -472,7 +477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260124
 DTEND;VALUE=DATE:20260125
 SUMMARY:🔴 St Timothy\, Bishop & Martyr
@@ -491,15 +496,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260125
 DTEND;VALUE=DATE:20260126
 SUMMARY:🟢 Sunday III after Epiphany
 DESCRIPTION:Green\, II class\, Time after Epiphany.\nPlenary indulgence: Ta
  ke part in some of the Week of Prayer for Christian Unity (18–25 Jan) an
  d attend its closing. Usual conditions: Confession\, Communion\, prayer fo
- r the Pope\, no attachment to sin.\nPray the day: https://orante.net/o/?20
- 26-01-25
+ r the Pope\, no attachment to sin.\nLocal norms\, dispensations and transf
+ ers: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-
+ 01-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -511,7 +517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260126
 DTEND;VALUE=DATE:20260127
 SUMMARY:🔴 St Polycarp\, Bishop & Martyr
@@ -531,7 +537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260127
 DTEND;VALUE=DATE:20260128
 SUMMARY:⚪ St John Chrysostom\, Bishop\, Confessor & Doctor
@@ -551,7 +557,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260128
 DTEND;VALUE=DATE:20260129
 SUMMARY:⚪ St Peter Nolasco\, Confessor
@@ -571,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:⚪ St Francis de Sales\, Bishop\, Confessor & Doctor
@@ -591,7 +597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
 SUMMARY:🔴 St Martina\, Virgin & Martyr
@@ -599,7 +605,8 @@ DESCRIPTION:Red\, III class\, Time after Epiphany.\nRoman virgin martyred t
  raditionally under Alexander Severus about 228. Her relics were found in 1
  634 beneath her church at the Forum\, and Urban VIII rebuilt the church an
  d composed hymns for her office.\nAbstinence (Friday). Abstinence from mea
- t (no fast)\nPray the day: https://orante.net/o/?2026-01-30
+ t (no fast)\nLocal norms\, dispensations and transfers: ask your bishop or
+  pastor.\nPray the day: https://orante.net/o/?2026-01-30
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -616,7 +623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-01-31@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 SUMMARY:⚪ St John Bosco\, Confessor
@@ -636,7 +643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260202
 SUMMARY:🟣 Septuagesima Sunday
@@ -655,7 +662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260202
 DTEND;VALUE=DATE:20260203
 SUMMARY:⚪ Purification of the Blessed Virgin Mary
@@ -675,7 +682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260203
 DTEND;VALUE=DATE:20260204
 SUMMARY:🟣 Tuesday (feria)
@@ -692,7 +699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260204
 DTEND;VALUE=DATE:20260205
 SUMMARY:⚪ St Andrew Corsini\, Bishop & Confessor
@@ -711,7 +718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260205
 DTEND;VALUE=DATE:20260206
 SUMMARY:🔴 St Agatha\, Virgin & Martyr
@@ -731,7 +738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260206
 DTEND;VALUE=DATE:20260207
 SUMMARY:⚪ St Titus\, Bishop & Confessor
@@ -739,7 +746,8 @@ DESCRIPTION:White\, III class\, Septuagesima.\nGreek convert and companion
  of Paul\, who left him on Crete to organize the churches there and address
  ed an epistle to him. Tradition says he died in old age at Gortyna around 
  the end of the 1st century.\nAbstinence (Friday). Abstinence from meat (no
-  fast)\nPray the day: https://orante.net/o/?2026-02-06
+  fast)\nLocal norms\, dispensations and transfers: ask your bishop or past
+ or.\nPray the day: https://orante.net/o/?2026-02-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -756,7 +764,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260207
 DTEND;VALUE=DATE:20260208
 SUMMARY:⚪ St Romuald\, Abbot
@@ -776,7 +784,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:🟣 Sexagesima Sunday
@@ -795,7 +803,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260209
 DTEND;VALUE=DATE:20260210
 SUMMARY:⚪ St Cyril of Alexandria\, Bishop\, Confessor & Doctor
@@ -815,7 +823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260210
 DTEND;VALUE=DATE:20260211
 SUMMARY:⚪ St Scholastica\, Virgin
@@ -835,7 +843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260211
 DTEND;VALUE=DATE:20260212
 SUMMARY:⚪ Apparition of the Immaculate Virgin Mary at Lourdes
@@ -855,7 +863,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260212
 DTEND;VALUE=DATE:20260213
 SUMMARY:⚪ Seven Holy Founders of the Servites\, Confessors
@@ -875,12 +883,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260213
 DTEND;VALUE=DATE:20260214
 SUMMARY:🟣 Friday (feria)
 DESCRIPTION:Violet\, IV class\, Septuagesima.\nAbstinence (Friday). Abstine
- nce from meat (no fast)\nPray the day: https://orante.net/o/?2026-02-13
+ nce from meat (no fast)\nLocal norms\, dispensations and transfers: ask yo
+ ur bishop or pastor.\nPray the day: https://orante.net/o/?2026-02-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -897,7 +906,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
 SUMMARY:🟣 Saturday (feria)
@@ -914,7 +923,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260215
 DTEND;VALUE=DATE:20260216
 SUMMARY:🟣 Quinquagesima Sunday
@@ -933,7 +942,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260217
 SUMMARY:🟣 Monday (feria)
@@ -950,7 +959,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260217
 DTEND;VALUE=DATE:20260218
 SUMMARY:🟣 Tuesday (feria)
@@ -967,15 +976,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:🟣 Ash Wednesday
 DESCRIPTION:Violet\, I class\, Lent.\nAshes are blessed and set on the fore
  head with the words of Genesis\, remember that thou art dust\; the fast of
   Lent begins\, a Roman rite since the 7th century.\nFast and abstinence (L
- ent). Fast and complete abstinence\nPray the day: https://orante.net/o/?20
- 26-02-18
+ ent). Fast and complete abstinence\nLocal norms\, dispensations and transf
+ ers: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-
+ 02-18
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -992,12 +1002,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:🟣 Thursday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast (Lent). Fast only (meat permit
- ted at the principal meal)\nPray the day: https://orante.net/o/?2026-02-19
+ ted at the principal meal)\nLocal norms\, dispensations and transfers: ask
+  your bishop or pastor.\nPray the day: https://orante.net/o/?2026-02-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1014,7 +1025,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:🟣 Friday of Lent
@@ -1022,7 +1033,8 @@ DESCRIPTION:Violet\, III class\, Lent.\nFast and abstinence (Lent). Fast an
  d complete abstinence\nPlenary indulgence: After Communion\, recite En ego
  \, O bone et dulcissime Iesu before an image of Christ crucified. Usual co
  nditions: Confession\, Communion\, prayer for the Pope\, no attachment to 
- sin.\nPray the day: https://orante.net/o/?2026-02-20
+ sin.\nLocal norms\, dispensations and transfers: ask your bishop or pastor
+ .\nPray the day: https://orante.net/o/?2026-02-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1039,12 +1051,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260221
 DTEND;VALUE=DATE:20260222
 SUMMARY:🟣 Saturday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast and abstinence (Lent). Fast an
- d complete abstinence\nPray the day: https://orante.net/o/?2026-02-21
+ d complete abstinence\nLocal norms\, dispensations and transfers: ask your
+  bishop or pastor.\nPray the day: https://orante.net/o/?2026-02-21
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1061,7 +1074,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260222
 DTEND;VALUE=DATE:20260223
 SUMMARY:🟣 Sunday I of Lent
@@ -1078,7 +1091,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
 SUMMARY:⚪ St Peter Damian\, Bishop\, Confessor & Doctor
@@ -1086,7 +1099,8 @@ DESCRIPTION:White\, III class\, Lent.\nHermit of Fonte Avellana (1007–107
  2)\, made cardinal bishop of Ostia in 1057 against his will. His Liber Gom
  orrhianus and legations attacked simony and clerical corruption before Gre
  gory VII\; Doctor 1828.\nFast (Lent). Fast only (meat permitted at the pri
- ncipal meal)\nPray the day: https://orante.net/o/?2026-02-23
+ ncipal meal)\nLocal norms\, dispensations and transfers: ask your bishop o
+ r pastor.\nPray the day: https://orante.net/o/?2026-02-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1103,7 +1117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
 SUMMARY:🔴 St Matthias\, Apostle
@@ -1111,8 +1125,8 @@ DESCRIPTION:Red\, II class\, Lent.\nChosen by lot to replace Judas among th
  e Twelve before Pentecost (Acts 1)\, having followed Jesus from John's bap
  tism. Later traditions place his preaching in Judea or Ethiopia\; relics c
  laimed at Trier since the 11th century.\nFast (Lent). Fast only (meat perm
- itted at the principal meal)\nPray the day: https://orante.net/o/?2026-02-
- 24
+ itted at the principal meal)\nLocal norms\, dispensations and transfers: a
+ sk your bishop or pastor.\nPray the day: https://orante.net/o/?2026-02-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1129,15 +1143,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260225
 DTEND;VALUE=DATE:20260226
 SUMMARY:🟣 Ember Wednesday of Lent
 DESCRIPTION:Violet\, II class\, Lent.\nThe spring Ember days\, three days o
  f fast and prayer for the fruits of the earth and for those to be ordained
   on Saturday\, older than the 5th century.\nFast and abstinence (Ember day
- ). Fast and complete abstinence\nPray the day: https://orante.net/o/?2026-
- 02-25
+ ). Fast and complete abstinence\nLocal norms\, dispensations and transfers
+ : ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-02-
+ 25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1154,12 +1169,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:🟣 Thursday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast (Lent). Fast only (meat permit
- ted at the principal meal)\nPray the day: https://orante.net/o/?2026-02-26
+ ted at the principal meal)\nLocal norms\, dispensations and transfers: ask
+  your bishop or pastor.\nPray the day: https://orante.net/o/?2026-02-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1176,7 +1192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:🟣 Ember Friday of Lent
@@ -1185,8 +1201,9 @@ DESCRIPTION:Violet\, II class\, Lent.\nThe second of the spring Ember days\
   abstinence (Ember day). Fast and complete abstinence\nPlenary indulgence:
   After Communion\, recite En ego\, O bone et dulcissime Iesu before an ima
  ge of Christ crucified. Usual conditions: Confession\, Communion\, prayer 
- for the Pope\, no attachment to sin.\nPray the day: https://orante.net/o/?
- 2026-02-27
+ for the Pope\, no attachment to sin.\nLocal norms\, dispensations and tran
+ sfers: ask your bishop or pastor.\nPray the day: https://orante.net/o/?202
+ 6-02-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1203,14 +1220,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-02-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260228
 DTEND;VALUE=DATE:20260301
 SUMMARY:🟣 Ember Saturday of Lent
 DESCRIPTION:Violet\, II class\, Lent.\nThe spring Ember Saturday\, the anci
  ent day of ordinations at St Peter's\, with its five prophecies and long v
  igil Mass.\nFast and abstinence (Ember day). Fast and complete abstinence\
- nPray the day: https://orante.net/o/?2026-02-28
+ nLocal norms\, dispensations and transfers: ask your bishop or pastor.\nPr
+ ay the day: https://orante.net/o/?2026-02-28
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1227,7 +1245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260301
 DTEND;VALUE=DATE:20260302
 SUMMARY:🟣 Sunday II of Lent
@@ -1244,12 +1262,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260302
 DTEND;VALUE=DATE:20260303
 SUMMARY:🟣 Monday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast (Lent). Fast only (meat permit
- ted at the principal meal)\nPray the day: https://orante.net/o/?2026-03-02
+ ted at the principal meal)\nLocal norms\, dispensations and transfers: ask
+  your bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1266,12 +1285,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
 SUMMARY:🟣 Tuesday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast (Lent). Fast only (meat permit
- ted at the principal meal)\nPray the day: https://orante.net/o/?2026-03-03
+ ted at the principal meal)\nLocal norms\, dispensations and transfers: ask
+  your bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1288,7 +1308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260304
 DTEND;VALUE=DATE:20260305
 SUMMARY:⚪ St Casimir\, Confessor
@@ -1296,7 +1316,8 @@ DESCRIPTION:White\, III class\, Lent.\nPrince of Poland (1458–1484)\, son
   of King Casimir IV\, who declined the Hungarian crown offered him in 1471
   and lived in chastity and prayer. Died of tuberculosis at Grodno aged 25\
  ; buried at Vilnius.\nFast (Lent). Fast only (meat permitted at the princi
- pal meal)\nPray the day: https://orante.net/o/?2026-03-04
+ pal meal)\nLocal norms\, dispensations and transfers: ask your bishop or p
+ astor.\nPray the day: https://orante.net/o/?2026-03-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1313,12 +1334,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260305
 DTEND;VALUE=DATE:20260306
 SUMMARY:🟣 Thursday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast (Lent). Fast only (meat permit
- ted at the principal meal)\nPray the day: https://orante.net/o/?2026-03-05
+ ted at the principal meal)\nLocal norms\, dispensations and transfers: ask
+  your bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1335,7 +1357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:🔴 Sts Perpetua & Felicitas\, Martyrs
@@ -1345,8 +1367,9 @@ DESCRIPTION:Red\, III class\, Lent.\nPerpetua\, a 22-year-old noblewoman nu
  s own prison diary survives.\nFast and abstinence (Lent). Fast and complet
  e abstinence\nPlenary indulgence: After Communion\, recite En ego\, O bone
   et dulcissime Iesu before an image of Christ crucified. Usual conditions:
-  Confession\, Communion\, prayer for the Pope\, no attachment to sin.\nPra
- y the day: https://orante.net/o/?2026-03-06
+  Confession\, Communion\, prayer for the Pope\, no attachment to sin.\nLoc
+ al norms\, dispensations and transfers: ask your bishop or pastor.\nPray t
+ he day: https://orante.net/o/?2026-03-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1364,15 +1387,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:⚪ St Thomas Aquinas\, Confessor & Doctor
 DESCRIPTION:White\, III class\, Lent.\nDominican of Roccasecca (1225–1274
  )\, master at Paris and Naples\, author of the Summa Theologiae and the Co
  rpus Christi office. Died at Fossanova on his way to the Council of Lyon\;
-  Doctor 1567.\nFast and abstinence (Lent). Fast and complete abstinence\nP
- ray the day: https://orante.net/o/?2026-03-07
+  Doctor 1567.\nFast and abstinence (Lent). Fast and complete abstinence\nL
+ ocal norms\, dispensations and transfers: ask your bishop or pastor.\nPray
+  the day: https://orante.net/o/?2026-03-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1391,7 +1415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:🟣 Sunday III of Lent
@@ -1408,7 +1432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:⚪ St Frances of Rome\, Widow
@@ -1416,7 +1440,8 @@ DESCRIPTION:White\, III class\, Lent.\nRoman noblewoman (1384–1440)\, mar
  ried forty years to Lorenzo Ponziani\, who nursed the poor through plague 
  and civil war. Founded the Oblates of Tor de' Specchi in 1425 and joined t
  hem after her husband died.\nFast (Lent). Fast only (meat permitted at the
-  principal meal)\nPray the day: https://orante.net/o/?2026-03-09
+  principal meal)\nLocal norms\, dispensations and transfers: ask your bish
+ op or pastor.\nPray the day: https://orante.net/o/?2026-03-09
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1433,7 +1458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
 SUMMARY:🔴 Forty Holy Martyrs
@@ -1441,7 +1466,8 @@ DESCRIPTION:Red\, III class\, Lent.\nForty soldiers of the Twelfth Legion l
  eft naked overnight on a frozen lake at Sebaste in Armenia in 320 under Li
  cinius. One gave up\; a guard took his place. Basil preached on them withi
  n fifty years.\nFast (Lent). Fast only (meat permitted at the principal me
- al)\nPray the day: https://orante.net/o/?2026-03-10
+ al)\nLocal norms\, dispensations and transfers: ask your bishop or pastor.
+ \nPray the day: https://orante.net/o/?2026-03-10
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1458,12 +1484,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
 SUMMARY:🟣 Wednesday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast (Lent). Fast only (meat permit
- ted at the principal meal)\nPray the day: https://orante.net/o/?2026-03-11
+ ted at the principal meal)\nLocal norms\, dispensations and transfers: ask
+  your bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-11
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1480,7 +1507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:⚪ St Gregory the Great\, Pope\, Confessor & Doctor
@@ -1488,7 +1515,8 @@ DESCRIPTION:White\, III class\, Lent.\nRoman prefect turned monk (c. 540–
  604)\, pope from 590\, who sent Augustine to England in 596 and wrote the 
  Pastoral Rule\, Dialogues\, and Moralia on Job. The Roman chant and liturg
  y bear his name.\nFast (Lent). Fast only (meat permitted at the principal 
- meal)\nPray the day: https://orante.net/o/?2026-03-12
+ meal)\nLocal norms\, dispensations and transfers: ask your bishop or pasto
+ r.\nPray the day: https://orante.net/o/?2026-03-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1506,7 +1534,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:🟣 Friday of Lent
@@ -1514,7 +1542,8 @@ DESCRIPTION:Violet\, III class\, Lent.\nFast and abstinence (Lent). Fast an
  d complete abstinence\nPlenary indulgence: After Communion\, recite En ego
  \, O bone et dulcissime Iesu before an image of Christ crucified. Usual co
  nditions: Confession\, Communion\, prayer for the Pope\, no attachment to 
- sin.\nPray the day: https://orante.net/o/?2026-03-13
+ sin.\nLocal norms\, dispensations and transfers: ask your bishop or pastor
+ .\nPray the day: https://orante.net/o/?2026-03-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1531,12 +1560,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
 SUMMARY:🟣 Saturday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast and abstinence (Lent). Fast an
- d complete abstinence\nPray the day: https://orante.net/o/?2026-03-14
+ d complete abstinence\nLocal norms\, dispensations and transfers: ask your
+  bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-14
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1553,7 +1583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:🩷 Sunday IV of Lent (Laetare)
@@ -1570,12 +1600,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:🟣 Monday of Lent
 DESCRIPTION:Violet\, III class\, Lent.\nFast (Lent). Fast only (meat permit
- ted at the principal meal)\nPray the day: https://orante.net/o/?2026-03-16
+ ted at the principal meal)\nLocal norms\, dispensations and transfers: ask
+  your bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1592,7 +1623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
 SUMMARY:⚪ St Patrick\, Bishop & Confessor
@@ -1600,7 +1631,8 @@ DESCRIPTION:White\, III class\, Lent.\nRoman Briton (c. 385–461) enslaved
   in Ireland at sixteen\, who escaped and returned about 432 as bishop to c
  onvert the island. His Confessio is the earliest Irish document\; died at 
  Saul near Downpatrick.\nFast (Lent). Fast only (meat permitted at the prin
- cipal meal)\nPray the day: https://orante.net/o/?2026-03-17
+ cipal meal)\nLocal norms\, dispensations and transfers: ask your bishop or
+  pastor.\nPray the day: https://orante.net/o/?2026-03-17
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1617,7 +1649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
 SUMMARY:⚪ St Cyril of Jerusalem\, Bishop\, Confessor & Doctor
@@ -1625,8 +1657,9 @@ DESCRIPTION:White\, III class\, Lent.\nBishop of Jerusalem from 350 (c. 315
  –386)\, exiled three times under Arian emperors. His Catechetical Lectur
  es\, given at the Holy Sepulchre\, are the chief 4th-century witness to ba
  ptismal and eucharistic rites\; Doctor 1882.\nFast (Lent). Fast only (meat
-  permitted at the principal meal)\nPray the day: https://orante.net/o/?202
- 6-03-18
+  permitted at the principal meal)\nLocal norms\, dispensations and transfe
+ rs: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-0
+ 3-18
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1645,7 +1678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:⚪ St Joseph\, Spouse of the Blessed Virgin Mary
@@ -1654,7 +1687,8 @@ DESCRIPTION:White\, I class\, Lent.\nCarpenter of Nazareth of David's line\
   the family to Egypt. His 19 March feast entered the Roman calendar under 
  Sixtus IV in 1479.\nFast (Lent). Fast only (meat permitted at the principa
  l meal)\nHoly day on the universal list\; not binding in the United States
- .\nPray the day: https://orante.net/o/?2026-03-19
+ .\nLocal norms\, dispensations and transfers: ask your bishop or pastor.\n
+ Pray the day: https://orante.net/o/?2026-03-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1673,7 +1707,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:🟣 Friday of Lent
@@ -1681,7 +1715,8 @@ DESCRIPTION:Violet\, III class\, Lent.\nFast and abstinence (Lent). Fast an
  d complete abstinence\nPlenary indulgence: After Communion\, recite En ego
  \, O bone et dulcissime Iesu before an image of Christ crucified. Usual co
  nditions: Confession\, Communion\, prayer for the Pope\, no attachment to 
- sin.\nPray the day: https://orante.net/o/?2026-03-20
+ sin.\nLocal norms\, dispensations and transfers: ask your bishop or pastor
+ .\nPray the day: https://orante.net/o/?2026-03-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1698,15 +1733,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:⚪ St Benedict\, Abbot
 DESCRIPTION:White\, III class\, Lent.\nBorn at Nursia (c. 480–547)\, herm
  it at Subiaco\, founder of Monte Cassino about 529. His Rule became the no
  rm of Western monasticism\; 21 March marks his death\, as told in Gregory'
- s Dialogues.\nFast and abstinence (Lent). Fast and complete abstinence\nPr
- ay the day: https://orante.net/o/?2026-03-21
+ s Dialogues.\nFast and abstinence (Lent). Fast and complete abstinence\nLo
+ cal norms\, dispensations and transfers: ask your bishop or pastor.\nPray 
+ the day: https://orante.net/o/?2026-03-21
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1723,7 +1759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:🟣 Passion Sunday
@@ -1742,13 +1778,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260323
 DTEND;VALUE=DATE:20260324
 SUMMARY:🟣 Monday of Passion Week
 DESCRIPTION:Violet\, III class\, Passiontide.\nFast (Lent). Fast only (meat
-  permitted at the principal meal)\nPray the day: https://orante.net/o/?202
- 6-03-23
+  permitted at the principal meal)\nLocal norms\, dispensations and transfe
+ rs: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-0
+ 3-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1765,7 +1802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260324
 DTEND;VALUE=DATE:20260325
 SUMMARY:⚪ St Gabriel the Archangel
@@ -1773,8 +1810,9 @@ DESCRIPTION:White\, III class\, Passiontide.\nThe archangel who interpreted
   Daniel's visions and announced the births of John the Baptist and Jesus (
  Luke 1). Benedict XV added the feast to the universal calendar in 1921\, p
  lacing it on the eve of the Annunciation.\nFast (Lent). Fast only (meat pe
- rmitted at the principal meal)\nPray the day: https://orante.net/o/?2026-0
- 3-24
+ rmitted at the principal meal)\nLocal norms\, dispensations and transfers:
+  ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-2
+ 4
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1791,7 +1829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
 SUMMARY:⚪ Annunciation of the Blessed Virgin Mary
@@ -1799,7 +1837,8 @@ DESCRIPTION:White\, I class\, Passiontide.\nGabriel's message to Mary at Na
  zareth and her consent\, the moment of the Incarnation (Luke 1:26–38). F
  ixed on 25 March\, nine months before Christmas\; kept in the East by the 
  6th century and at Rome by the 7th.\nFast (Lent). Fast only (meat permitte
- d at the principal meal)\nPray the day: https://orante.net/o/?2026-03-25
+ d at the principal meal)\nLocal norms\, dispensations and transfers: ask y
+ our bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1816,13 +1855,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260326
 DTEND;VALUE=DATE:20260327
 SUMMARY:🟣 Thursday of Passion Week
 DESCRIPTION:Violet\, III class\, Passiontide.\nFast (Lent). Fast only (meat
-  permitted at the principal meal)\nPray the day: https://orante.net/o/?202
- 6-03-26
+  permitted at the principal meal)\nLocal norms\, dispensations and transfe
+ rs: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-0
+ 3-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1839,7 +1879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
 SUMMARY:⚪ St John Damascene\, Confessor & Doctor
@@ -1850,7 +1890,8 @@ DESCRIPTION:White\, III class\, Passiontide.\nChristian official of the cal
  e (Lent). Fast and complete abstinence\nPlenary indulgence: After Communio
  n\, recite En ego\, O bone et dulcissime Iesu before an image of Christ cr
  ucified. Usual conditions: Confession\, Communion\, prayer for the Pope\, 
- no attachment to sin.\nPray the day: https://orante.net/o/?2026-03-27
+ no attachment to sin.\nLocal norms\, dispensations and transfers: ask your
+  bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1869,7 +1910,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
 SUMMARY:⚪ St John Capistran\, Confessor
@@ -1877,8 +1918,9 @@ DESCRIPTION:White\, III class\, Passiontide.\nFranciscan preacher from the
  Abruzzi (1386–1456)\, lawyer and governor of Perugia before entering the
   order. At seventy he led a peasant army to the relief of Belgrade from th
  e Turks in July 1456 and died at Ilok soon after.\nFast and abstinence (Le
- nt). Fast and complete abstinence\nPray the day: https://orante.net/o/?202
- 6-03-28
+ nt). Fast and complete abstinence\nLocal norms\, dispensations and transfe
+ rs: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-0
+ 3-28
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1895,7 +1937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260329
 DTEND;VALUE=DATE:20260330
 SUMMARY:🟣 Palm Sunday (II Passion Sunday)
@@ -1913,13 +1955,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260330
 DTEND;VALUE=DATE:20260331
 SUMMARY:🟣 Monday in Holy Week
 DESCRIPTION:Violet\, I class\, Passiontide.\nFast (Lent). Fast only (meat p
- ermitted at the principal meal)\nPray the day: https://orante.net/o/?2026-
- 03-30
+ ermitted at the principal meal)\nLocal norms\, dispensations and transfers
+ : ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-
+ 30
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1936,13 +1979,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-03-31@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
 SUMMARY:🟣 Tuesday in Holy Week
 DESCRIPTION:Violet\, I class\, Passiontide.\nFast (Lent). Fast only (meat p
- ermitted at the principal meal)\nPray the day: https://orante.net/o/?2026-
- 03-31
+ ermitted at the principal meal)\nLocal norms\, dispensations and transfers
+ : ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-03-
+ 31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1959,13 +2003,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:🟣 Wednesday in Holy Week
 DESCRIPTION:Violet\, I class\, Passiontide.\nFast (Lent). Fast only (meat p
- ermitted at the principal meal)\nPray the day: https://orante.net/o/?2026-
- 04-01
+ ermitted at the principal meal)\nLocal norms\, dispensations and transfers
+ : ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-04-
+ 01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -1982,7 +2027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
 SUMMARY:⚪ Maundy Thursday (In Cena Domini)
@@ -1992,7 +2037,8 @@ DESCRIPTION:White\, I class\, Passiontide.\nThe Last Supper\, the Priesthoo
  (meat permitted at the principal meal)\nPlenary indulgence: Tantum ergo su
  ng or recited at the solemn reposition of the Blessed Sacrament. Usual con
  ditions: Confession\, Communion\, prayer for the Pope\, no attachment to s
- in.\nPray the day: https://orante.net/o/?2026-04-02
+ in.\nLocal norms\, dispensations and transfers: ask your bishop or pastor.
+ \nPray the day: https://orante.net/o/?2026-04-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2009,7 +2055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:⚫ Good Friday (In Passione et Morte Domini)
@@ -2018,8 +2064,9 @@ DESCRIPTION:Black\, I class\, Passiontide.\nThe one day without Mass: the P
  of the Cross\, Communion from the reserved Host.\nFast and abstinence (Len
  t). Fast and complete abstinence\nPlenary indulgence: Adore the Cross in t
  he solemn liturgical action. Usual conditions: Confession\, Communion\, pr
- ayer for the Pope\, no attachment to sin.\nPray the day: https://orante.ne
- t/o/?2026-04-03
+ ayer for the Pope\, no attachment to sin.\nLocal norms\, dispensations and
+  transfers: ask your bishop or pastor.\nPray the day: https://orante.net/o
+ /?2026-04-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2038,7 +2085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:🟣 Holy Saturday (Sabbato Sancto)
@@ -2047,8 +2094,9 @@ DESCRIPTION:Violet\, I class\, Passiontide.\nThe day the Lord lay in the to
  es\, the font and the first Mass of Easter.\nFast and abstinence (Lent). F
  ast and complete abstinence\nPlenary indulgence: Renew baptismal promises 
  in the Easter Vigil (any approved formula). Usual conditions: Confession\,
-  Communion\, prayer for the Pope\, no attachment to sin.\nPray the day: ht
- tps://orante.net/o/?2026-04-04
+  Communion\, prayer for the Pope\, no attachment to sin.\nLocal norms\, di
+ spensations and transfers: ask your bishop or pastor.\nPray the day: https
+ ://orante.net/o/?2026-04-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2065,7 +2113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:⚪ Easter Sunday
@@ -2083,7 +2131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:⚪ Easter Monday
@@ -2106,7 +2154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:⚪ Easter Tuesday
@@ -2129,7 +2177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:⚪ Easter Wednesday
@@ -2152,7 +2200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
 SUMMARY:⚪ Easter Thursday
@@ -2175,14 +2223,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:⚪ Easter Friday
 DESCRIPTION:White\, I class\, Paschaltide.\nThe sixth day of the octave\; t
  he Eleven on the mountain in Galilee\, sent to teach all nations.\nAbstine
- nce (Friday). Abstinence from meat (no fast)\nPray the day: https://orante
- .net/o/?2026-04-10
+ nce (Friday). Abstinence from meat (no fast)\nLocal norms\, dispensations 
+ and transfers: ask your bishop or pastor.\nPray the day: https://orante.ne
+ t/o/?2026-04-10
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2199,7 +2248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:⚪ Easter Saturday (in albis)
@@ -2222,7 +2271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:⚪ Low Sunday (Dominica in albis)
@@ -2230,8 +2279,9 @@ DESCRIPTION:White\, I class\, Paschaltide.\nThe octave day of Easter\; Thom
  as puts his hand in the side and says\, My Lord and my God.\nPlenary indul
  gence: Divine Mercy devotions in any church or oratory (Pater\, Credo\, in
  vocation to the merciful Jesus). Usual conditions: Confession\, Communion\
- , prayer for the Pope\, no attachment to sin.\nPray the day: https://orant
- e.net/o/?2026-04-12
+ , prayer for the Pope\, no attachment to sin.\nLocal norms\, dispensations
+  and transfers: ask your bishop or pastor.\nPray the day: https://orante.n
+ et/o/?2026-04-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2243,7 +2293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:🔴 St Hermenegild\, Martyr
@@ -2263,7 +2313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
 SUMMARY:🔴 St Justin\, Martyr
@@ -2283,7 +2333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
 SUMMARY:⚪ Wednesday (feria)
@@ -2300,7 +2350,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:⚪ Thursday (feria)
@@ -2317,12 +2367,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:⚪ Friday (feria)
 DESCRIPTION:White\, IV class\, Paschaltide.\nAbstinence (Friday). Abstinenc
- e from meat (no fast)\nPray the day: https://orante.net/o/?2026-04-17
+ e from meat (no fast)\nLocal norms\, dispensations and transfers: ask your
+  bishop or pastor.\nPray the day: https://orante.net/o/?2026-04-17
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2339,7 +2390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:⚪ Saturday (feria)
@@ -2356,7 +2407,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:⚪ Sunday II after Easter
@@ -2373,7 +2424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
 SUMMARY:⚪ Monday (feria)
@@ -2390,7 +2441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:⚪ St Anselm\, Bishop\, Confessor & Doctor
@@ -2410,7 +2461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:🔴 Sts Soter & Caius\, Popes & Martyrs
@@ -2430,7 +2481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
 SUMMARY:⚪ Thursday (feria)
@@ -2447,7 +2498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:🔴 St Fidelis of Sigmaringen\, Martyr
@@ -2455,7 +2506,8 @@ DESCRIPTION:Red\, III class\, Paschaltide.\nSwabian lawyer Mark Rey (1577
  –1622)\, who became a Capuchin and was sent to preach to the Calvinists 
  of the Grisons. Killed by peasants at Seewis on 24 April 1622\, the first 
  martyr of Propaganda Fide\; canonized 1746.\nAbstinence (Friday). Abstinen
- ce from meat (no fast)\nPray the day: https://orante.net/o/?2026-04-24
+ ce from meat (no fast)\nLocal norms\, dispensations and transfers: ask you
+ r bishop or pastor.\nPray the day: https://orante.net/o/?2026-04-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2472,7 +2524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:🔴 St Mark\, Evangelist
@@ -2492,7 +2544,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:⚪ Sunday III after Easter
@@ -2509,7 +2561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260428
 SUMMARY:⚪ St Peter Canisius\, Confessor & Doctor
@@ -2529,7 +2581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
 SUMMARY:⚪ St Paul of the Cross\, Confessor
@@ -2548,7 +2600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
 SUMMARY:🔴 St Peter of Verona\, Martyr
@@ -2568,7 +2620,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-04-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
 SUMMARY:⚪ St Catherine of Siena\, Virgin
@@ -2587,7 +2639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:⚪ St Joseph the Worker\, Spouse of the BVM\, Confessor
@@ -2595,7 +2647,8 @@ DESCRIPTION:White\, I class\, Paschaltide.\nInstituted by Pius XII on 1 May
   1955 to give the workers' May Day a Christian meaning under the carpenter
   of Nazareth. It replaced the feast of the Patronage of St Joseph kept sin
  ce 1847 after Easter.\nAbstinence (Friday). Abstinence from meat (no fast)
- \nPray the day: https://orante.net/o/?2026-05-01
+ \nLocal norms\, dispensations and transfers: ask your bishop or pastor.\nP
+ ray the day: https://orante.net/o/?2026-05-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2614,7 +2667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:⚪ St Athanasius\, Bishop\, Confessor & Doctor
@@ -2633,7 +2686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:⚪ Sunday IV after Easter
@@ -2650,7 +2703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:⚪ St Monica\, Widow
@@ -2669,7 +2722,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
 SUMMARY:⚪ St Pius V\, Pope & Confessor
@@ -2688,7 +2741,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
 SUMMARY:⚪ Wednesday (feria)
@@ -2705,7 +2758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260507
 DTEND;VALUE=DATE:20260508
 SUMMARY:🔴 St Stanislaus\, Bishop & Martyr
@@ -2724,12 +2777,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:⚪ Friday (feria)
 DESCRIPTION:White\, IV class\, Paschaltide.\nAbstinence (Friday). Abstinenc
- e from meat (no fast)\nPray the day: https://orante.net/o/?2026-05-08
+ e from meat (no fast)\nLocal norms\, dispensations and transfers: ask your
+  bishop or pastor.\nPray the day: https://orante.net/o/?2026-05-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2746,7 +2800,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:⚪ St Gregory Nazianzen\, Bishop\, Confessor & Doctor
@@ -2766,7 +2820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:⚪ Sunday V after Easter
@@ -2783,7 +2837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
 SUMMARY:🔴 Sts Philip & James\, Apostles
@@ -2803,7 +2857,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260512
 DTEND;VALUE=DATE:20260513
 SUMMARY:🔴 Sts Nereus\, Achilleus\, Domitilla & Pancras\, Martyrs
@@ -2823,7 +2877,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:⚪ Vigil of the Ascension
@@ -2841,14 +2895,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
 SUMMARY:⚪ Ascension of Our Lord
 DESCRIPTION:White\, I class\, Paschaltide.\nForty days after Easter Christ 
  went up to heaven before the Apostles\; the Paschal candle is put out afte
- r the Gospel.\nHoly day of obligation.\nPray the day: https://orante.net/o
- /?2026-05-14
+ r the Gospel.\nHoly day of obligation.\nLocal norms\, dispensations and tr
+ ansfers: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2
+ 026-05-14
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2865,7 +2920,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:⚪ St John Baptist de la Salle\, Confessor
@@ -2873,7 +2928,8 @@ DESCRIPTION:White\, III class\, Paschaltide.\nCanon of Reims (1651–1719)
  who gave up his fortune to found the Brothers of the Christian Schools in 
  1680. Introduced free schools\, classroom teaching in the vernacular\, and
   the first training colleges for lay teachers.\nAbstinence (Friday). Absti
- nence from meat (no fast)\nPray the day: https://orante.net/o/?2026-05-15
+ nence from meat (no fast)\nLocal norms\, dispensations and transfers: ask 
+ your bishop or pastor.\nPray the day: https://orante.net/o/?2026-05-15
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -2890,7 +2946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:⚪ St Ubald\, Bishop & Confessor
@@ -2910,7 +2966,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:⚪ Sunday after the Ascension
@@ -2927,7 +2983,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260518
 DTEND;VALUE=DATE:20260519
 SUMMARY:🔴 St Venantius\, Martyr
@@ -2947,7 +3003,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
 SUMMARY:⚪ St Peter Celestine\, Pope & Confessor
@@ -2967,7 +3023,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:⚪ St Bernardine of Siena\, Confessor
@@ -2986,7 +3042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260521
 DTEND;VALUE=DATE:20260522
 SUMMARY:⚪ Thursday (feria)
@@ -3003,12 +3059,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:⚪ Friday (feria)
 DESCRIPTION:White\, IV class\, Paschaltide.\nAbstinence (Friday). Abstinenc
- e from meat (no fast)\nPray the day: https://orante.net/o/?2026-05-22
+ e from meat (no fast)\nLocal norms\, dispensations and transfers: ask your
+  bishop or pastor.\nPray the day: https://orante.net/o/?2026-05-22
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3025,14 +3082,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:🔴 Vigil of Pentecost
 DESCRIPTION:Red\, I class\, Paschaltide.\nThe second great baptismal vigil 
  of the year\, with prophecies and the blessing of the font\, before the co
  ming of the Spirit.\nFast and abstinence (vigil). Fast and complete abstin
- ence\nPray the day: https://orante.net/o/?2026-05-23
+ ence\nLocal norms\, dispensations and transfers: ask your bishop or pastor
+ .\nPray the day: https://orante.net/o/?2026-05-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3049,7 +3107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:🔴 Pentecost Sunday
@@ -3057,8 +3115,9 @@ DESCRIPTION:Red\, I class\, Paschaltide.\nThe Holy Ghost comes down on the
  Apostles in wind and fire fifty days after Easter\; red vestments and the 
  sequence Veni Sancte Spiritus.\nPlenary indulgence: Veni Creator sung or r
  ecited publicly on Pentecost. Usual conditions: Confession\, Communion\, p
- rayer for the Pope\, no attachment to sin.\nPray the day: https://orante.n
- et/o/?2026-05-24
+ rayer for the Pope\, no attachment to sin.\nLocal norms\, dispensations an
+ d transfers: ask your bishop or pastor.\nPray the day: https://orante.net/
+ o/?2026-05-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3070,7 +3129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:🔴 Pentecost Monday
@@ -3093,7 +3152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
 SUMMARY:🔴 Pentecost Tuesday
@@ -3116,14 +3175,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:🔴 Ember Wednesday of Pentecost
 DESCRIPTION:Red\, I class\, Paschaltide.\nThe summer Ember days fall within
   the octave itself\, fasting kept in red\; prayer for ordinations and the 
- harvest.\nFast and abstinence (Ember day). Fast and complete abstinence\nP
- ray the day: https://orante.net/o/?2026-05-27
+ harvest.\nFast and abstinence (Ember day). Fast and complete abstinence\nL
+ ocal norms\, dispensations and transfers: ask your bishop or pastor.\nPray
+  the day: https://orante.net/o/?2026-05-27
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3140,7 +3200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:🔴 Pentecost Thursday
@@ -3163,14 +3223,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:🔴 Ember Friday of Pentecost
 DESCRIPTION:Red\, I class\, Paschaltide.\nFast and abstinence within the oc
  tave of the Spirit\; the paralytic let down through the roof.\nFast and ab
- stinence (Ember day). Fast and complete abstinence\nPray the day: https://
- orante.net/o/?2026-05-29
+ stinence (Ember day). Fast and complete abstinence\nLocal norms\, dispensa
+ tions and transfers: ask your bishop or pastor.\nPray the day: https://ora
+ nte.net/o/?2026-05-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3187,14 +3248,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:🔴 Ember Saturday of Pentecost
 DESCRIPTION:Red\, I class\, Paschaltide.\nThe summer ordination day\, with 
  five lessons and the Spirit's gifts\; the octave of Pentecost closes with 
- None.\nFast and abstinence (Ember day). Fast and complete abstinence\nPray
-  the day: https://orante.net/o/?2026-05-30
+ None.\nFast and abstinence (Ember day). Fast and complete abstinence\nLoca
+ l norms\, dispensations and transfers: ask your bishop or pastor.\nPray th
+ e day: https://orante.net/o/?2026-05-30
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3211,7 +3273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-05-31@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:⚪ Trinity Sunday (Sunday I after Pentecost)
@@ -3230,7 +3292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:⚪ St Angela Merici\, Virgin
@@ -3250,7 +3312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260602
 DTEND;VALUE=DATE:20260603
 SUMMARY:🟢 Tuesday (feria)
@@ -3267,7 +3329,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:🟢 Wednesday (feria)
@@ -3284,7 +3346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:⚪ Corpus Christi
@@ -3293,8 +3355,9 @@ DESCRIPTION:White\, I class\, Time after Pentecost.\nThe Body of Christ\, a
  sequence by St Thomas Aquinas\, with the procession of the Host.\nHoly day
   on the universal list\; not binding in the United States.\nPlenary indulg
  ence: Take part devoutly in the Eucharistic procession. Usual conditions: 
- Confession\, Communion\, prayer for the Pope\, no attachment to sin.\nPray
-  the day: https://orante.net/o/?2026-06-04
+ Confession\, Communion\, prayer for the Pope\, no attachment to sin.\nLoca
+ l norms\, dispensations and transfers: ask your bishop or pastor.\nPray th
+ e day: https://orante.net/o/?2026-06-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3311,7 +3374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260606
 SUMMARY:🔴 St Boniface\, Bishop & Martyr
@@ -3319,7 +3382,8 @@ DESCRIPTION:Red\, III class\, Time after Pentecost.\nWinfrid of Crediton (c
  . 675–754)\, sent by Gregory II to the Germans in 719\; felled the Oak o
  f Donar at Geismar\, founded Fulda\, and became archbishop of Mainz. Kille
  d by pagans at Dokkum in Frisia on 5 June 754.\nAbstinence (Friday). Absti
- nence from meat (no fast)\nPray the day: https://orante.net/o/?2026-06-05
+ nence from meat (no fast)\nLocal norms\, dispensations and transfers: ask 
+ your bishop or pastor.\nPray the day: https://orante.net/o/?2026-06-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3336,7 +3400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20260607
 SUMMARY:⚪ St Norbert\, Bishop & Confessor
@@ -3356,7 +3420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260607
 DTEND;VALUE=DATE:20260608
 SUMMARY:🟢 Sunday II after Pentecost
@@ -3373,7 +3437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260608
 DTEND;VALUE=DATE:20260609
 SUMMARY:🟢 Monday (feria)
@@ -3390,7 +3454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
 SUMMARY:🟢 Tuesday (feria)
@@ -3407,7 +3471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:⚪ St Margaret\, Queen of Scotland\, Widow
@@ -3427,7 +3491,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260611
 DTEND;VALUE=DATE:20260612
 SUMMARY:🔴 St Barnabas\, Apostle
@@ -3447,7 +3511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:⚪ Most Sacred Heart of Jesus
@@ -3457,8 +3521,9 @@ DESCRIPTION:White\, I class\, Time after Pentecost.\nKept on the Friday aft
  ial in 1673–75\; Pius IX extended it to the whole Church in 1856.\nAbsti
  nence (Friday). Abstinence from meat (no fast)\nPlenary indulgence: Act of
   Reparation (Iesu dulcissime) recited publicly. Usual conditions: Confessi
- on\, Communion\, prayer for the Pope\, no attachment to sin.\nPray the day
- : https://orante.net/o/?2026-06-12
+ on\, Communion\, prayer for the Pope\, no attachment to sin.\nLocal norms\
+ , dispensations and transfers: ask your bishop or pastor.\nPray the day: h
+ ttps://orante.net/o/?2026-06-12
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3475,7 +3540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:⚪ St Anthony of Padua\, Confessor & Doctor
@@ -3495,7 +3560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:🟢 Sunday III after Pentecost
@@ -3512,7 +3577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260615
 DTEND;VALUE=DATE:20260616
 SUMMARY:🟢 Monday (feria)
@@ -3529,7 +3594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
 SUMMARY:🟢 Tuesday (feria)
@@ -3546,7 +3611,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
 SUMMARY:⚪ St Gregory Barbarigo\, Bishop & Confessor
@@ -3566,7 +3631,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:⚪ St Ephrem the Syrian\, Deacon\, Confessor & Doctor
@@ -3585,7 +3650,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:⚪ St Juliana Falconieri\, Virgin
@@ -3593,8 +3658,9 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nFlorentine (1270-134
  1)\, niece of a founding Servite\, who established the Servite Third Order
   sisters known as the Mantellate. Unable to swallow the Host when dying\, 
  she is said to have received it miraculously through her breast.\nAbstinen
- ce (Friday). Abstinence from meat (no fast)\nPray the day: https://orante.
- net/o/?2026-06-19
+ ce (Friday). Abstinence from meat (no fast)\nLocal norms\, dispensations a
+ nd transfers: ask your bishop or pastor.\nPray the day: https://orante.net
+ /o/?2026-06-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3611,7 +3677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:🟢 Saturday (feria)
@@ -3628,7 +3694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:🟢 Sunday IV after Pentecost
@@ -3645,7 +3711,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:⚪ St Paulinus\, Bishop & Confessor
@@ -3665,7 +3731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 SUMMARY:🟣 Vigil of St John the Baptist
@@ -3683,7 +3749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:⚪ Nativity of St John the Baptist
@@ -3708,7 +3774,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260625
 DTEND;VALUE=DATE:20260626
 SUMMARY:⚪ St William\, Abbot
@@ -3727,7 +3793,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:🔴 Sts John & Paul\, Martyrs
@@ -3735,8 +3801,9 @@ DESCRIPTION:Red\, III class\, Time after Pentecost.\nRoman brothers\, by tr
  adition officers in the household of Constantine's daughter Constantia\, e
  xecuted secretly in their own house under Julian the Apostate in 362. The 
  basilica on the Caelian stands over that house\; both are named in the Rom
- an Canon.\nAbstinence (Friday). Abstinence from meat (no fast)\nPray the d
- ay: https://orante.net/o/?2026-06-26
+ an Canon.\nAbstinence (Friday). Abstinence from meat (no fast)\nLocal norm
+ s\, dispensations and transfers: ask your bishop or pastor.\nPray the day:
+  https://orante.net/o/?2026-06-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3753,7 +3820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:🟢 Saturday (feria)
@@ -3770,7 +3837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:🟢 Sunday V after Pentecost
@@ -3787,7 +3854,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:🔴 Sts Peter & Paul\, Apostles
@@ -3798,7 +3865,8 @@ DESCRIPTION:Red\, I class\, Time after Pentecost.\nJoint feast of Rome's tw
  nited States.\nPlenary indulgence: Devoutly use an object of piety blessed
   by the Pope or a bishop\, adding an approved profession of faith. Usual c
  onditions: Confession\, Communion\, prayer for the Pope\, no attachment to
-  sin.\nPray the day: https://orante.net/o/?2026-06-29
+  sin.\nLocal norms\, dispensations and transfers: ask your bishop or pasto
+ r.\nPray the day: https://orante.net/o/?2026-06-29
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3815,7 +3883,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-06-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:🔴 Commemoration of St Paul\, Apostle
@@ -3835,7 +3903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:🔴 Most Precious Blood of Our Lord Jesus Christ
@@ -3859,7 +3927,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:⚪ Visitation of the Blessed Virgin Mary
@@ -3879,7 +3947,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:🔴 St Irenaeus\, Bishop & Martyr
@@ -3887,7 +3955,8 @@ DESCRIPTION:Red\, III class\, Time after Pentecost.\nBorn in Smyrna about 1
  30\, a hearer of Polycarp\, he became bishop of Lyon in 177 and wrote Agai
  nst Heresies\, the first systematic refutation of Gnosticism. He died abou
  t 202\, traditionally as a martyr.\nAbstinence (Friday). Abstinence from m
- eat (no fast)\nPray the day: https://orante.net/o/?2026-07-03
+ eat (no fast)\nLocal norms\, dispensations and transfers: ask your bishop 
+ or pastor.\nPray the day: https://orante.net/o/?2026-07-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -3904,7 +3973,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:🟢 Saturday (feria)
@@ -3921,7 +3990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:🟢 Sunday VI after Pentecost
@@ -3938,7 +4007,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260706
 DTEND;VALUE=DATE:20260707
 SUMMARY:🟢 Monday (feria)
@@ -3955,7 +4024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260707
 DTEND;VALUE=DATE:20260708
 SUMMARY:⚪ Sts Cyril & Methodius\, Bishops & Confessors
@@ -3975,7 +4044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260708
 DTEND;VALUE=DATE:20260709
 SUMMARY:⚪ St Elizabeth\, Queen of Portugal\, Widow
@@ -3995,7 +4064,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:🟢 Thursday (feria)
@@ -4012,7 +4081,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 SUMMARY:🔴 Seven Holy Brothers\, Martyrs\, & Sts Rufina & Secunda\, Virgi
@@ -4021,8 +4090,9 @@ DESCRIPTION:Red\, III class\, Time after Pentecost.\nThe seven brothers\, b
  y tradition sons of St Felicitas\, were martyred at Rome about 162 under A
  ntoninus Pius and buried in four different cemeteries. Rufina and Secunda\
  , Roman sisters\, died under Valerian about 257 on the Via Cornelia.\nAbst
- inence (Friday). Abstinence from meat (no fast)\nPray the day: https://ora
- nte.net/o/?2026-07-10
+ inence (Friday). Abstinence from meat (no fast)\nLocal norms\, dispensatio
+ ns and transfers: ask your bishop or pastor.\nPray the day: https://orante
+ .net/o/?2026-07-10
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4041,7 +4111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:🟢 Saturday (feria)
@@ -4058,7 +4128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:🟢 Sunday VII after Pentecost
@@ -4075,7 +4145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260714
 SUMMARY:🟢 Monday (feria)
@@ -4092,7 +4162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:⚪ St Bonaventure\, Bishop\, Confessor & Doctor
@@ -4112,7 +4182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
 SUMMARY:⚪ St Henry\, Emperor\, Confessor
@@ -4131,7 +4201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:🟢 Thursday (feria)
@@ -4148,13 +4218,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:🟢 Friday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nAbstinence (Friday). 
- Abstinence from meat (no fast)\nPray the day: https://orante.net/o/?2026-0
- 7-17
+ Abstinence from meat (no fast)\nLocal norms\, dispensations and transfers:
+  ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-07-1
+ 7
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4171,7 +4242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:⚪ St Camillus de Lellis\, Confessor
@@ -4191,7 +4262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:🟢 Sunday VIII after Pentecost
@@ -4208,7 +4279,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 SUMMARY:⚪ St Jerome Emiliani\, Confessor
@@ -4228,7 +4299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:⚪ St Lawrence of Brindisi\, Confessor & Doctor
@@ -4248,7 +4319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:⚪ St Mary Magdalen\, Penitent
@@ -4268,7 +4339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:🔴 St Apollinaris\, Bishop & Martyr
@@ -4288,13 +4359,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:🟢 Friday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nAbstinence (Friday). 
- Abstinence from meat (no fast)\nPray the day: https://orante.net/o/?2026-0
- 7-24
+ Abstinence from meat (no fast)\nLocal norms\, dispensations and transfers:
+  ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-07-2
+ 4
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4311,7 +4383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:🔴 St James\, Apostle
@@ -4331,7 +4403,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:🟢 Sunday IX after Pentecost
@@ -4348,7 +4420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260727
 DTEND;VALUE=DATE:20260728
 SUMMARY:🟢 Monday (feria)
@@ -4365,7 +4437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260728
 DTEND;VALUE=DATE:20260729
 SUMMARY:🔴 Sts Nazarius & Celsus\, Martyrs\, Victor I\, Pope & Martyr\, &
@@ -4387,7 +4459,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260729
 DTEND;VALUE=DATE:20260730
 SUMMARY:⚪ St Martha\, Virgin
@@ -4407,7 +4479,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:🟢 Thursday (feria)
@@ -4424,7 +4496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-07-31@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:⚪ St Ignatius of Loyola\, Confessor
@@ -4432,7 +4504,8 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nBasque courtier and
  soldier (1491-1556)\, wounded at Pamplona in 1521\, whose convalescent rea
  ding turned him to God. He wrote the Spiritual Exercises and founded the S
  ociety of Jesus\, approved in 1540.\nAbstinence (Friday). Abstinence from 
- meat (no fast)\nPray the day: https://orante.net/o/?2026-07-31
+ meat (no fast)\nLocal norms\, dispensations and transfers: ask your bishop
+  or pastor.\nPray the day: https://orante.net/o/?2026-07-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4449,7 +4522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:🟢 Saturday (feria)
@@ -4466,14 +4539,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:🟢 Sunday X after Pentecost
 DESCRIPTION:Green\, II class\, Time after Pentecost.\nPlenary indulgence: P
  ortiuncula: visit the parish church (or a Franciscan church)\; Pater & Cre
  do. Usual conditions: Confession\, Communion\, prayer for the Pope\, no at
- tachment to sin.\nPray the day: https://orante.net/o/?2026-08-02
+ tachment to sin.\nLocal norms\, dispensations and transfers: ask your bish
+ op or pastor.\nPray the day: https://orante.net/o/?2026-08-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4485,7 +4559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:🟢 Monday (feria)
@@ -4502,7 +4576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260804
 DTEND;VALUE=DATE:20260805
 SUMMARY:⚪ St Dominic\, Confessor
@@ -4521,7 +4595,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:⚪ Dedication of the Basilica of St Mary Major
@@ -4541,7 +4615,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260806
 DTEND;VALUE=DATE:20260807
 SUMMARY:⚪ Transfiguration of Our Lord Jesus Christ
@@ -4560,15 +4634,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:⚪ St Cajetan\, Confessor
 DESCRIPTION:White\, III class\, Time after Pentecost.\nPriest from Vicenza 
  (1480-1547) who co-founded the Theatines in Rome in 1524 with Gian Pietro 
  Carafa\, the first order of clerks regular\, to reform clerical life. He d
- ied at Naples.\nAbstinence (Friday). Abstinence from meat (no fast)\nPray 
- the day: https://orante.net/o/?2026-08-07
+ ied at Naples.\nAbstinence (Friday). Abstinence from meat (no fast)\nLocal
+  norms\, dispensations and transfers: ask your bishop or pastor.\nPray the
+  day: https://orante.net/o/?2026-08-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4585,7 +4660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:⚪ St John Mary Vianney\, Confessor
@@ -4605,7 +4680,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:🟢 Sunday XI after Pentecost
@@ -4622,7 +4697,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:🔴 St Lawrence\, Deacon & Martyr
@@ -4642,7 +4717,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:🟢 Tuesday (feria)
@@ -4659,7 +4734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:⚪ St Clare\, Virgin
@@ -4679,7 +4754,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260813
 DTEND;VALUE=DATE:20260814
 SUMMARY:🟢 Thursday (feria)
@@ -4696,14 +4771,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:🟣 Vigil of the Assumption
 DESCRIPTION:Violet\, II class\, Time after Pentecost.\nThe eve of the Assum
  ption\, a fast day of the old law\; the Mass looks to Mary taken up body a
- nd soul.\nFast and abstinence (vigil). Fast and complete abstinence\nPray 
- the day: https://orante.net/o/?2026-08-14
+ nd soul.\nFast and abstinence (vigil). Fast and complete abstinence\nLocal
+  norms\, dispensations and transfers: ask your bishop or pastor.\nPray the
+  day: https://orante.net/o/?2026-08-14
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4720,15 +4796,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:⚪ Assumption of the Blessed Virgin Mary
 DESCRIPTION:White\, I class\, Time after Pentecost.\nCommemorates Mary's be
  ing taken body and soul into heaven at the end of her earthly life. Kept i
  n the East by the 6th century and in Rome by the 7th\, it was defined as d
- ogma by Pius XII in 1950.\nHoly day of obligation.\nPray the day: https://
- orante.net/o/?2026-08-15
+ ogma by Pius XII in 1950.\nHoly day of obligation.\nLocal norms\, dispensa
+ tions and transfers: ask your bishop or pastor.\nPray the day: https://ora
+ nte.net/o/?2026-08-15
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4747,7 +4824,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:🟢 Sunday XII after Pentecost
@@ -4764,7 +4841,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:⚪ St Hyacinth\, Confessor
@@ -4783,7 +4860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
 SUMMARY:🟢 Tuesday (feria)
@@ -4800,7 +4877,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:⚪ St John Eudes\, Confessor
@@ -4820,7 +4897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260821
 SUMMARY:⚪ St Bernard\, Abbot & Doctor
@@ -4840,15 +4917,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:⚪ St Jane Frances Frémiot de Chantal\, Widow
 DESCRIPTION:White\, III class\, Time after Pentecost.\nNoblewoman of Dijon 
  (1572-1641)\, widowed with four children in 1601\, who with Francis de Sal
  es founded the Visitation nuns at Annecy in 1610\; eighty-seven houses exi
- sted at her death.\nAbstinence (Friday). Abstinence from meat (no fast)\nP
- ray the day: https://orante.net/o/?2026-08-21
+ sted at her death.\nAbstinence (Friday). Abstinence from meat (no fast)\nL
+ ocal norms\, dispensations and transfers: ask your bishop or pastor.\nPray
+  the day: https://orante.net/o/?2026-08-21
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -4866,7 +4944,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:⚪ Immaculate Heart of the Blessed Virgin Mary
@@ -4886,7 +4964,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:🟢 Sunday XIII after Pentecost
@@ -4903,7 +4981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:🔴 St Bartholomew\, Apostle
@@ -4923,7 +5001,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:⚪ St Louis\, King & Confessor
@@ -4942,7 +5020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:🟢 Wednesday (feria)
@@ -4959,7 +5037,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:⚪ St Joseph Calasanctius\, Confessor
@@ -4979,7 +5057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:⚪ St Augustine\, Bishop\, Confessor & Doctor
@@ -4987,7 +5065,8 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nBorn at Thagaste in
  North Africa in 354\, converted at Milan in 386\, bishop of Hippo from 395
   until his death in 430 during the Vandal siege. His Confessions and City 
  of God shaped all later Western theology.\nAbstinence (Friday). Abstinence
-  from meat (no fast)\nPray the day: https://orante.net/o/?2026-08-28
+  from meat (no fast)\nLocal norms\, dispensations and transfers: ask your 
+ bishop or pastor.\nPray the day: https://orante.net/o/?2026-08-28
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5005,7 +5084,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:🔴 Beheading of St John the Baptist
@@ -5025,7 +5104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:🟢 Sunday XIV after Pentecost
@@ -5042,7 +5121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-08-31@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:⚪ St Raymond Nonnatus\, Confessor
@@ -5062,7 +5141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:🟢 Tuesday (feria)
@@ -5079,7 +5158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:⚪ St Stephen\, King & Confessor
@@ -5099,7 +5178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:⚪ St Pius X\, Pope & Confessor
@@ -5119,13 +5198,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:🟢 Friday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nAbstinence (Friday). 
- Abstinence from meat (no fast)\nPray the day: https://orante.net/o/?2026-0
- 9-04
+ Abstinence from meat (no fast)\nLocal norms\, dispensations and transfers:
+  ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-09-0
+ 4
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5142,7 +5222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:⚪ St Lawrence Justinian\, Bishop & Confessor
@@ -5161,7 +5241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:🟢 Sunday XV after Pentecost
@@ -5178,7 +5258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:🟢 Monday (feria)
@@ -5195,7 +5275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:⚪ Nativity of the Blessed Virgin Mary
@@ -5215,7 +5295,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:🟢 Wednesday (feria)
@@ -5232,7 +5312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:⚪ St Nicholas of Tolentino\, Confessor
@@ -5252,13 +5332,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:🟢 Friday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nAbstinence (Friday). 
- Abstinence from meat (no fast)\nPray the day: https://orante.net/o/?2026-0
- 9-11
+ Abstinence from meat (no fast)\nLocal norms\, dispensations and transfers:
+  ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-09-1
+ 1
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5275,7 +5356,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:⚪ Most Holy Name of Mary
@@ -5295,7 +5376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:🟢 Sunday XVI after Pentecost
@@ -5312,7 +5393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:🔴 Exaltation of the Holy Cross
@@ -5331,7 +5412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:⚪ Seven Sorrows of the Blessed Virgin Mary
@@ -5351,7 +5432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:🔴 Sts Cornelius\, Pope\, & Cyprian\, Bishop\, Martyrs
@@ -5371,7 +5452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:⚪ Impression of the Stigmata of St Francis\, Confessor
@@ -5391,7 +5472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:⚪ St Joseph of Cupertino\, Confessor
@@ -5399,8 +5480,9 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nItalian Conventual F
  ranciscan priest from Apulia (1603-1663)\, slow-witted as a youth\, famed 
  for repeated levitations during Mass and prayer\, which led his superiors 
  to keep him in seclusion for decades. Canonized 1767.\nAbstinence (Friday)
- . Abstinence from meat (no fast)\nPray the day: https://orante.net/o/?2026
- -09-18
+ . Abstinence from meat (no fast)\nLocal norms\, dispensations and transfer
+ s: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-09
+ -18
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5417,7 +5499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:🔴 St Januarius\, Bishop\, & Companions\, Martyrs
@@ -5436,7 +5518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:🟢 Sunday XVII after Pentecost
@@ -5453,7 +5535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:🔴 St Matthew\, Apostle & Evangelist
@@ -5473,7 +5555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:⚪ St Thomas of Villanova\, Bishop & Confessor
@@ -5492,14 +5574,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:🟣 Ember Wednesday of September
 DESCRIPTION:Violet\, II class\, Time after Pentecost.\nThe autumn Ember day
  s\, the oldest of the four\, kept after the Holy Cross for the vintage and
   for ordinations.\nFast and abstinence (Ember day). Fast and complete abst
- inence\nPray the day: https://orante.net/o/?2026-09-23
+ inence\nLocal norms\, dispensations and transfers: ask your bishop or past
+ or.\nPray the day: https://orante.net/o/?2026-09-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5516,7 +5599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
 SUMMARY:🟢 Thursday (feria)
@@ -5533,14 +5616,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:🟣 Ember Friday of September
 DESCRIPTION:Violet\, II class\, Time after Pentecost.\nThe second autumn Em
  ber day\; fast and abstinence\, with Christ at the Pharisee's table.\nFast
-  and abstinence (Ember day). Fast and complete abstinence\nPray the day: h
- ttps://orante.net/o/?2026-09-25
+  and abstinence (Ember day). Fast and complete abstinence\nLocal norms\, d
+ ispensations and transfers: ask your bishop or pastor.\nPray the day: http
+ s://orante.net/o/?2026-09-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5557,14 +5641,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:🟣 Ember Saturday of September
 DESCRIPTION:Violet\, II class\, Time after Pentecost.\nThe autumn ordinatio
  n day\; its lessons recall the Jewish feasts of the seventh month.\nFast a
- nd abstinence (Ember day). Fast and complete abstinence\nPray the day: htt
- ps://orante.net/o/?2026-09-26
+ nd abstinence (Ember day). Fast and complete abstinence\nLocal norms\, dis
+ pensations and transfers: ask your bishop or pastor.\nPray the day: https:
+ //orante.net/o/?2026-09-26
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5581,7 +5666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:🟢 Sunday XVIII after Pentecost
@@ -5598,7 +5683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20260929
 SUMMARY:🔴 St Wenceslaus\, Duke & Martyr
@@ -5618,7 +5703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260929
 DTEND;VALUE=DATE:20260930
 SUMMARY:⚪ Dedication of St Michael the Archangel
@@ -5643,7 +5728,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-09-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:⚪ St Jerome\, Priest\, Confessor & Doctor
@@ -5663,7 +5748,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:🟢 Thursday (feria)
@@ -5680,7 +5765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:⚪ Holy Guardian Angels
@@ -5688,7 +5773,8 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nHonors the angels as
  signed to guard each person\, a belief drawn from Matthew 18:10 and Psalm 
  90. Kept in Spain by the 16th century\; Clement X fixed it on October 2 fo
  r the whole Church in 1670.\nAbstinence (Friday). Abstinence from meat (no
-  fast)\nPray the day: https://orante.net/o/?2026-10-02
+  fast)\nLocal norms\, dispensations and transfers: ask your bishop or past
+ or.\nPray the day: https://orante.net/o/?2026-10-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5705,7 +5791,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:⚪ St Teresa of the Child Jesus\, Virgin
@@ -5725,7 +5811,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:🟢 Sunday XIX after Pentecost
@@ -5742,7 +5828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 SUMMARY:🟢 Monday (feria)
@@ -5759,7 +5845,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:⚪ St Bruno\, Confessor
@@ -5779,7 +5865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:⚪ Our Lady of the Rosary
@@ -5799,7 +5885,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:⚪ St Bridget\, Widow
@@ -5819,7 +5905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:⚪ St John Leonardi\, Confessor
@@ -5827,7 +5913,8 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nPharmacist's apprent
  ice turned priest of Lucca (1541-1609)\; founded the Clerks Regular of the
   Mother of God in 1574 and helped start the college that became Propaganda
   Fide. Died in Rome nursing plague victims.\nAbstinence (Friday). Abstinen
- ce from meat (no fast)\nPray the day: https://orante.net/o/?2026-10-09
+ ce from meat (no fast)\nLocal norms\, dispensations and transfers: ask you
+ r bishop or pastor.\nPray the day: https://orante.net/o/?2026-10-09
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5844,7 +5931,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:⚪ St Francis Borgia\, Confessor
@@ -5864,7 +5951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:🟢 Sunday XX after Pentecost
@@ -5881,7 +5968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:🟢 Monday (feria)
@@ -5898,7 +5985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:⚪ St Edward\, King & Confessor
@@ -5917,7 +6004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:🔴 St Callistus I\, Pope & Martyr
@@ -5937,7 +6024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:⚪ St Teresa of Jesus (of Ávila)\, Virgin
@@ -5957,15 +6044,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:⚪ St Hedwig\, Widow
 DESCRIPTION:White\, III class\, Time after Pentecost.\nBavarian-born duches
  s of Silesia (about 1174-1243)\, wife of Henry the Bearded\; founded the C
  istercian convent at Trebnitz and retired there after his death in 1238. C
- anonized 1267.\nAbstinence (Friday). Abstinence from meat (no fast)\nPray 
- the day: https://orante.net/o/?2026-10-16
+ anonized 1267.\nAbstinence (Friday). Abstinence from meat (no fast)\nLocal
+  norms\, dispensations and transfers: ask your bishop or pastor.\nPray the
+  day: https://orante.net/o/?2026-10-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -5982,7 +6070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:⚪ St Margaret Mary Alacoque\, Virgin
@@ -6002,7 +6090,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:🟢 Sunday XXI after Pentecost
@@ -6019,7 +6107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:⚪ St Peter of Alcántara\, Confessor
@@ -6039,7 +6127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:⚪ St John Cantius\, Confessor
@@ -6059,7 +6147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:🟢 Wednesday (feria)
@@ -6076,7 +6164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:🟢 Thursday (feria)
@@ -6093,7 +6181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:⚪ St Anthony Mary Claret\, Bishop & Confessor
@@ -6101,7 +6189,8 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nCatalan weaver's son
   and preacher (1807-1870)\; founded the Claretian missionaries in 1849\, w
  as archbishop of Santiago de Cuba 1850 to 1857 and confessor to Queen Isab
  ella II\, and died in exile in France.\nAbstinence (Friday). Abstinence fr
- om meat (no fast)\nPray the day: https://orante.net/o/?2026-10-23
+ om meat (no fast)\nLocal norms\, dispensations and transfers: ask your bis
+ hop or pastor.\nPray the day: https://orante.net/o/?2026-10-23
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6119,7 +6208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:⚪ St Raphael the Archangel
@@ -6139,7 +6228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:⚪ Our Lord Jesus Christ the King
@@ -6148,7 +6237,8 @@ DESCRIPTION:White\, I class\, Time after Pentecost.\nChrist's kingship over
  before All Saints.\nPlenary indulgence: Act of Dedication of the Human Rac
  e to Christ the King (Iesu dulcissime Redemptor) recited publicly. Usual c
  onditions: Confession\, Communion\, prayer for the Pope\, no attachment to
-  sin.\nPray the day: https://orante.net/o/?2026-10-25
+  sin.\nLocal norms\, dispensations and transfers: ask your bishop or pasto
+ r.\nPray the day: https://orante.net/o/?2026-10-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6160,7 +6250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:🟢 Monday (feria)
@@ -6177,7 +6267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:🟢 Tuesday (feria)
@@ -6194,7 +6284,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:🔴 Sts Simon & Jude\, Apostles
@@ -6214,7 +6304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:🟢 Thursday (feria)
@@ -6231,13 +6321,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:🟢 Friday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nAbstinence (Friday). 
- Abstinence from meat (no fast)\nPray the day: https://orante.net/o/?2026-1
- 0-30
+ Abstinence from meat (no fast)\nLocal norms\, dispensations and transfers:
+  ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-10-3
+ 0
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6254,13 +6345,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-10-31@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:🟢 Saturday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nFast and abstinence (
- Vigil of All Saints). Fast and complete abstinence\nPray the day: https://
- orante.net/o/?2026-10-31
+ Vigil of All Saints). Fast and complete abstinence\nLocal norms\, dispensa
+ tions and transfers: ask your bishop or pastor.\nPray the day: https://ora
+ nte.net/o/?2026-10-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6277,7 +6369,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:⚪ All Saints
@@ -6287,8 +6379,9 @@ DESCRIPTION:White\, I class\, Time after Pentecost.\nHonors all the saints\
  ance to the whole Church about 835.\nPlenary indulgence: Visit a cemetery 
  and pray\, even only mentally\, for the dead (1–8 Nov). Applicable only 
  to the souls in Purgatory. Usual conditions: Confession\, Communion\, pray
- er for the Pope\, no attachment to sin.\nPray the day: https://orante.net/
- o/?2026-11-01
+ er for the Pope\, no attachment to sin.\nLocal norms\, dispensations and t
+ ransfers: ask your bishop or pastor.\nPray the day: https://orante.net/o/?
+ 2026-11-01
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6300,7 +6393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:⚫ Commemoration of All the Faithful Departed (All Souls)
@@ -6311,8 +6404,9 @@ DESCRIPTION:Black\, I class\, Time after Pentecost.\nPrayer for the dead in
  rgatory. Usual conditions: Confession\, Communion\, prayer for the Pope\, 
  no attachment to sin.\nPlenary indulgence: Visit a church or oratory\; Pat
  er & Credo. Applicable only to the souls in Purgatory. Usual conditions: C
- onfession\, Communion\, prayer for the Pope\, no attachment to sin.\nPray 
- the day: https://orante.net/o/?2026-11-02
+ onfession\, Communion\, prayer for the Pope\, no attachment to sin.\nLocal
+  norms\, dispensations and transfers: ask your bishop or pastor.\nPray the
+  day: https://orante.net/o/?2026-11-02
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6330,15 +6424,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:🟢 Tuesday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nPlenary indulgence: V
  isit a cemetery and pray\, even only mentally\, for the dead (1–8 Nov). 
  Applicable only to the souls in Purgatory. Usual conditions: Confession\, 
- Communion\, prayer for the Pope\, no attachment to sin.\nPray the day: htt
- ps://orante.net/o/?2026-11-03
+ Communion\, prayer for the Pope\, no attachment to sin.\nLocal norms\, dis
+ pensations and transfers: ask your bishop or pastor.\nPray the day: https:
+ //orante.net/o/?2026-11-03
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6350,7 +6445,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:⚪ St Charles Borromeo\, Bishop & Confessor
@@ -6360,8 +6455,9 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nCardinal-nephew of P
  , synods and visitations. Nursed Milan through the plague of 1576.\nPlenar
  y indulgence: Visit a cemetery and pray\, even only mentally\, for the dea
  d (1–8 Nov). Applicable only to the souls in Purgatory. Usual conditions
- : Confession\, Communion\, prayer for the Pope\, no attachment to sin.\nPr
- ay the day: https://orante.net/o/?2026-11-04
+ : Confession\, Communion\, prayer for the Pope\, no attachment to sin.\nLo
+ cal norms\, dispensations and transfers: ask your bishop or pastor.\nPray 
+ the day: https://orante.net/o/?2026-11-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6373,15 +6469,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🟢 Thursday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nPlenary indulgence: V
  isit a cemetery and pray\, even only mentally\, for the dead (1–8 Nov). 
  Applicable only to the souls in Purgatory. Usual conditions: Confession\, 
- Communion\, prayer for the Pope\, no attachment to sin.\nPray the day: htt
- ps://orante.net/o/?2026-11-05
+ Communion\, prayer for the Pope\, no attachment to sin.\nLocal norms\, dis
+ pensations and transfers: ask your bishop or pastor.\nPray the day: https:
+ //orante.net/o/?2026-11-05
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6393,7 +6490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:🟢 Friday (feria)
@@ -6401,8 +6498,9 @@ DESCRIPTION:Green\, IV class\, Time after Pentecost.\nAbstinence (Friday).
  Abstinence from meat (no fast)\nPlenary indulgence: Visit a cemetery and p
  ray\, even only mentally\, for the dead (1–8 Nov). Applicable only to th
  e souls in Purgatory. Usual conditions: Confession\, Communion\, prayer fo
- r the Pope\, no attachment to sin.\nPray the day: https://orante.net/o/?20
- 26-11-06
+ r the Pope\, no attachment to sin.\nLocal norms\, dispensations and transf
+ ers: ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-
+ 11-06
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6419,15 +6517,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:🟢 Saturday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nPlenary indulgence: V
  isit a cemetery and pray\, even only mentally\, for the dead (1–8 Nov). 
  Applicable only to the souls in Purgatory. Usual conditions: Confession\, 
- Communion\, prayer for the Pope\, no attachment to sin.\nPray the day: htt
- ps://orante.net/o/?2026-11-07
+ Communion\, prayer for the Pope\, no attachment to sin.\nLocal norms\, dis
+ pensations and transfers: ask your bishop or pastor.\nPray the day: https:
+ //orante.net/o/?2026-11-07
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6439,7 +6538,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:🟢 Sunday V after Epiphany (resumed\; Sunday XXIV after Pentecost
@@ -6447,8 +6546,9 @@ SUMMARY:🟢 Sunday V after Epiphany (resumed\; Sunday XXIV after Pentecost
 DESCRIPTION:Green\, II class\, Time after Pentecost.\nPlenary indulgence: V
  isit a cemetery and pray\, even only mentally\, for the dead (1–8 Nov). 
  Applicable only to the souls in Purgatory. Usual conditions: Confession\, 
- Communion\, prayer for the Pope\, no attachment to sin.\nPray the day: htt
- ps://orante.net/o/?2026-11-08
+ Communion\, prayer for the Pope\, no attachment to sin.\nLocal norms\, dis
+ pensations and transfers: ask your bishop or pastor.\nPray the day: https:
+ //orante.net/o/?2026-11-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6461,7 +6561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:⚪ Dedication of the Archbasilica of the Most Holy Saviour (Latera
@@ -6483,7 +6583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:⚪ St Andrew Avellino\, Confessor
@@ -6503,7 +6603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:⚪ St Martin\, Bishop & Confessor
@@ -6523,7 +6623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:🔴 St Martin I\, Pope & Martyr
@@ -6543,7 +6643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:⚪ St Frances Xavier Cabrini\, Virgin
@@ -6551,8 +6651,9 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nFounded the Missiona
  ry Sisters of the Sacred Heart in Lombardy in 1880 (1850-1917)\; sent by L
  eo XIII to Italian immigrants in New York in 1889\, she opened 67 schools\
  , hospitals and orphanages. First United States citizen canonized (1946).\
- nAbstinence (Friday). Abstinence from meat (no fast)\nPray the day: https:
- //orante.net/o/?2026-11-13
+ nAbstinence (Friday). Abstinence from meat (no fast)\nLocal norms\, dispen
+ sations and transfers: ask your bishop or pastor.\nPray the day: https://o
+ rante.net/o/?2026-11-13
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6569,7 +6670,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:🔴 St Josaphat\, Bishop & Martyr
@@ -6589,7 +6690,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:🟢 Sunday VI after Epiphany (resumed\; Sunday XXV after Pentecost
@@ -6608,7 +6709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:⚪ St Gertrude\, Virgin
@@ -6628,7 +6729,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:⚪ St Gregory Thaumaturgus\, Bishop & Confessor
@@ -6648,7 +6749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:⚪ Dedication of the Basilicas of Sts Peter & Paul
@@ -6668,7 +6769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:⚪ St Elizabeth of Hungary\, Widow
@@ -6688,7 +6789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:⚪ St Felix of Valois\, Confessor
@@ -6696,7 +6797,8 @@ DESCRIPTION:White\, III class\, Time after Pentecost.\nHermit of the Valois
   region (1127-1212) who with St John of Matha founded the Trinitarian Orde
  r at Cerfroid in 1198 to ransom Christian captives. His life is known most
  ly from later Trinitarian tradition.\nAbstinence (Friday). Abstinence from
-  meat (no fast)\nPray the day: https://orante.net/o/?2026-11-20
+  meat (no fast)\nLocal norms\, dispensations and transfers: ask your bisho
+ p or pastor.\nPray the day: https://orante.net/o/?2026-11-20
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6713,7 +6815,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:⚪ Presentation of the Blessed Virgin Mary
@@ -6733,7 +6835,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:🟢 Last Sunday after Pentecost (XXIV)
@@ -6751,7 +6853,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:🔴 St Clement I\, Pope & Martyr
@@ -6771,7 +6873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:⚪ St John of the Cross\, Confessor & Doctor
@@ -6791,7 +6893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:🔴 St Catherine\, Virgin & Martyr
@@ -6811,7 +6913,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:⚪ St Sylvester\, Abbot
@@ -6831,13 +6933,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:🟢 Friday (feria)
 DESCRIPTION:Green\, IV class\, Time after Pentecost.\nAbstinence (Friday). 
- Abstinence from meat (no fast)\nPray the day: https://orante.net/o/?2026-1
- 1-27
+ Abstinence from meat (no fast)\nLocal norms\, dispensations and transfers:
+  ask your bishop or pastor.\nPray the day: https://orante.net/o/?2026-11-2
+ 7
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6854,7 +6957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:🟢 Saturday (feria)
@@ -6871,7 +6974,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:🟣 Sunday I of Advent
@@ -6888,7 +6991,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-11-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:🔴 St Andrew\, Apostle
@@ -6908,7 +7011,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-01@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:🟣 Tuesday of Advent
@@ -6925,7 +7028,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-02@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🔴 St Bibiana\, Virgin & Martyr
@@ -6944,7 +7047,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-03@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:⚪ St Francis Xavier\, Confessor
@@ -6964,15 +7067,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-04@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:⚪ St Peter Chrysologus\, Bishop\, Confessor & Doctor
 DESCRIPTION:White\, III class\, Advent.\nBishop of Ravenna\, then the imper
  ial capital\, from about 433 to 450\; surnamed golden-worded for his short
  \, plain sermons\, some 180 of which survive. Declared Doctor in 1729.\nAb
- stinence (Friday). Abstinence from meat (no fast)\nPray the day: https://o
- rante.net/o/?2026-12-04
+ stinence (Friday). Abstinence from meat (no fast)\nLocal norms\, dispensat
+ ions and transfers: ask your bishop or pastor.\nPray the day: https://oran
+ te.net/o/?2026-12-04
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -6991,7 +7095,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-05@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:🟣 Saturday of Advent
@@ -7008,7 +7112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-06@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:🟣 Sunday II of Advent
@@ -7025,7 +7129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-07@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:⚪ St Ambrose\, Bishop\, Confessor & Doctor
@@ -7045,7 +7149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-08@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:⚪ Immaculate Conception of the Blessed Virgin Mary (Patroness of 
@@ -7054,7 +7158,8 @@ DESCRIPTION:White\, I class\, Advent.\nCelebrates Mary's preservation from
  original sin from the first moment of her conception\, defined as dogma by
   Pius IX in 1854. Clement XI made the feast universal in 1708\; the US bis
  hops placed the country under this title in 1846.\nHoly day of obligation.
- \nPray the day: https://orante.net/o/?2026-12-08
+ \nLocal norms\, dispensations and transfers: ask your bishop or pastor.\nP
+ ray the day: https://orante.net/o/?2026-12-08
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -7073,7 +7178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-09@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🟣 Wednesday of Advent
@@ -7090,7 +7195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-10@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🟣 Thursday of Advent
@@ -7107,7 +7212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-11@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:⚪ St Damasus I\, Pope & Confessor
@@ -7115,7 +7220,8 @@ DESCRIPTION:White\, III class\, Advent.\nPope from 366 to 384 after a viole
  ntly contested election\; commissioned Jerome's revision of the Latin Bibl
  e\, adorned the martyrs' tombs in the catacombs with verse inscriptions\, 
  and pressed the claims of the Roman see.\nAbstinence (Friday). Abstinence 
- from meat (no fast)\nPray the day: https://orante.net/o/?2026-12-11
+ from meat (no fast)\nLocal norms\, dispensations and transfers: ask your b
+ ishop or pastor.\nPray the day: https://orante.net/o/?2026-12-11
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -7132,7 +7238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-12@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:⚪ Our Lady of Guadalupe
@@ -7152,7 +7258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-13@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:🩷 Sunday III of Advent (Gaudete)
@@ -7169,7 +7275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-14@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:🟣 Monday of Advent
@@ -7186,7 +7292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-15@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🟣 Tuesday of Advent
@@ -7203,14 +7309,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-16@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🟣 Ember Wednesday of Advent
 DESCRIPTION:Violet\, II class\, Advent.\nThe winter Ember days\, after St L
  ucy\; the Gospel is the Annunciation\, the Rorate Mass of Advent.\nFast an
- d abstinence (Ember day). Fast and complete abstinence\nPray the day: http
- s://orante.net/o/?2026-12-16
+ d abstinence (Ember day). Fast and complete abstinence\nLocal norms\, disp
+ ensations and transfers: ask your bishop or pastor.\nPray the day: https:/
+ /orante.net/o/?2026-12-16
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -7227,7 +7334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-17@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🟣 Thursday of Advent
@@ -7244,14 +7351,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-18@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🟣 Ember Friday of Advent
 DESCRIPTION:Violet\, II class\, Advent.\nFast and abstinence in Advent\; th
  e Gospel is the Visitation\, Mary with Elizabeth in the hill country.\nFas
- t and abstinence (Ember day). Fast and complete abstinence\nPray the day: 
- https://orante.net/o/?2026-12-18
+ t and abstinence (Ember day). Fast and complete abstinence\nLocal norms\, 
+ dispensations and transfers: ask your bishop or pastor.\nPray the day: htt
+ ps://orante.net/o/?2026-12-18
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -7268,14 +7376,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-19@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:🟣 Ember Saturday of Advent
 DESCRIPTION:Violet\, II class\, Advent.\nThe winter ordination day with its
   five prophecies\, the last of the Ember Saturdays before Christmas.\nFast
-  and abstinence (Ember day). Fast and complete abstinence\nPray the day: h
- ttps://orante.net/o/?2026-12-19
+  and abstinence (Ember day). Fast and complete abstinence\nLocal norms\, d
+ ispensations and transfers: ask your bishop or pastor.\nPray the day: http
+ s://orante.net/o/?2026-12-19
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -7292,7 +7401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-20@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:🟣 Sunday IV of Advent
@@ -7309,7 +7418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-21@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:🔴 St Thomas\, Apostle
@@ -7329,7 +7438,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-22@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🟣 Tuesday of Advent
@@ -7346,7 +7455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-23@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🟣 Wednesday of Advent
@@ -7363,14 +7472,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-24@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🟣 Vigil of the Nativity
 DESCRIPTION:Violet\, I class\, Advent.\nChristmas Eve\, a fast and abstinen
  ce day of the old law\; the Mass is violet and the Martyrology announces t
  he Birth at Prime.\nFast and abstinence (vigil). Fast and complete abstine
- nce\nPray the day: https://orante.net/o/?2026-12-24
+ nce\nLocal norms\, dispensations and transfers: ask your bishop or pastor.
+ \nPray the day: https://orante.net/o/?2026-12-24
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -7387,14 +7497,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-25@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:⚪ Nativity of Our Lord Jesus Christ
 DESCRIPTION:White\, I class\, Christmastide.\nThe Birth of Christ at Bethle
  hem\, kept at Rome on 25 December by 336\; three Masses\, at Midnight\, at
-  Dawn and in the Day.\nHoly day of obligation.\nPray the day: https://oran
- te.net/o/?2026-12-25
+  Dawn and in the Day.\nHoly day of obligation.\nLocal norms\, dispensation
+ s and transfers: ask your bishop or pastor.\nPray the day: https://orante.
+ net/o/?2026-12-25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
@@ -7413,7 +7524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-26@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🔴 St Stephen\, Protomartyr
@@ -7433,7 +7544,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-27@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:⚪ Sunday within the Octave of the Nativity
@@ -7450,7 +7561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-28@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🔴 Holy Innocents\, Martyrs
@@ -7469,7 +7580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-29@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:⚪ Day within the Octave of the Nativity
@@ -7487,7 +7598,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-30@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:⚪ Day within the Octave of the Nativity
@@ -7505,7 +7616,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feast-2026-12-31@orante
-DTSTAMP:20261225T175707Z
+DTSTAMP:20261225T180812Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:⚪ Day within the Octave of the Nativity
@@ -7513,7 +7624,8 @@ DESCRIPTION:White\, II class\, Christmastide.\nThe octave of Christmas\; th
  e Mass is that of the Day\, with the Gospel of the Word made flesh.\nPlena
  ry indulgence: Te Deum sung or recited publicly in thanksgiving. Usual con
  ditions: Confession\, Communion\, prayer for the Pope\, no attachment to s
- in.\nPray the day: https://orante.net/o/?2026-12-31
+ in.\nLocal norms\, dispensations and transfers: ask your bishop or pastor.
+ \nPray the day: https://orante.net/o/?2026-12-31
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
 CATEGORIES:Orante/Feasts
