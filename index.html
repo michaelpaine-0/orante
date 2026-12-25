@@ -375,17 +375,21 @@ function place(){
   draw();
 }
 const first=document.getElementById("today");function onScroll(){top.classList.toggle("paper",first.getBoundingClientRect().top<70)}
-/* the reveal: a soft window onto the Crucified, placed so His feet rest on the Host */
-function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);if(!ptr||!frame||!christ.complete||shown<=0)return;
-  const {s,x,y}=frame;const hx=x+PLATE.host[0]*PLATE.w*s,hy=y+PLATE.host[1]*PLATE.h*s;
-  const ch=CHRIST.h*PLATE.h*s,cw=ch*CHRIST.aspect,cx=hx-CHRIST.feet[0]*cw,cy=hy-CHRIST.feet[1]*ch;
-  /* the figure appears as itself: its own alpha is the edge, so the reveal hugs the body. How near the pointer is to the figure sets how present it is. */
-  const dxp=Math.max(cx-ptr.x,0,ptr.x-(cx+cw)),dyp=Math.max(cy-ptr.y,0,ptr.y-(cy+ch)),dist=Math.hypot(dxp,dyp),R=Math.min(W,H)*(touch?.22:.12),t=Math.min(1,dist/R),near=1-t*t*(3-2*t);
-  if(near<=0)return;
-  ctx.save();ctx.globalAlpha=shown*near*.96;ctx.filter="blur("+Math.max(.7,s*.75).toFixed(2)+"px) saturate(.92)";/* soften to the plate's own sharpness: one plate pixel covers s screen pixels */
-  ctx.drawImage(christ,cx,cy,cw,ch);ctx.restore()}
-let tgt=null,raf=0;function tick(){const k=.18;if(tgt){ptr=ptr?{x:ptr.x+(tgt.x-ptr.x)*k,y:ptr.y+(tgt.y-ptr.y)*k}:tgt;shown=Math.min(1,shown+.08)}else{shown=Math.max(0,shown-.08)}
-  draw();if((tgt||shown>0))raf=requestAnimationFrame(tick);else raf=0}
+/* the reveal: the pointer rubs a small soft patch into a memory layer; the patch builds while held, lingers, then fades.
+   Only the figure's own pixels show through it, so each patch is cut to the body's outline. Seeing the whole takes moving over it. */
+const mem=document.createElement("canvas"),mx=mem.getContext("2d");let life=0;
+function figure(){const {s,x,y}=frame;const hx=x+PLATE.host[0]*PLATE.w*s,hy=y+PLATE.host[1]*PLATE.h*s;const ch=CHRIST.h*PLATE.h*s,cw=ch*CHRIST.aspect;return{s,cx:hx-CHRIST.feet[0]*cw,cy:hy-CHRIST.feet[1]*ch,cw,ch}}
+function draw(){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);if(!frame||!christ.complete||life<=0)return;
+  const f=figure();ctx.save();ctx.filter="blur("+Math.max(.7,f.s*.75).toFixed(2)+"px) saturate(.92)";ctx.globalAlpha=.96;ctx.drawImage(christ,f.cx,f.cy,f.cw,f.ch);ctx.restore();
+  ctx.save();ctx.globalCompositeOperation="destination-in";ctx.drawImage(mem,0,0,W,H);ctx.restore()}
+function rub(){if(mem.width!==Math.ceil(W/2)||mem.height!==Math.ceil(H/2)){mem.width=Math.ceil(W/2);mem.height=Math.ceil(H/2)}
+  /* fade what was revealed: about 6 seconds to nothing */
+  mx.globalCompositeOperation="destination-out";mx.fillStyle="rgba(0,0,0,.010)";mx.fillRect(0,0,mem.width,mem.height);
+  if(tgt&&ptr&&frame){const f=figure(),r=f.ch*(touch?.16:.11)/2,px=ptr.x/2,py=(ptr.y-(touch?f.ch*.12:0))/2;/* on touch the patch sits above the finger */
+    const g=mx.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,"rgba(0,0,0,.20)");g.addColorStop(.6,"rgba(0,0,0,.10)");g.addColorStop(1,"rgba(0,0,0,0)");
+    mx.globalCompositeOperation="source-over";mx.fillStyle=g;mx.beginPath();mx.arc(px,py,r,0,7);mx.fill();life=520}}
+let tgt=null,raf=0;function tick(){const k=.22;if(tgt)ptr=ptr?{x:ptr.x+(tgt.x-ptr.x)*k,y:ptr.y+(tgt.y-ptr.y)*k}:tgt;
+  rub();if(life>0)life--;draw();if(tgt||life>0)raf=requestAnimationFrame(tick);else{raf=0;mx.clearRect(0,0,mem.width,mem.height);draw()}}
 const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
 stage.addEventListener("pointermove",e=>{if(e.pointerType==="touch")return;touch=false;const b=stage.getBoundingClientRect();tgt={x:e.clientX-b.left,y:e.clientY-b.top};kick()});
 stage.addEventListener("pointerleave",()=>{tgt=null;kick()});
