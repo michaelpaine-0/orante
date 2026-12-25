@@ -43,7 +43,7 @@ const doMass=dt=>DO+"missa/missa.pl?date="+doDate(dt)+"&date1="+doDate(dt)+"&com
 const doHour=(dt,h)=>DO+"horas/Pofficium.pl?date1="+doDate(dt)+"&command=pray"+h+DOV;
 const prayLines=dt=>["Mass propers (Divinum Officium): "+doMass(dt),"Lauds: "+doHour(dt,"Laudes"),"Vespers: "+doHour(dt,"Vesperae"),"Compline: "+doHour(dt,"Completorium")];
 /* Novus Ordo (USCCB) for the same day, so Mass-goers can see both calendars */
-let NOVUS={};try{NOVUS=JSON.parse(fs.readFileSync(path.join(__dirname,"novus-2026.json"),"utf8"))}catch(e){}
+let NOVUS={};years.forEach(y=>{try{Object.assign(NOVUS,JSON.parse(fs.readFileSync(path.join(__dirname,"novus-"+y+".json"),"utf8")))}catch(e){}});
 const novusLines=iso=>{const n=NOVUS[iso];if(!n)return[];const cap=w=>w?w.charAt(0).toUpperCase()+w.slice(1):"";const L=["Novus Ordo (USCCB): "+n.name+" · "+n.rank+" · "+n.color+(n.opt.length?" · optional: "+n.opt.join("; "):"")];
   if(n.hdo)L.push("Novus Ordo: holy day of obligation (USA).");if(n.note)L.push("Novus Ordo: "+n.note);if(n.fast)L.push("Novus Ordo: "+n.fast);return L};
 const saintLines=(names,y)=>{if(y!==2026)return[];const out=[];names.forEach(n=>{const x=SAINTS[n];if(!x)return;const who=n.replace(/,.*$/,"");
@@ -58,7 +58,7 @@ years.forEach(y=>{
     const r=E.computeDay(dt,Y,opts);
     const sw={white:"⚪",red:"🔴",green:"🟢",violet:"🟣",rose:"🩷",black:"⚫"}[r.color]||"";
     const cap=w=>w.charAt(0).toUpperCase()+w.slice(1);
-    const sx=(y===2026)?SAINTS[r.cel.name]:null;
+    const sx=SAINTS[r.cel.name];
     const fastS=r.fast==="fastabs"?"Fast and abstinence":r.fast==="fast"?"Fast":r.fast==="abs"?"Abstinence":null;
     const why=r.ember?"Ember day":r.vigil||/Vigil/.test(r.cel.name)?"vigil":(m===10&&d===31)?"Vigil of All Saints":r.fast==="abs"?"Friday":"Lent";
     const hdo=r.univHDO&&!r.isSunday?(r.usHDO?"Holy day of obligation.":"Holy day on the universal list; not binding in the United States."):null;
@@ -70,7 +70,13 @@ years.forEach(y=>{
     const binds=[hdo?(r.usHDO?"Holy Day of Obligation":"Holy Day on the universal list, not binding in the United States"):null,fastS?fastS.replace(/ abs/," Abs"):null].filter(Boolean).join(", ");
     const nu=r.cel.kind==="feast"?["Solemnity","Feast","Memorial"][r.cel.cls-1]:null;
     const head=sw+" "+r.season+": Class "+["I","II","III","IV"][r.cel.cls-1]+(nu?" ("+nu+")":"")+"."+(binds?" "+binds+".":"");
-    const pts=[sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean);
+    /* the rest of what the Ordo shows for the day: the Mass, the newer calendar, patronage */
+    const mass="At Mass: "+dot(r.massLine)+(r.choice?" "+dot(r.choice):"")+(r.comms.length?" Commemoration"+(r.comms.length>1?"s":"")+": "+r.comms.join("; ")+".":"")+" "+(r.gloria?"Gloria":"No Gloria")+"; "+(r.credo?"Credo":"no Credo")+"; preface "+r.pref.replace(/^Preface of /,"of ").replace(/^Common$/,"common")+".";
+    const marks=[r.ember?"Ember day":null,r.rogation?(r.markers.join("; ")||"Rogation day"):null,r.vigil?"Vigil":null,r.octave?"Within the Octave of "+r.octave:null].filter(Boolean).map(dot).join(" ");
+    const nv=NOVUS[r.iso],nvFast=nv&&nv.fast&&!(/^Friday penance/.test(nv.fast)&&String(nv.rank).toLowerCase()==="solemnity")?nv.fast:null;
+    const novus=nv?"Novus Ordo (USCCB): "+nv.name+", "+nv.rank+(nv.color?", "+nv.color:"")+"."+(nv.hdo?" Holy day of obligation (USA).":"")+(nv.note?" "+dot(nv.note):"")+(nvFast?" "+dot(nvFast):""):null;
+    const patron=[r.cel.name,...r.comms].map(n=>{const x=SAINTS[n];return x&&x.patron_of?n.replace(/,.*$/,"")+": patron of "+x.patron_of+".":null}).filter(Boolean).join(" ");
+    const pts=[sx&&sx.blurb?dot(sx.blurb):null,fastS?dot(E.FASTLAW[r.fast]):null,marks||null,...r.notes.map(dot),mass,novus,patron||null,...indS,(fastS||hdo||indS.length)?local:null].filter(Boolean);
     const desc=[head,...pts.map(t=>"\u2022 "+t),"\u2022 "+pray].join("\n");
     const h=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;");
     const html="<html><body><p>"+h(head)+"</p><ul>"+pts.map(t=>"<li>"+h(t)+"</li>").join("")+'<li><a href="'+link+'">Mass and private devotions</a></li></ul></body></html>';

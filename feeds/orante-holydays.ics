@@ -5,12 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Orante · Holy days
 X-WR-CALDESC:Holy days of obligation\, universal (1917) and US. Years: 2026
+ -2027-2028-2029
 X-APPLE-CALENDAR-COLOR:#B8933B
 REFRESH-INTERVAL;VALUE=DURATION:P1W
 X-PUBLISHED-TTL:P1W
 BEGIN:VEVENT
 UID:hdo-2026-01-01@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
 SUMMARY:✝ Holy day: Octave of the Nativity
@@ -34,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hdo-2026-01-06@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20260106
 DTEND;VALUE=DATE:20260107
 SUMMARY:✝ Holy day: Epiphany of Our Lord (not binding in US)
@@ -58,7 +59,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hdo-2026-03-19@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:✝ Holy day: St Joseph\, Spouse of the Blessed Virgin Mary (not bi
@@ -85,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hdo-2026-05-14@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
 SUMMARY:✝ Holy day: Ascension of Our Lord
@@ -109,7 +110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hdo-2026-06-04@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20260604
 DTEND;VALUE=DATE:20260605
 SUMMARY:✝ Holy day: Corpus Christi (not binding in US)
@@ -133,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hdo-2026-06-29@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 SUMMARY:✝ Holy day: Sts Peter & Paul\, Apostles (not binding in US)
@@ -158,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hdo-2026-08-15@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:✝ Holy day: Assumption of the Blessed Virgin Mary
@@ -184,7 +185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hdo-2026-12-08@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:✝ Holy day: Immaculate Conception of the Blessed Virgin Mary
@@ -210,13 +211,737 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hdo-2026-12-25@orante
-DTSTAMP:20261225T194809Z
+DTSTAMP:20261225T201216Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:✝ Holy day: Nativity of Our Lord\, Jesus Christ
 DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
  k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
  ocal ordinary.\nMass and private devotions: https://orante.net/o/?2026-12-
+ 25
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Nativity of Our Lord\, Je
+ sus Christ
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Nativity of Our Lord\, Jesus
+  Christ
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-01-01@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✝ Holy day: Octave of the Nativity
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2027-01-
+ 01
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Octave of the Nativity
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Octave of the Nativity
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-01-06@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:✝ Holy day: Epiphany of Our Lord (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2027-01-06
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Epiphany of Our Lord
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Epiphany of Our Lord
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-03-19@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:✝ Holy day: St Joseph\, Spouse of the Blessed Virgin Mary (not bi
+ nding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2027-03-19
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: St Joseph\, Spouse of the
+  Blessed Virgin Mary
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: St Joseph\, Spouse of the Bl
+ essed Virgin Mary
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-05-06@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:✝ Holy day: Ascension of Our Lord
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2027-05-
+ 06
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Ascension of Our Lord
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Ascension of Our Lord
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-05-27@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:✝ Holy day: Corpus Christi (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2027-05-27
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Corpus Christi
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Corpus Christi
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-06-29@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:✝ Holy day: Sts Peter & Paul\, Apostles (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2027-06-29
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Sts Peter & Paul\, Apostl
+ es
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Sts Peter & Paul\, Apostles
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-11-01@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:✝ Holy day: All Saints
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2027-11-
+ 01
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: All Saints
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: All Saints
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-12-08@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:✝ Holy day: Immaculate Conception of the Blessed Virgin Mary
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2027-12-
+ 08
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Immaculate Conception of 
+ the Blessed Virgin Mary
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Immaculate Conception of the
+  Blessed Virgin Mary
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2027-12-25@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:✝ Holy day: Nativity of Our Lord\, Jesus Christ
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2027-12-
+ 25
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Nativity of Our Lord\, Je
+ sus Christ
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Nativity of Our Lord\, Jesus
+  Christ
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-01-01@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:✝ Holy day: Octave of the Nativity
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2028-01-
+ 01
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Octave of the Nativity
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Octave of the Nativity
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-01-06@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:✝ Holy day: Epiphany of Our Lord (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2028-01-06
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Epiphany of Our Lord
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Epiphany of Our Lord
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-03-20@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:✝ Holy day: St Joseph\, Spouse of the Blessed Virgin Mary (not bi
+ nding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2028-03-20
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: St Joseph\, Spouse of the
+  Blessed Virgin Mary
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: St Joseph\, Spouse of the Bl
+ essed Virgin Mary
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-05-25@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:✝ Holy day: Ascension of Our Lord
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2028-05-
+ 25
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Ascension of Our Lord
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Ascension of Our Lord
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-06-15@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:✝ Holy day: Corpus Christi (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2028-06-15
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Corpus Christi
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Corpus Christi
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-06-29@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20280629
+DTEND;VALUE=DATE:20280630
+SUMMARY:✝ Holy day: Sts Peter & Paul\, Apostles (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2028-06-29
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Sts Peter & Paul\, Apostl
+ es
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Sts Peter & Paul\, Apostles
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-08-15@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:✝ Holy day: Assumption of the Blessed Virgin Mary
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2028-08-
+ 15
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Assumption of the Blessed
+  Virgin Mary
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Assumption of the Blessed Vi
+ rgin Mary
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-11-01@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+SUMMARY:✝ Holy day: All Saints
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2028-11-
+ 01
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: All Saints
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: All Saints
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-12-08@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20281208
+DTEND;VALUE=DATE:20281209
+SUMMARY:✝ Holy day: Immaculate Conception of the Blessed Virgin Mary
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2028-12-
+ 08
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Immaculate Conception of 
+ the Blessed Virgin Mary
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Immaculate Conception of the
+  Blessed Virgin Mary
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2028-12-25@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:✝ Holy day: Nativity of Our Lord\, Jesus Christ
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2028-12-
+ 25
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Nativity of Our Lord\, Je
+ sus Christ
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Nativity of Our Lord\, Jesus
+  Christ
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-01-01@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:✝ Holy day: Octave of the Nativity
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2029-01-
+ 01
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Octave of the Nativity
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Octave of the Nativity
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-01-06@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20290106
+DTEND;VALUE=DATE:20290107
+SUMMARY:✝ Holy day: Epiphany of Our Lord (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2029-01-06
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Epiphany of Our Lord
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Epiphany of Our Lord
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-03-19@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20290319
+DTEND;VALUE=DATE:20290320
+SUMMARY:✝ Holy day: St Joseph\, Spouse of the Blessed Virgin Mary (not bi
+ nding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2029-03-19
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: St Joseph\, Spouse of the
+  Blessed Virgin Mary
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: St Joseph\, Spouse of the Bl
+ essed Virgin Mary
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-05-10@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20290510
+DTEND;VALUE=DATE:20290511
+SUMMARY:✝ Holy day: Ascension of Our Lord
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2029-05-
+ 10
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Ascension of Our Lord
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Ascension of Our Lord
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-05-31@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20290531
+DTEND;VALUE=DATE:20290601
+SUMMARY:✝ Holy day: Corpus Christi (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2029-05-31
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Corpus Christi
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Corpus Christi
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-06-29@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20290629
+DTEND;VALUE=DATE:20290630
+SUMMARY:✝ Holy day: Sts Peter & Paul\, Apostles (not binding in US)
+DESCRIPTION:Holy day on the universal list\; not binding in the United Stat
+ es. Mass obligatory\; rest from servile work.\nFor local norms\, dispensat
+ ions\, and transfers\, ask your pastor or local ordinary.\nMass and privat
+ e devotions: https://orante.net/o/?2029-06-29
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Sts Peter & Paul\, Apostl
+ es
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Sts Peter & Paul\, Apostles
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-08-15@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20290815
+DTEND;VALUE=DATE:20290816
+SUMMARY:✝ Holy day: Assumption of the Blessed Virgin Mary
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2029-08-
+ 15
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Assumption of the Blessed
+  Virgin Mary
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Assumption of the Blessed Vi
+ rgin Mary
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-11-01@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20291101
+DTEND;VALUE=DATE:20291102
+SUMMARY:✝ Holy day: All Saints
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2029-11-
+ 01
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: All Saints
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: All Saints
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-12-08@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20291208
+DTEND;VALUE=DATE:20291209
+SUMMARY:✝ Holy day: Immaculate Conception of the Blessed Virgin Mary
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2029-12-
+ 08
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+CATEGORIES:Orante/HolyDays
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow is a holy day of obligation: Immaculate Conception of 
+ the Blessed Virgin Mary
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Today is a holy day of obligation: Immaculate Conception of the
+  Blessed Virgin Mary
+TRIGGER:PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hdo-2029-12-25@orante
+DTSTAMP:20261225T201216Z
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+SUMMARY:✝ Holy day: Nativity of Our Lord\, Jesus Christ
+DESCRIPTION:Holy day of obligation. Mass obligatory\; rest from servile wor
+ k.\nFor local norms\, dispensations\, and transfers\, ask your pastor or l
+ ocal ordinary.\nMass and private devotions: https://orante.net/o/?2029-12-
  25
 TRANSP:TRANSPARENT
 CLASS:PUBLIC

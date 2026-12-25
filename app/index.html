@@ -147,7 +147,7 @@ h1{font-size:24px}h1 small{display:block;margin:2px 0 0}
 <header class="top">
   <h1><a href="/">Orante</a> <small>Ordo · 1962 Missal</small></h1>
   <div class="nav">
-    <select id="year" aria-label="Year"><option value="2026">2026</option><option value="2027">2027 (draft)</option></select>
+    <select id="year" aria-label="Year"><option value="2026">2026</option><option value="2027">2027</option><option value="2028">2028</option><option value="2029">2029</option><option value="2030">2030 (draft)</option></select>
     <button class="btn" id="prev" aria-label="Previous month">‹</button>
     <div class="month-title" id="mtitle">January</div>
     <button class="btn" id="next" aria-label="Next month">›</button>
@@ -802,7 +802,7 @@ const $=s=>document.querySelector(s);
 let state={year:2026,month:0,view:"month",sel:null,us:true,strict:false,daily:false};
 try{const s=JSON.parse(localStorage.getItem("orante")||"{}");Object.assign(state,s)}catch(e){}
 const today=new Date();
-if(!state.sel){state.year=today.getFullYear()===2027?2027:2026;state.month=today.getFullYear()===state.year?today.getMonth():0;state.sel=iso(today.getFullYear()===state.year?today:D(state.year,1,1))}
+if(!state.sel){state.year=Math.min(2030,Math.max(2026,today.getFullYear()));state.month=today.getFullYear()===state.year?today.getMonth():0;state.sel=iso(today.getFullYear()===state.year?today:D(state.year,1,1))}
 let Y=null,cache={};
 function rebuild(){Y=buildYear(state.year);computeTransfers(Y,state.year,{us:state.us,strict:state.strict});cache={}}
 function day(dt){const k=iso(dt);if(!cache[k])cache[k]=computeDay(dt,Y,{us:state.us,strict:state.strict});return cache[k]}
@@ -846,14 +846,14 @@ function renderList(){
   }
   $("#list").innerHTML=h+'</tbody>';
 }
-let NOVUS=null;fetch("/novus-2026.json").then(r=>r.ok?r.json():{}).then(j=>{NOVUS=j;if(state.view!=="key")renderDetail()}).catch(()=>{NOVUS={}});
+let NOVUS={},NVY={};function novus(y){if(NVY[y])return;NVY[y]=1;fetch("/novus-"+y+".json?v=3").then(r=>r.ok?r.json():{}).then(j=>{Object.assign(NOVUS,j);if(state.view!=="key")renderDetail()}).catch(()=>{})}
 let SAINTS=null;fetch("/saints.json").then(r=>r.ok?r.json():[]).then(a=>{SAINTS={};a.forEach(x=>SAINTS[x.key]=x);if(state.view!=="key")renderDetail()}).catch(()=>{SAINTS={}});
 function renderDetail(){
   const dt=new Date(state.sel+"T12:00:00");const r=day(dt);
   const cap=w=>w.charAt(0).toUpperCase()+w.slice(1);
   let h='<h2>'+esc(r.cel.name)+'</h2><div class="date">'+DOW[r.dow]+', '+dt.getDate()+' '+MON[dt.getMonth()]+' '+dt.getFullYear()+(r.transferredIn?' · transferred from '+esc(r.transferredIn):'')+'</div>';
   h+='<div class="line"><span class="swatch sw-'+r.color+'"></span>'+cap(r.color)+' · '+(clsLabel(r.cel.cls)||"—")+' · '+esc(r.season)+'</div>';
-  const sx=(SAINTS&&dt.getFullYear()===2026)?SAINTS[r.cel.name]:null;if(sx&&sx.blurb)h+='<p class="lede">'+esc(sx.blurb)+'</p>';
+  const sx=SAINTS?SAINTS[r.cel.name]:null;if(sx&&sx.blurb)h+='<p class="lede">'+esc(sx.blurb)+'</p>';
   // 1. What binds today: obligation, fast, marks
   const today=[];
   if(r.isSunday)today.push('<li class="lead">Sunday: Mass obligatory; rest from servile work.</li>');
@@ -875,14 +875,14 @@ function renderDetail(){
   if(r.omitted.length)mass.push('<li>Not said: '+esc(r.omitted.join("; "))+'.</li>');
   h+='<div class="sec"><h3>At Mass</h3><ul>'+mass.join("")+'</ul></div>';
   // 2b. Novus Ordo (USCCB) for the same day
-  const nv=NOVUS&&NOVUS[state.sel];if(nv){const rows=['<li>'+esc(nv.name)+' <span class="ref">'+esc(nv.rank)+(nv.color?' · '+esc(nv.color):'')+'</span></li>'];
+  novus(dt.getFullYear());const nv=NOVUS&&NOVUS[state.sel];if(nv){const rows=['<li>'+esc(nv.name)+' <span class="ref">'+esc(nv.rank)+(nv.color?' · '+esc(nv.color):'')+'</span></li>'];
     if(nv.opt.length)rows.push('<li>Optional: '+esc(nv.opt.join("; "))+'</li>');
     if(nv.hdo)rows.push('<li class="lead">Holy day of obligation (USA).</li>');
     if(nv.note)rows.push('<li class="note">'+esc(nv.note)+'</li>');
-    if(nv.fast)rows.push('<li class="fa">'+esc(nv.fast)+'</li>');
+    if(nv.fast&&!(/^Friday penance/.test(nv.fast)&&String(nv.rank).toLowerCase()==="solemnity"))rows.push('<li class="fa">'+esc(nv.fast)+'</li>');
     h+='<div class="sec"><h3>Novus Ordo <span class="ref">USCCB</span></h3><ul>'+rows.join("")+'</ul></div>'}
   // 3. Patron and prayer (2026 data)
-  if(SAINTS&&dt.getFullYear()===2026){const rows=[];[r.cel.name,...r.comms].forEach(n=>{const x=SAINTS[n];if(!x)return;const who=n.replace(/,.*$/,"");
+  if(SAINTS){const rows=[];[r.cel.name,...r.comms].forEach(n=>{const x=SAINTS[n];if(!x)return;const who=n.replace(/,.*$/,"");
       if(x.patron_of)rows.push('<li>'+esc(who)+': patron of '+esc(x.patron_of)+'.</li>');
       if(x.prayer_url)rows.push('<li><a href="'+esc(x.prayer_url)+'" target="_blank" rel="noopener">'+esc(x.prayer_title||"Prayer")+'</a></li>')});
     if(rows.length)h+='<div class="sec"><h3>Patronage &amp; prayer</h3><ul>'+rows.join("")+'</ul></div>'}
@@ -923,7 +923,7 @@ function render(){
   if(state.view==="month")renderMonth();else if(state.view==="list")renderList();else renderKey();
   if(state.view!=="key")renderDetail();
   $("#year").value=String(state.year);
-  $("#hint").textContent=state.year===2027?"2027 is computed by the same engine and not yet reviewed.":"";
+  $("#hint").textContent=state.year===2030?"2030 is a draft: computed by the same engine and not yet reviewed.":"";
   save();
 }
 document.addEventListener("click",e=>{
@@ -932,7 +932,7 @@ document.addEventListener("click",e=>{
 });
 $("#prev").onclick=()=>{state.month--;if(state.month<0){state.month=11}render()};
 $("#next").onclick=()=>{state.month++;if(state.month>11){state.month=0}render()};
-$("#todayBtn").onclick=()=>{if(today.getFullYear()!==state.year){state.year=today.getFullYear()<=2026?2026:2027;rebuild()}state.month=today.getMonth();state.sel=iso(today);state.view="month";render()};
+$("#todayBtn").onclick=()=>{if(today.getFullYear()!==state.year){state.year=Math.min(2030,Math.max(2026,today.getFullYear()));rebuild()}state.month=today.getMonth();state.sel=iso(today);state.view="month";render()};
 $("#year").onchange=e=>{state.year=+e.target.value;rebuild();state.sel=iso(D(state.year,state.month+1,1));render()};
 $("#q").oninput=()=>render();
 $("#optUS").onchange=e=>{state.us=e.target.checked;rebuild();render()};
