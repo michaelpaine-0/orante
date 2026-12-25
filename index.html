@@ -241,6 +241,26 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 .cta.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.75) 0,rgba(255,255,255,.10) 28%,rgba(255,255,255,.04) 62%,rgba(255,255,255,.50) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .on-paper .cta.glass{background:#1e1a17;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
 .on-paper .cta.glass::after{display:none}
+
+/* ---- tiles: one surface each, no rules or borders; label, title, facts; press scales from the touch point ---- */
+.cols{gap:16px;margin-top:0;align-items:stretch}
+.tile{--surface:#fffdf8;display:flex;flex-direction:column;gap:10px;padding:22px 22px 18px;border:0;border-top:0;border-radius:24px;background:var(--surface);color:var(--ink);text-decoration:none;box-shadow:0 1px 2px rgba(60,40,20,.06),0 10px 30px rgba(60,40,20,.08);transition:transform 120ms ease-out,box-shadow var(--t) var(--ease);-webkit-tap-highlight-color:transparent;min-height:190px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tile{--surface:#1f1b17;box-shadow:0 10px 30px rgba(0,0,0,.35)}}
+.tile:active{transform:scale(.98)}
+@media (hover:hover){.tile:hover{box-shadow:0 2px 4px rgba(60,40,20,.08),0 16px 40px rgba(60,40,20,.12)}}
+.tile .k{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-size:14px;color:var(--mute)}
+.tile .k b{font-variant:normal;letter-spacing:.02em;font-weight:500;font-size:14px;color:var(--mute)}
+.tile .k span{order:3}
+.tile h3{font-size:clamp(26px,2.8vw,34px);line-height:1.1;letter-spacing:-.01em;margin:0;gap:12px;align-items:stretch}
+.tile .bar{width:5px;height:auto;margin:.12em 0;border-radius:3px}
+.tile ul{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tile li{margin:0;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--ink) 6%,transparent);font-size:15px;color:var(--ink-2)}
+.tile li.ob{background:var(--ink);color:var(--surface);font-weight:500}
+.tile li.fa{background:color-mix(in srgb,var(--fast) 14%,transparent);color:var(--fast)}
+.today{padding-bottom:0}
+/* ---- the pill stays glass on paper: ink lettering, a darker hairline ---- */
+.ctabar.on-paper .cta.glass{background:rgba(255,255,255,.02);color:var(--ink);text-shadow:none;backdrop-filter:url(#lensCta);-webkit-backdrop-filter:blur(2px);box-shadow:0 10px 28px rgba(60,40,20,.16)}
+.ctabar.on-paper .cta.glass::after{display:block;background:linear-gradient(135deg,rgba(255,255,255,.95) 0,rgba(30,26,23,.14) 30%,rgba(30,26,23,.08) 62%,rgba(30,26,23,.30) 100%)}
 </style>
 </head>
 <body>
@@ -273,32 +293,30 @@ section.sec{padding:clamp(44px,6vw,84px) var(--gutter)}
 
 <section class="sec today" id="today" aria-labelledby="todayH">
   <div class="in">
-    <p class="eyebrow" id="todayDate">Today</p>
-    <h2 id="todayH">Two calendars, one day</h2>
+    <h2 class="sr" id="todayH">Today in both calendars</h2><span class="sr" id="todayDate"></span>
     <div class="cols">
-      <div class="cal" id="cal62">
+      <a class="cal tile" id="cal62" href="/app/" aria-label="1962 Missal today, open the Ordo">
         <div class="k"><b>1962 Missal</b><span>loading</span></div>
         <h3><span class="bar"></span><span>&nbsp;</span></h3>
-      </div>
-      <div class="cal" id="calNO">
+      </a>
+      <a class="cal tile" id="calNO" href="/app/" aria-label="Novus Ordo today, open the Ordo">
         <div class="k"><b>Novus Ordo</b><span>USCCB</span></div>
         <h3><span class="bar"></span><span>&nbsp;</span></h3>
-      </div>
+      </a>
     </div>
-    <a class="more" href="/app/">Open the full Ordo</a>
   </div>
 </section>
 
 <section class="sec layers" aria-labelledby="layersH">
   <div class="in">
-    <h2 id="layersH">What arrives</h2>
+    <h2 class="sr" id="layersH">The four layers</h2>
     <div class="rows" id="rows">
       <div class="row"><h3><span class="sw c-violet"></span>Feasts</h3><p>Each day's feast, colour and rank, with a sentence on the saint.</p><span class="n" data-n="feasts">—<small>days</small></span></div>
       <div class="row"><h3><span class="sw" style="background:var(--fast)"></span>Fasts</h3><p>Fast and abstinence under the 1917 Code.</p><span class="n" data-n="fasts">—<small>days</small></span></div>
       <div class="row"><h3><span class="sw c-gold"></span>Holy days</h3><p>Days of obligation, universal and United States.</p><span class="n" data-n="holydays">—<small>days</small></span></div>
       <div class="row"><h3><span class="sw" style="background:var(--ind)"></span>Indulgences</h3><p>Plenary indulgences tied to dates.</p><span class="n" data-n="indulgences">—<small>days</small></span></div>
     </div>
-    <p style="margin-top:22px;color:var(--ink-2)">Free. No app. Apple shows it in a minute; Google and Outlook within a day. <a href="/about/">Alerts, sources and removal</a>.</p>
+    <p style="margin-top:22px;color:var(--ink-2)"><a href="/about/">Alerts, sources and removal</a></p>
   </div>
 </section>
 
@@ -446,7 +464,7 @@ sheet.addEventListener("pointerup",endDrag);sheet.addEventListener("pointercance
 const firstSec=document.getElementById("today");addEventListener("scroll",()=>{bar.classList.toggle("on-paper",firstSec.getBoundingClientRect().top<innerHeight-70)},{passive:true});
 apply();
 /* press feedback grows from the point touched */
-document.addEventListener("pointerdown",e=>{const b=e.target.closest(".cta,.btn,.pill,.seg button,summary,.more");if(!b)return;const r=b.getBoundingClientRect();b.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%"},{passive:true});
+document.addEventListener("pointerdown",e=>{const b=e.target.closest(".cta,.btn,.pill,.seg button,summary,.more,.tile");if(!b)return;const r=b.getBoundingClientRect();b.style.transformOrigin=((e.clientX-r.left)/r.width*100).toFixed(1)+"% "+((e.clientY-r.top)/r.height*100).toFixed(1)+"%"},{passive:true});
 })();
 
 /* ============ today: computed live from the same engine that builds the feeds ============ */
