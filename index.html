@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Orante</title>
@@ -13,7 +13,7 @@
 <meta property="og:title" content="Orante, the traditional Catholic calendar"><meta property="og:description" content="The 1962 Missal in the calendar you already use. Free, for Apple, Google and Outlook.">
 <meta property="og:image" content="https://orante.net/plates/master.webp"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>try{if(localStorage.getItem("orante-choice")!=="essential")document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">')}catch(e){}</script>
+<link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="preload" as="image" href="/plates/master.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Orante","url":"https://orante.net/","description":"The traditional Catholic liturgical year (1962 Missal) as a free calendar guide and a daily Ordo.","publisher":{"@type":"Organization","name":"Orante","url":"https://orante.net/","logo":"https://orante.net/apple-touch-icon.png","email":"hello@orante.net"}}</script>
 <style>
@@ -346,7 +346,7 @@ footer{border-top:0;color:rgba(255,255,255,.74);padding-top:8px;padding-bottom:c
 <footer>
   <div class="in">
     <nav aria-label="Legal"><a href="/about/">About</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/legal/disclaimer.html">Disclaimer</a><a href="/legal/accessibility.html">Accessibility</a><a href="/legal/contact.html">Contact</a></nav>
-    <span>Orante, 2026. No cookies, no accounts, no analytics. <a href="#" onclick="oranteChoice();return false">Privacy choices</a></span>
+    <span>Orante, 2026. No cookies, no accounts, no analytics.</span>
   </div>
 </footer>
 <div class="ctabar" id="bar">
@@ -663,6 +663,5 @@ if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(e
 if(location.hash==="#ordo")load();
 })();
 </script>
-<script src="/consent.js" defer></script>
 </body>
 </html>

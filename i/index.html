@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Indulgences</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<script>try{if(localStorage.getItem("orante-choice")!=="essential")document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap">')}catch(e){}</script>
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{--ink:#fff;--mute:rgba(255,255,255,.74);color-scheme:dark}
 *{box-sizing:border-box}html{background:#14110e}
@@ -126,5 +126,4 @@ els.forEach(el=>{let s=1,v=0,to=1,glow=0,gto=0,raf=0,last=0,hover=false,down=fal
   ["pointerup","pointercancel"].forEach(n=>el.addEventListener(n,()=>{down=false;go()}));});
 })();
 </script>
-<script src="/consent.js" defer></script>
 </body></html>
